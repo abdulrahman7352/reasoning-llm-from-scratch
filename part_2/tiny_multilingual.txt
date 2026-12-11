@@ -1,0 +1,3757 @@
+=== SECTION 1: ENGLISH ===
+https://github.com/rufuspollock-okfn/openmilton/blob/master/miltondata/texts/poems.txt
+The Poetical Works of John Milton
+
+
+
+PREFACE by the Rev. H. C. Beeching, M. A.
+
+
+This edition of Milton's Poetry is a reprint, as careful as Editor
+and Printers have been able to make it, from the earliest printed
+copies of the several poems.  First the 1645 volume of the
+Minor Poems has been printed entire; then follow in order the
+poems added in the reissue of 1673; the Paradise Lost, from the
+edition of 1667; and the Paradise Regain'd and Samson
+Agonistes from the edition of 1671.
+
+The most interesting portion of the book must be reckoned the
+first section of it, which reproduces for the first time the scarce
+small octavo of 1645.  The only reprint of the Minor Poems in
+the old spelling, so far as I know, is the one edited by Mitford,
+but that followed the edition of 1673, which is comparatively
+uninteresting since it could not have had Milton's oversight as it
+passed through the press.  We know that it was set up from a
+copy of the 1645 edition, because it reproduces some pointless
+eccentricities such as the varying form of the chorus to Psalm
+cxxxvi; but while it corrects the errata tabulated in that edition
+it commits many more blunders of its own.  It is valuable,
+however, as the editio princeps of ten of the sonnets and it
+contains one important alteration in the Ode on the Nativity.
+This and all other alterations will be found noted where they
+occur.  I have not thought it necessary to note mere differences
+of spelling between the two editions but a word may find place
+here upon their general character.  Generally it may be said that,
+where the two editions differ, the later spelling is that now in
+use.  Thus words like goddess, darkness, usually written in the
+first edition with one final s, have two, while on the  other hand
+words like vernall, youthfull, and monosyllables like hugg, farr,
+lose their double letter.  Many monosyllables, e.g. som, cours,
+glimps, wher, vers, aw, els, don, ey, ly, so written in 1645, take
+on in 1673 an e mute, while words like harpe, windes, onely,
+lose it. By a reciprocal change ayr and cipress become air and
+cypress; and the vowels in daign, vail, neer, beleeve, sheild,
+boosom, eeven, battail, travailer, and many other words are
+similarly modernized.  On the other hand there are a few cases
+where the 1645 edition exhibits the spelling which has
+succeeded in fixing itself, as travail (1673, travel) in the sense of
+labour; and rob'd, profane, human, flood and bloody, forest,
+triple, alas, huddling, are found where the 1673 edition has
+roab'd, prophane, humane, floud and bloudy, forrest, tripple,
+alass and hudling.  Indeed the spelling in this later edition is not
+untouched by seventeenth century inconsistency.  It retains here
+and there forms like shameles, cateres, (where 1645 reads
+cateress), and occasionally reverts to the older-fashioned
+spelling of monosyllables without the mute e.  In the Epitaph on
+the Marchioness of Winchester, it reads --' And som flowers
+and some bays.'  But undoubtedly the impression on the whole
+is of a much more modern text.
+
+In the matter of small or capital letters I have followed the old
+copy, except in one or two places where a personification
+seemed not plainly enough marked to a modern reader without
+a capital. Thus in Il Penseroso, l. 49, I print Leasure, although
+both editions read leasure; and in the Vacation Exercise, l. 71,
+Times for times. Also where the employment or omission of a
+capital is plainly due to misprinting, as too frequently in the
+1673 edition, I silently make the correction.  Examples are,
+notes for Notes in Sonnet xvii. l. 13; Anointed for anointed in
+Psalm  ii. l.12.
+
+In regard to punctuation I have followed the old printers except
+in obvious misprints, and followed them also, as far as possible,
+in their distribution of roman and italic type and in the grouping
+of words and lines in the various titles. To follow them exactly
+was impossible, as the  books are so very different in size.
+
+At this point the candid reader may perhaps ask what advantage
+is gained by presenting these poems to modern readers in the
+dress of a bygone age.  If the question were put to me I should
+probably evade it by pointing out that Mr. Frowde is issuing an
+edition based upon this, in which the spelling is frankly that of
+to-day.  But if the question were pressed, I think a sufficient
+answer might be found.  To begin with, I should point out that
+even Prof. Masson, who in his excellent edition argues the
+point and decides in favour of modern spelling, allows that there
+are peculiarities of Milton's spelling which are really  significant,
+and ought therefore to be noted or preserved.  But who is to
+determine exactly which words are spelt according to the poet's
+own instructions, and which according to the printer's whim?  It
+is notorious that in Paradise Lost some words were spelt upon a
+deliberate system, and it may very well happen that in the
+volume of minor poems which the poet saw through the press in
+1645, there were spellings no less systematic.  Prof. Masson
+makes a great point of the fact that Milton's own spelling,
+exhibited in the autograph manuscript of some of the minor
+poems preserved in Trinity College, Cambridge, does not
+correspond with that of the printed copy. [Note: This
+manuscript, invaluable to all students of Milton, has lately been
+facsimiled under the superintendence of Dr. Aldis Wright, and
+published at the Cambridge University press].  This is certainly
+true, as the reader may see for himself by comparing the
+passage from the manuscript given in the appendix with the
+corresponding place in the text.  Milton's own spelling revels in
+redundant e's, while the printer of the 1645 book is very sparing
+of them.  But in cases where the spelling affects the metre, we
+find that the printed text and Milton's manuscript closely
+correspond; and it is upon its value in determining the metre,
+quite as much as its antiquarian interest, that I should base a
+justification of this reprint.  Take, for instance, such a line as the
+eleventh of Comus, which Prof. Masson gives as:-
+
+        Amongst the enthroned gods on sainted seats.
+
+A reader not learned in Miltonic rhythms will certainly read this
+
+        Amongst th' enthroned gods
+
+But the 1645 edition reads:
+
+        Amongst the enthron'd gods
+
+and so does Milton's manuscript.  Again, in line 597, Prof.
+Masson reads:
+
+        It shall be in eternal restless change
+        Self-fed and self-consumed.  If this fail,
+        The pillared firmament is rottenness,  &c.
+
+But the 1645 text and Milton's manuscript read self-consum'd;
+after which word there is to be understood a metrical pause to
+mark the violent transition of the thought.
+
+Again in the second line of the Sonnet to a Nightingale Prof.
+Masson has:
+
+        Warblest at eve when all the woods are still
+
+but the early edition, which probably follows Milton's spelling
+though in this case we have no manuscript to compare, reads
+'Warbl'st.' So the original text of Samson, l. 670, has 'temper'st.'
+
+The retention of the old system of punctuation may be less
+defensible, but I have retained it because it may now and then
+be of use in determining a point of syntax.  The absence of a
+comma, for example, after the word hearse in the 58th line of
+the Epitaph on the Marchioness of Winchester, printed by Prof.
+Masson thus:--
+
+        And some flowers, and some bays
+        For thy hearse to strew thy ways,
+
+but in the 1645 edition:--
+
+        And som Flowers, and som Bays,
+        For thy Hears to strew the ways,
+
+goes to prove that for here must be taken as 'fore.
+
+Of the Paradise Lost there were two editions issued during
+Milton's lifetime, and while the first has been taken as our text,
+all the variants in the second, not being simple misprints, have
+been recorded in the notes.  In one respect, however, in the
+distribution of the poem into twelve books instead of ten, it has
+seemed best, for the sake of practical convenience, to follow the
+second edition.  A word may be allowed here on the famous
+correction among the Errata prefixed to the first edition:  'Lib.
+2. v. 414, for we read wee.'  This correction shows not only that
+Milton had theories about spelling, but also that he found
+means, though his sight was gone, to ascertain whether his rules
+had been carried out by his printer; and in itself this fact justifies
+a facsimile reprint.  What the principle in the use of the double
+vowel exactly was (and it is found to affect the other
+monosyllabic pronouns) it is not so easy to discover, though
+roughly it is clear the reduplication was intended to mark
+emphasis.  For example, in the speech of the Divine Son after
+the battle in heaven (vi. 810-817) the pronouns which the voice
+would naturally emphasize are spelt with the double vowel:
+
+                                 Stand onely and behold
+        Gods indignation on these Godless pourd
+        By mee; not you but mee they have despis'd,
+        Yet envied; against mee is all thir rage,
+        Because the Father, t'whom in Heav'n supream
+        Kingdom and Power and Glorie appertains,
+        Hath honourd me according to his will.
+        Therefore to mee thir doom he hath assign'd.
+
+In the Son's speech offering himself as Redeemer (iii. 227-249)
+where the pronoun all through is markedly emphasized, it is
+printed mee the first four times, and afterwards me; but it is
+noticeable that these first four times the emphatic word does
+not stand in the stressed place of the verse, so that a careless
+reader might not emphasize it, unless his attention were
+specially led by some such sign:
+
+        Behold mee then, mee for him, life for life
+        I offer, on mee let thine anger fall;
+        Account mee man.
+
+In the Hymn of Creation (v.160-209) where ye occurs fourteen
+times, the emphasis and the metric stress six times out of seven
+coincide, and the pronoun is spelt yee; where it is unemphatic,
+and in an unstressed place, it is spelt ye. Two lines are especially
+instructive:
+Speak yee who best can tell, ye Sons of light (l. 160);
+
+and
+
+        Fountains and yee, that warble, as ye flow,
+        Melodious murmurs, warbling tune his praise (l. 195).
+
+In v. 694 it marks, as the voice by its emphasis would mark in
+reading, a change of subject:
+
+        So spake the false Arch-Angel, and infus'd
+        Bad influence into th' unwarie brest
+        Of his Associate; hee (i. e. the associate) together calls,
+&c.
+
+An examination of other passages, where there is no antithesis,
+goes to show that the lengthened form of the pronoun is most
+frequent before a pause (as vii. 95); or at the end of a line (i.
+245, 257); or when a foot is inverted (v. 133); or when as
+object it  precedes its verb (v. 612; vii. 747), or as subject
+follows it (ix. 1109; x. 4).  But as we might expect under
+circumstances where a purist could not correct his own proofs,
+there are not a few inconsistencies.  There does not seem, for
+example, any special emphasis in the second wee of the
+following passage:
+
+                                        Freely we serve.
+        Because wee freely love, as in our will
+        To love or not; in this we stand or fall  (v. 538).
+
+
+On the other hand, in the passage (iii. 41) in which the poet
+speaks of his own blindness:
+
+                                Thus with the Year
+        Seasons return, but not to me returns
+        Day, &c.
+
+where, if anywhere, we should expect mee, we do not find it,
+though it occurs in the speech eight lines below.  It should be
+added that this differentiation of the pronouns is not found in
+any printed poem of Milton's before Paradise Lost, nor is it
+found in the Cambridge autograph. In that manuscript the
+constant forms are me, wee, yee.  There is one place where
+there is a difference in the spelling of she, and it is just possible
+that this may not be due to accident.  In the first verse of the
+song in Arcades, the MS. reads:
+
+        This, this is shee;
+
+and in the third verse:
+
+        This, this is she alone.
+
+This use of the double vowel is found a few times in Paradise
+Regain'd: in ii. 259 and iv. 486, 497 where mee begins a line,
+and in iv. 638 where hee is specially emphatic in the concluding
+lines of the poem.  In Samson Agonistes it is more frequent
+(e.g. lines 124, 178, 193, 220, 252, 290, 1125).  Another word
+the spelling of which in Paradise Lost will be observed to vary is
+the pronoun their, which is spelt sometimes thir.  The spelling in
+the Cambridge manuscript is uniformly thire, except once when
+it is thir; and where their once occurs in the writing of an
+amanuensis the e is struck through.  That the difference is not
+merely a printer's device to accommodate his line may be seen
+by a comparison of lines 358 and 363 in the First Book, where
+the shorter word  comes in the shorter line.  It is probable that
+the lighter form of the word was intended to be used when it
+was quite unemphatic.  Contrast, for example, in Book iii. l.59:
+His own works and their works at once to view with line 113:
+Thir maker and thir making and thir Fate.  But the use is not
+consistent, and the form thir is not found at all  till the 349th
+line of the First Book.  The distinction is kept up in the Paradise
+Regain'd and Samson Agonistes, but, if possible, with even less
+consistency.  Such passages, however, as Paradise Regain'd, iii.
+414-440; Samson Agonistes, 880-890, are certainly spelt upon a
+method, and it is noticeable that in the choruses the lighter form
+is universal.
+
+Paradise Regain'd and Samson Agonistes were published in
+1671, and no further edition was called for in the remaining
+three years of the poet's lifetime, so that in the case of these
+poems there are no new readings to record; and the texts were
+so carefully revised, that only one fault (Paradise Regain'd, ii.
+309) was left for correction later.  In these and the other poems
+I have corrected the misprints catalogued in the tables of Errata,
+and I have silently corrected any other unless it might be
+mistaken for a various reading, when I have called attention to
+it in a note.  Thus I have not recorded such blunders as Letbian
+for Lesbian in the 1645 text of Lycidas, line 63; or hallow for
+hollow in Paradise Lost, vi. 484; but I have noted content for
+concent, in At a Solemn Musick, line 6.
+
+In conclusion I have to offer my sincere thanks to all who have
+collaborated with me in preparing this Edition; to the Delegates
+of the Oxford Press for allowing me to undertake it and
+decorate it with so many facsimiles; to the Controller of the
+Press for his unfailing courtesy; to the printers and printer's
+reader for their care and pains.  Coming nearer home I cannot
+but acknowledge the help I have received in looking over proof-
+sheets from my sister, Mrs. P. A. Barnett, who has
+ungrudgingly put at the service of this book both time and
+eyesight.  In taking leave of it, I may be permitted to say that it
+has cost more of both these inestimable treasures than I had
+anticipated.  The last proof reaches me just a year after the first,
+and the progress of the work has not in the interval been
+interrupted. In tenui labor et tenuis gloria. Nevertheless I cannot
+be sorry it was undertaken.
+
+H. C. B.
+
+YATTENDON RECTORY,
+November 8, 1899.
+
+
+
+Transcriber's note: Facsimile of Title page of 1645 edition
+follows:
+
+
+                           POEMS
+                            OF
+                      Mr John Milton,
+                           BOTH
+                     ENGLISH and LATIN
+                  Compos'd at several times.
+               ------------------------------
+                Printed by his true copies.
+               ------------------------------
+               The SONGS were set in Musick by
+                Mr. HENRY LAWES Gentleman of
+                 the KINGS Chappel, and one
+                      of His MAIESTIES
+                       Private Musick.
+
+                 --------Baccare frontem
+         Cingite, ne vace noceat mala lingua futuro,
+              Virgil, Eclog. 7.
+         -----------------------------------------
+            Printed, and Publish'd according to
+                           ORDER.
+         -----------------------------------------
+                          LONDON,
+        Printed by Ruth Raworth for Humphrey Moseley,
+        and are to be sold at the signe of the Princes
+            Arms in S. Pauls Church-yard. 1645.
+
+
+
+Transcriber's note: Facsimile of Title page of 1673 edition
+follows:
+
+
+                          POEMS, &c.
+                            UPON
+                      Several Occasions.
+                  --------------------------
+                             BY
+                       Mr. John Milton:
+                  --------------------------
+                  Both ENGLISH and LATIN &c.
+                  Composed at several times.
+                  --------------------------
+                   With a small tractate of
+                         EDUCATION
+                       To Mr. HARTLIB
+                  --------------------------
+                  --------------------------
+                          LONDON.
+         Printed for Tho. Dring at the Blew Anchor
+           next Mitre Court over against Fetter
+               Lane in Fleet-street.  1673.
+
+
+
+THE STATIONER TO THE READER.
+
+
+It is not any Private respect of gain, Gentle Reader, for the
+slightest Pamphlet is now adayes more vendible then the Works
+of learnedest men; but it is the love I have to our own Language
+that hath made me diligent to collect, and set forth such Peeces
+in Prose and Vers as may renew the wonted honour and esteem
+of our tongue: and it's the worth of these both English and Latin
+poems, not the flourish of any prefixed encomions that can
+invite thee to buy them, though these are not without the
+highest Commendations and Applause of the learnedst
+Academicks, both domestic and forrein: And amongst those of
+our own Countrey, the unparalleled attestation of that
+renowned Provost of Eaton, Sir Henry Wootton: I know not
+thy palat how it relishes such dainties, nor  how harmonious thy
+soul is; perhaps more trivial Airs may please thee better.  But
+howsoever thy opinion is spent upon these, that incouragement
+I have already received from the most ingenious men in their
+clear and courteous entertainment of Mr. Wallers late choice
+Peeces, hath once more made me adventure into the World,
+presenting it with these ever-green, and not to be blasted
+Laurels. The Authors more peculiar excellency in these studies,
+was too well known to conceal his Papers, or to keep me from
+attempting to sollicit them from him. Let the event guide it self
+which way it will, I shall deserve of the age, by bringing into the
+Light as true a Birth, as the Muses have brought forth since our
+famous Spencer wrote; whose Poems in these English ones are
+as rarely imitated, as sweetly excell'd.  Reader, if thou art
+Eagle-eied to censure their worth, I am not fearful to expose
+them to thy exactest perusal.
+
+Thine to Command
+
+HUMPH. MOSELEY.
+
+
+
+MISCELLANEOUS POEMS.
+
+
+ON THE MORNING OF CHRISTS NATIVITY.
+Compos'd 1629.
+
+I
+
+This is the Month, and this the happy morn
+Wherin the Son of Heav'ns eternal King,
+Of wedded Maid, and Virgin Mother born,
+Our great redemption from above did bring;
+For so the holy sages once did sing,
+That he our deadly forfeit should release,
+And with his Father work us a perpetual peace.
+
+II
+
+That glorious Form, that Light unsufferable,
+And that far-beaming blaze of Majesty,
+Wherwith he wont at Heav'ns high Councel-Table,                      10
+To sit the midst of Trinal Unity,
+He laid aside; and here with us to be,
+Forsook the Courts of everlasting Day,
+And chose with us a darksom House of mortal Clay.
+
+III
+
+Say Heav'nly Muse, shall not thy sacred vein
+Afford a present to the Infant God?
+Hast thou no vers, no hymn, or solemn strein,
+To welcom him to this his new abode,
+Now while the Heav'n by the Suns team untrod,
+Hath took no print of the approching light,                          20
+And all the spangled host keep watch in squadrons bright?
+
+IV
+
+See how from far upon the Eastern rode
+The Star-led Wisards haste with odours sweet,
+O run,  prevent them with thy humble ode,
+And lay it lowly at his blessed feet;
+Have thou the honour first, thy Lord to greet,
+And joyn thy voice unto the Angel Quire,
+>From out his secret Altar toucht with hallow'd fire.
+
+
+The Hymn.
+
+I
+
+IT was the Winter wilde,
+While the Heav'n-born-childe,                                        30
+All meanly wrapt in the rude manger lies;
+Nature in aw to him
+Had doff't her gawdy trim,
+With her great Master so to sympathize:
+It was no season then for her
+To wanton with the Sun her lusty Paramour.
+
+II
+
+Only with speeches fair
+She woo'd the gentle Air
+To hide her guilty front with innocent Snow,
+And on her naked shame,                                              40
+Pollute with sinfull blame,
+The Saintly Vail of Maiden white to throw,
+Confounded, that her Makers eyes
+Should look so near upon her foul deformities.
+
+III
+
+But he her fears to cease,
+Sent down the meek-eyd Peace,
+She crown'd with Olive green, came softly sliding
+Down through the turning sphear
+His ready Harbinger,
+With Turtle wing the amorous clouds dividing,                        50
+And waving wide her mirtle wand,
+She strikes a universall Peace through Sea and Land.
+
+IV
+
+No War, or Battails sound
+Was heard the World around,
+The idle spear and shield were high up hung;
+The hooked Chariot stood
+Unstain'd with hostile blood,
+The Trumpet spake not to the armed throng,
+And Kings sate still with awfull eye,
+As if they surely knew their sovran Lord was by.                     60
+
+V
+
+But peacefull was the night
+Wherin the Prince of light
+His raign of peace upon the earth began:
+The Windes with wonder whist,
+Smoothly the waters kist,
+Whispering new joyes to the milde Ocean,
+Who now hath quite forgot to rave,
+While Birds of Calm sit brooding on the charmed wave.
+
+VI
+
+The Stars with deep amaze
+Stand fit in steadfast gaze,                                         70
+Bending one way their pretious influence,
+And will not take their flight,
+For all the morning light,
+Or Lucifer that often warned them thence;
+But in their glimmering Orbs did glow,
+Until their Lord himself bespake, and bid them go.
+
+VII
+
+And though the shady gloom
+Had given day her room,
+The Sun himself with-held his wonted speed,
+And hid his head for shame,                                          80
+As his inferior flame,
+The new enlightened world no more should need;
+He saw a greater Sun appear
+Then his bright Throne, or burning Axletree could bear.
+
+VIII
+
+The Shepherds on the Lawn,
+Or ere the point of dawn,
+Sate simply chatting in a rustic row;
+Full little thought they than,
+That the mighty Pan
+Was kindly com to live with them below;                              90
+Perhaps their loves, or els their sheep,
+Was all that did their silly thoughts so busie keep.
+
+IX
+
+When such Musick sweet
+Their hearts and ears did greet,
+As never was by mortal finger strook,
+Divinely-warbled voice
+Answering the stringed noise,
+As all their souls in blisfull rapture took:
+The Air such pleasure loth to lose,
+With  thousand echo's still prolongs each heav'nly close.           100
+
+X
+
+Nature that heard such  sound
+Beneath  the hollow round
+of Cynthia's seat the Airy region thrilling,
+Now was almost won
+To think her part was don
+And that her raign had here its last fulfilling;
+She knew such harmony alone
+Could hold all Heav'n and Earth in happier union.
+
+XI
+
+At last surrounds their sight
+A globe of circular light,                                          110
+That with long beams the shame faced night arrayed
+The helmed Cherubim
+And sworded Seraphim,
+Are seen in glittering ranks with wings displaid,
+Harping in loud and solemn quire,
+With unexpressive notes to Heav'ns new-born Heir.
+
+XII
+
+Such Musick (as 'tis said)
+Before was never made,
+But when of old the sons of morning sung,
+While the Creator Great
+His constellations set,                                             120
+And the well-ballanc't world on hinges hung,
+And cast the dark foundations deep,
+And bid the weltring waves their oozy channel keep.
+
+XIII
+
+Ring out ye Crystall sphears,
+Once bless our human ears,
+(If ye have power to touch our senses so)
+And let your silver chime
+Move in melodious time;
+And let the Base of Heav'ns deep Organ blow,                        130
+And with your ninefold harmony
+Make up full consort to th'Angelike symphony.
+
+XIV
+
+For if such holy Song
+Enwrap our fancy long,
+Time will run back, and fetch the age of gold,
+And speckl'd vanity
+Will sicken soon and die,
+And leprous sin will melt from earthly mould,
+And Hell it self will pass away
+And leave her dolorous mansions to the peering day.                 140
+
+XV
+
+Yea Truth, and Justice then
+Will down return to men,
+Th'enameld Arras of the Rain-bow wearing,
+And Mercy set between
+Thron'd in Celestiall sheen,
+With radiant feet the tissued clouds down stearing,
+And Heav'n as at som festivall,
+Will open wide the gates of her high Palace Hall.
+
+XVI
+
+But wisest Fate sayes  no,
+This must not yet be so,                                            150
+The Babe lies yet in smiling Infancy,
+That on the bitter cross
+Must redeem our loss;
+So both himself and us to glorifie:
+Yet first to those ychain'd in sleep,
+The Wakeful trump of doom must thunder through the deep,
+
+XVII
+
+With such a horrid clang
+As on Mount Sinai rang
+While the red fire, and smouldring clouds out brake:
+The aged Earth agast                                                160
+With terrour of that blast,
+Shall from the surface to the center shake;
+When at the worlds last session,
+The dreadfull Judge in middle Air shall spread his throne.
+
+XVIII
+
+And then at last  our bliss
+Full and perfect is,
+But now begins; for from this happy day
+Th'old Dragon under ground
+In straiter limits bound,
+Not half so far casts his usurped sway,                             170
+And wrath to see his Kingdom fail,
+Swindges the scaly Horrour of his foulded tail.
+
+XIX
+
+The Oracles are dumm,
+No voice or hideous humm
+Runs through the arched roof in words deceiving.
+Apollo from his shrine
+Can no more divine,
+With hollow shreik the steep of Delphos leaving.
+No nightly trance, or breathed spell,
+Inspire's the pale-ey'd Priest from the prophetic cell.             180
+
+XX
+
+The lonely mountains o're,
+And the resounding shore,
+A voice of weeping heard, and loud lament;
+>From haunted spring, and dale
+Edg'd with poplar pale
+The parting Genius is with sighing sent,
+With flowre-inwov'n tresses torn
+The Nimphs in twilight shade of tangled thickets mourn.
+
+XXI
+
+In consecrated Earth,
+And on the holy Hearth,                                             190
+The Lars, and Lemures moan with midnight plaint,
+In Urns, and Altars round,
+A drear, and dying sound
+Affrights the Flamins at their service quaint;
+And the chill Marble seems to sweat,
+While each peculiar power forgoes his wonted seat.
+
+XXII
+
+Peor, and Baalim,
+Forsake their Temples dim,
+With that twise-batter'd god of Palestine,
+And mooned Ashtaroth,                                               200
+Heav'ns Queen and Mother both,
+Now sits not girt with Tapers holy shine,
+The Libyc Hammon shrinks his horn,
+In vain the Tyrian Maids their wounded Thamuz mourn.
+
+XXIII
+
+And sullen Moloch fled,
+Hath left in shadows dred,
+His burning Idol all of blackest hue,
+In vain with Cymbals ring,
+They call the grisly king,
+In dismall dance about the furnace Blue;                            210
+And Brutish gods of Nile as fast,
+lsis and Orus, and the Dog Anubis hast.
+
+
+
+THE PASSION.
+
+
+I
+
+ERE-while of Musick, and Ethereal mirth,
+Wherwith the stage of Ayr and Earth did ring,
+And joyous news of heav'nly Infants birth,
+My muse with Angels did divide to sing;
+But headlong joy is ever on the wing,
+In Wintry solstice like the shortn'd light
+Soon swallow'd up in dark and long out-living night.
+
+II
+
+For now to sorrow must I tune my song,
+And set my Harpe to notes of saddest wo,
+Which on our dearest Lord did sease er'e long,
+Dangers, and snares, and wrongs, and worse then so,                  10
+Which he for us did freely undergo.
+Most perfect Heroe, try'd in heaviest plight
+Of labours huge and hard, too hard for human wight.
+
+III
+
+He sov'ran Priest stooping his regall head
+That dropt with odorous oil down his fair eyes,
+Poor fleshly Tabernacle entered,
+His starry front low-rooft beneath the skies;
+O what a Mask was there, what a disguise!
+Yet more; the stroke of death he must abide,                         20
+Then lies him meekly down fast by his Brethrens side.
+
+IV
+
+These latter scenes confine my roving vers,
+To this Horizon is my Phoebus bound,
+His Godlike acts, and his temptations fierce,
+And former sufferings other where are found;
+Loud o're the rest Cremona's Trump doth sound;
+Me softer airs befit, and softer strings
+Of Lute, or Viol still, more apt for mournful things.
+
+Note: 22 latter] latest 1673.
+
+V
+
+Befriend me night best Patroness of grief,
+Over the Pole thy thickest mantle throw,                             30
+And work my flatterd fancy to belief,
+That Heav'n and Earth are colour'd with my wo;
+My sorrows are too dark for day to know:
+The leaves should all be black wheron I write,
+And letters where my tears have washt a wannish white.
+
+VI
+
+See see the Chariot, and those rushing wheels,
+That whirl'd the Prophet up at Chebar flood,
+My spirit som transporting Cherub feels,
+To bear me where the Towers of Salem stood,
+Once glorious Towers, now sunk in guiltles blood;                    40
+There doth my soul in holy vision sit
+In pensive trance, and anguish, and ecstatick fit.
+
+VII
+
+Mine eye hath found that sad Sepulchral rock
+That was the Casket of Heav'ns richest store,
+And here though grief my feeble hands up-lock,
+Yet on the softned Quarry would I score
+My plaining vers as lively as before;
+For sure so well instructed are my tears,
+They would fitly fall in order'd Characters.
+
+VIII
+
+I thence hurried on viewles wing,                                    50
+Take up a weeping on the Mountains wilde,
+The gentle neighbourhood of grove and spring
+Would soon unboosom all their Echoes milde,
+And I (for grief is easily beguild)
+Might think th'infection of my sorrows bound,
+Had got a race of mourners on som pregnant cloud.
+
+Note: This subject the Author finding to be above the yeers he had,
+when he wrote it, and nothing satisfi'd with what was begun,
+left it unfinish'd.
+
+
+
+On Time.
+
+
+FLY envious Time, till thou run out thy race,
+Call on the lazy leaden-stepping hours,
+Whose speed is but the heavy Plummets pace;
+And glut thy self with what thy womb devours,
+Which is no more then what is false and vain,
+And meerly mortal dross;
+So little is our loss,
+So little is thy gain.
+For when as each thing bad thou hast entomb'd,
+And last of all, thy greedy self consum'd,                           10
+Then long Eternity shall greet our bliss
+With an individual kiss;
+And Joy shall overtake us as a flood,
+When every thing that is sincerely good
+And perfectly divine,
+With Truth, and Peace, and Love shall ever shine
+About the supreme Throne
+Of him, t'whose happy-making sight alone,
+When once our heav'nly-guided soul shall clime,
+Then all this Earthy grosnes quit,                                   20
+Attir'd with Stars, we shall for ever sit,
+Triumphing over Death, and Chance, and thee O Time.
+
+Note: See the appendix for the manuscript version.
+
+
+
+UPON THE CIRCUMCISION.
+
+
+YE flaming Powers, and winged Warriours bright,
+That erst with Musick, and triumphant song
+First heard by happy watchful Shepherds ear,
+So sweetly sung your Joy the Clouds along
+Through the soft silence of the list'ning night;
+Now mourn, and if sad share with us to bear
+Your fiery essence can distill no tear,
+Burn in your sighs, and borrow
+Seas wept from our deep sorrow,
+He who with all Heav'ns heraldry whileare                            10
+Enter'd the world, now bleeds to give us ease;
+Alas, how soon our sin
+Sore doth begin
+His Infancy to sease!
+
+O more exceeding love or law more just?
+Just law indeed, but more exceeding love !
+For we by rightfull doom remediles
+Were lost in death, till he that dwelt above
+High thron'd in secret bliss, for us frail dust
+Emptied his glory, ev'n to nakednes;                                 20
+And that great Cov'nant which we still transgress
+Intirely satisfi'd,
+And the full wrath beside
+Of vengeful Justice bore for our excess,
+And seals obedience first with wounding smart
+This day, but O ere long
+Huge pangs and strong
+Will pierce more neer his heart.
+
+
+
+AT A SOLEMN MUSICK.
+
+
+BLEST pair of Sirens, pledges of Heav'ns joy,
+Sphear-born harmonious Sisters, Voice, and Vers,
+Wed your divine sounds, and mixt power employ
+Dead things with inbreath'd sense able to pierce,
+And to our high-rais'd phantasie present,
+That undisturbed Song of pure content,
+Ay sung before the saphire-colour'd throne
+To him that sits theron
+With Saintly shout, and solemn Jubily,
+Where the bright Seraphim in burning row                             10
+Their loud up-lifted Angel trumpets blow,
+And the Cherubick host in thousand quires
+Touch their immortal Harps of golden wires,
+With those just Spirits that wear victorious Palms,
+Hymns devout and holy Psalms
+Singing everlastingly;
+That we on Earth with undiscording voice
+May rightly answer that melodious noise;
+As  once we did, till disproportion'd sin
+Jarr'd against natures chime, and with harsh din                     20
+The fair musick that all creatures made
+To their great Lord, whose love their motion sway'd
+In perfect Diapason, whilst they stood
+In first obedience, and their state of good.
+O may we soon again renew that Song,
+And keep in tune with Heav'n, till God ere long
+To his celestial consort us unite,
+To live with him, and sing in endles morn of light.
+
+Note: 6 content]  Manuscript reads concent as does the Second
+Edition; so that content is probably a misprint.
+
+
+
+
+AN EPITAPH ON THE MARCHIONESS OF WINCHESTER.
+
+
+THIS rich Marble doth enterr
+The honour'd Wife of Winchester,
+A Vicounts daughter, an Earls heir,
+Besides what her vertues fair
+Added to her noble birth,
+More then she could own from Earth.
+Summers three times eight save one
+She had told, alas too soon,
+After so short time of breath,
+To house with darknes, and with death.                               10
+Yet had the number of her days
+Bin as compleat as was her praise,
+Nature and fate had had no strife
+In giving limit to her life.
+Her high birth, and her graces sweet,
+Quickly found a lover meet;
+The Virgin quire for her request
+The God that sits at marriage feast;
+He at their invoking came
+But with a scarce-wel-lighted flame;                                 20
+And in his Garland as he stood,
+Ye might discern a Cipress bud.
+Once had the early Matrons run
+To greet her of a lovely son,
+And now with second hope she goes,
+And calls Lucina to her throws;
+But whether by mischance or blame
+Atropos for Lucina came;
+And with remorsles cruelty,
+Spoil'd at once both fruit and tree:                                 30
+The haples Babe before his birth
+Had burial, yet not laid in earth,
+And the languisht Mothers Womb
+Was not long a living Tomb.
+So have I seen som tender slip
+Sav'd with care from Winters nip,
+The pride of her carnation train,
+Pluck't up by som unheedy swain,
+Who onely thought to crop the flowr
+New shot up from vernall showr;                                      40
+But the fair blossom hangs the head
+Side-ways as on a dying bed,
+And those Pearls of dew she wears,
+Prove to be presaging tears
+Which the sad morn had let fall
+On her hast'ning funerall.
+Gentle Lady may thy grave
+Peace and quiet ever have;
+After this thy travail sore
+Sweet rest sease thee evermore,                                      50
+That to give the world encrease,
+Shortned hast thy own lives lease;
+Here besides the sorrowing
+That thy noble House doth bring,
+Here be tears of perfect moan
+Weept for thee in Helicon,
+And som Flowers, and som Bays,
+For thy Hears to strew the ways,
+Sent thee from the banks of Came,
+Devoted to thy vertuous name;                                        60
+Whilst thou bright Saint high sit'st in glory,
+Next her much like to thee in story,
+That fair Syrian Shepherdess,
+Who after yeers of barrennes,
+The highly favour'd Joseph bore
+To him that serv'd for her before,
+And at her next birth much like thee,
+Through pangs fled to felicity,
+Far within the boosom bright
+of blazing Majesty and Light,                                        70
+There with thee, new welcom Saint,
+Like fortunes may her soul acquaint,
+With thee there clad in radiant sheen,
+No Marchioness, but now a Queen.
+
+
+
+SONG ON MAY MORNING.
+
+
+Now the bright morning Star, Dayes harbinger,
+Comes dancing from the East, and leads with her
+The Flowry May, who from her green lap throws
+The yellow Cowslip, and the pale Primrose.
+Hail bounteous May that dost inspire
+Mirth and youth, and warm desire,
+Woods and Groves, are of thy dressing,
+Hill and Dale, doth boast thy blessing.
+Thus we salute thee with our early Song,
+And welcom thee, and wish thee long.                                 10
+
+
+
+ON SHAKESPEAR.  1630.
+
+
+WHAT needs my Shakespear for his honour'd Bones,
+The labour of an age in piled Stones,
+Or that his hallow'd reliques should be hid
+Under a Star-ypointing Pyramid?
+Dear son of memory, great heir of Fame,
+What need'st thou such weak witnes of thy name?
+Thou in our wonder and astonishment
+Hast built thy self a live-long Monument.
+For whilst to th'sharne of slow-endeavouring art,
+Thy easie numbers flow, and that each heart                          10
+Hath from the Leaves of thy unvalu'd Book,
+Those Delphick lines with deep impression took,
+Then thou our fancy of it self bereaving,
+Dost make us Marble with too much conceaving;
+And so Sepulcher'd in such pomp dost lie,
+That Kings for such a Tomb would wish to die.
+
+Notes: On Shakespear.  Reprinted 1632 in the second folio
+Shakespeare:
+Title] An epitaph on the admirable dramaticke poet W.
+Shakespeare
+1 needs] neede
+6 weak] dull
+8 live-long] lasting
+10 heart] part
+13 it] her
+
+
+
+ON THE UNIVERSITY CARRIER WHO SICKN'D IN THE TIME OF HIS
+VACANCY, BEING FORBID TO GO TO LONDON, BY REASON OF THE
+PLAGUE.
+
+
+HERE lies old Hobson, Death hath broke his girt,
+And here alas, hath laid him in the dirt,
+Or els the ways being foul, twenty to one,
+He's here stuck in a slough, and overthrown.
+'Twas such a shifter, that if truth were known,
+Death was half glad when he had got him down;
+For he had any time this ten yeers full,
+Dodg'd with him, betwixt Cambridge and the Bull.
+And surely, Death could never have prevail'd,
+Had not his weekly cours of carriage fail'd;                         10
+But lately finding him so long at home,
+And thinking now his journeys end was come,
+And that he had tane up his latest Inne,
+In the kind office of a Chamberlin
+Shew'd him his room where he must lodge that night,
+Pull'd off his Boots, and took away the light:
+If any ask for him, it shall be sed,
+Hobson has supt, and 's newly gon to bed.
+
+
+
+ANOTHER ON THE SAME.
+
+
+HERE lieth one who did most truly prove,
+That he could never die while he could move,
+So hung his destiny never to rot
+While he might still jogg on, and keep his trot,
+Made of sphear-metal, never to decay
+Untill his revolution was at stay.
+Time numbers motion, yet (without a crime
+'Gainst old truth) motion number'd out his time:
+And like an Engin mov'd with wheel and waight,
+His principles being ceast, he ended strait.                         10
+Rest that gives all men life, gave him his death,
+And too much breathing put him out of breath;
+Nor were it contradiction to affirm
+Too long vacation hastned on his term.
+Meerly to drive the time away he sickn'd,
+Fainted, and died, nor would with Ale be quickn'd;
+Nay, quoth he, on his swooning bed out-stretch'd,
+If I may not carry, sure Ile ne're be fetch'd,
+But vow though the cross Doctors all stood hearers,
+For one Carrier put down to make six bearers.                        20
+Ease was his chief disease, and to judge right,
+He di'd for heavines that his Cart went light,
+His leasure told him that his time was com,
+And lack of load, made his life burdensom
+That even to his last breath (ther be that say't)
+As he were prest to death, he cry'd more waight;
+But had his doings lasted as they were,
+He had bin an immortall Carrier.
+Obedient to the Moon he spent his date
+In cours reciprocal, and had his fate                                30
+Linkt to the mutual flowing of the Seas,
+Yet (strange to think) his wain was his increase:
+His Letters are deliver'd all and gon,
+Onely remains this superscription.
+
+
+
+L'ALLEGRO.
+
+
+HENCE loathed Melancholy
+Of Cerberus, and blackest midnight born,
+In Stygian Cave forlorn
+'Mongst horrid shapes, and shreiks, and sights unholy,
+Find out som uncouth cell,
+Where brooding darknes spreads his jealous wings,
+And the night-Raven sings;
+There under Ebon shades and low-brow'd Rocks,
+As ragged as thy Locks,
+In dark Cimmerian desert ever dwell.                                 10
+But com thou Goddes fair and free,
+In Heav'n ycleap'd Euphrosyne,
+And by men, heart-easing Mirth,
+Whom lovely Venus at a birth
+With two sister Graces more
+To Ivy-crowned Bacchus bore;
+Or whether (as som Sager sing)
+The frolick Wind that breathes the Spring,
+Zephir with Aurora playing,
+As he met her once a Maying,                                         20
+There on Beds of Violets blew,
+And fresh-blown Roses washt in dew,
+Fill'd her with thee a daughter fair,
+So bucksom, blith, and debonair.
+Haste thee nymph, and bring with thee
+Jest and youthful Jollity,
+Quips and Cranks, and wanton Wiles,
+Nods, and Becks, and Wreathed Smiles,
+Such as hang on Hebe's cheek,
+And love to live in dimple sleek;                                    30
+Sport that wrincled Care derides,
+And Laughter holding both his sides.
+Com, and trip it as ye go
+On the light fantastick toe,
+And in thy right hand lead with thee,
+The Mountain Nymph, sweet Liberty;
+And if I give thee honour due,
+Mirth, admit me of thy crue
+To live with her, and live with thee,
+In unreproved pleasures free;                                        40
+To hear the Lark begin his flight,
+And singing startle the dull night,
+>From his watch-towre in the skies,
+Till the dappled dawn doth rise;
+Then to com in spight of sorrow,
+And at my window bid good morrow,
+Through the Sweet-Briar, or the Vine,
+Or the twisted Eglantine.
+While the Cock with lively din,
+Scatters the rear of darknes thin,                                   50
+And to the stack, or the Barn dore,
+Stoutly struts his Dames before,
+Oft list'ning how the Hounds and horn
+Chearly rouse the slumbring morn,
+>From the side of som Hoar Hill,
+Through the high wood echoing shrill.
+Som time walking not unseen
+By Hedge-row Elms, on Hillocks green,
+Right against the Eastern gate,
+Wher the great Sun begins his state,                                 60
+Rob'd in flames, and Amber light,
+The clouds in thousand Liveries dight.
+While the Plowman neer at hand,
+Whistles ore the Furrow'd Land,
+And the Milkmaid singeth blithe,
+And the Mower whets his sithe,
+And every Shepherd tells his tale
+Under the Hawthorn in the dale.
+Streit mine eye hath caught new pleasures
+Whilst the Lantskip round it measures,                               70
+Russet Lawns, and Fallows Gray,
+Where the nibling flocks do stray,
+Mountains on whose barren brest
+The labouring clouds do often rest:
+Meadows trim with Daisies pide,
+Shallow Brooks, and Rivers wide.
+Towers, and Battlements it sees
+Boosom'd high in tufted Trees,
+Wher perhaps som beauty lies,
+The Cynosure of neighbouring eyes.                                   80
+Hard by, a Cottage chimney smokes,
+>From betwixt two aged Okes,
+Where Corydon and Thyrsis met,
+Are at their savory dinner set
+Of Hearbs, and other Country Messes,
+Which the neat-handed Phillis dresses;
+And then in haste her Bowre she leaves,
+With Thestylis to bind the Sheaves;
+Or if the earlier season lead
+To the tann'd Haycock in the Mead,                                   90
+Som times with secure delight
+The up-land Hamlets will invite,
+When the merry Bells ring round,
+And the jocond rebecks sound
+To many a youth, and many a maid,
+Dancing in the Chequer'd shade;
+And young and old com forth to play
+On a Sunshine Holyday,
+Till the live-long day-light fail,
+Then to the Spicy Nut-brown Ale,                                    100
+With stories told of many a feat,
+How Faery Mab the junkets eat,
+She was pincht, and pull'd she sed,
+And he by Friars Lanthorn led
+Tells how the drudging Goblin swet,
+To ern his Cream-bowle duly set,
+When in one night, ere glimps of morn,
+His shadowy Flale hath thresh'd the Corn
+That ten day-labourers could not end,
+Then lies him down the Lubbar Fend.                                 110
+And stretch'd out all the Chimney's length,
+Basks at the fire his hairy strength;
+And Crop-full out of dores he flings,
+Ere the first Cock his Mattin rings.
+Thus don the Tales, to bed they creep,
+By whispering Windes soon lull'd asleep.
+Towred Cities please us then,
+And the busie humm of men,
+Where throngs of Knights and Barons bold,
+In weeds of Peace high triumphs hold,                               120
+With store of Ladies, whose bright eies
+Rain influence, and judge the prise
+Of Wit, or Arms, while both contend
+To win her Grace, whom all commend.
+There let Hymen oft appear
+In Saffron robe, with Taper clear,
+And pomp, and feast, and revelry,
+With mask, and antique Pageantry,
+Such sights as youthfull Poets dream
+On Summer eeves by haunted stream.                                  130
+Then to the well-trod stage anon,
+If Jonsons learned Sock be on,
+Or sweetest Shakespear fancies childe,
+Warble his native Wood-notes wilde,
+And ever against eating Cares,
+Lap me in soft Lydian Aires,
+Married to immortal verse
+Such as the meeting soul may pierce
+In notes, with many a winding bout
+Of lincked sweetnes long drawn out,                                 140
+With wanton heed, and giddy cunning,
+The melting voice through mazes running;
+Untwisting all the chains that ty
+The hidden soul of harmony.
+That Orpheus self may heave his head
+>From golden slumber on a bed
+Of heapt Elysian flowres, and hear
+Such streins as would have won the ear
+Of Pluto, to have quite set free
+His half regain'd Eurydice.                                         150
+These delights, if thou canst give,
+Mirth with thee, I mean to live.
+
+Notes:
+33 Ye] You 1673
+104 And he by] And by the 1673
+
+
+
+IL PENSEROSO.
+
+
+Hence vain deluding joyes,
+The brood of folly without father bred,
+How little you bested,
+Or fill the fixed mind with all your toyes;
+Dwell in som idle brain
+And fancies fond with gaudy shapes possess,
+As thick and numberless
+As the gay motes that people the Sun Beams,
+Or likest hovering dreams
+The fickle Pensioners of Morpheus train.                             10
+But hail thou Goddess, sage and holy,
+Hail divinest Melancholy
+Whose Saintly visage is too bright
+To hit the Sense of human sight;
+And therefore to our weaker view,
+Ore laid with black staid Wisdoms hue.
+Black, but such as in esteem,
+Prince Memnons sister might beseem,
+Or that Starr'd Ethiope Queen that strove
+To set her beauties praise above                                     20
+The Sea Nymphs, and their powers offended.
+Yet thou art higher far descended,
+Thee bright-hair'd Vesta long of yore,
+To solitary Saturn bore;
+His daughter she (in Saturns raign,
+Such mixture was not held a stain)
+Oft in glimmering Bowres, and glades
+He met her, and in secret shades
+Of woody Ida's inmost grove,
+While yet there was no fear of Jove.                                 30
+Com pensive Nun, devout and pure,
+Sober, stedfast, and demure,
+All in a robe of darkest grain,
+Flowing with majestick train,
+And sable stole of Cipres Lawn,
+Over thy decent shoulders drawn.
+Com, but keep thy wonted state,
+With eev'n step, and musing gate,
+And looks commercing with the skies,
+Thy rapt soul sitting in thine eyes:                                 40
+There held in holy passion still,
+Forget thy self to Marble, till
+With a sad Leaden downward cast,
+Thou fix them on the earth as fast.
+And joyn with thee calm Peace, and Quiet,
+Spare Fast, that oft with gods doth diet,
+And hears the Muses in a ring,
+Ay round about Joves Altar sing.
+And adde to these retired Leasure,
+That in trim Gardens takes his pleasure;                             50
+But first, and chiefest, with thee bring,
+Him that yon soars on golden wing,
+Guiding the fiery-wheeled throne,
+The Cherub Contemplation,
+And the mute Silence hist along,
+'Less Philomel will daign a Song,
+In her sweetest, saddest plight,
+Smoothing the rugged brow of night,
+While Cynthia checks her Dragon yoke,
+Gently o're th'accustom'd Oke;                                       60
+Sweet Bird that shunn'st the noise of folly
+Most musical!, most melancholy!
+Thee Chauntress oft the Woods among
+I woo to hear thy eeven-Song;
+And missing thee, I walk unseen
+On the dry smooth-shaven Green,
+To behold the wandring Moon,
+Riding neer her highest noon,
+Like one that had bin led astray
+Through the Heav'ns wide pathles way;                                70
+And oft, as if her head she bow'd,
+Stooping through a fleecy cloud.
+Oft on a Plat of rising ground,
+I hear the far-off Curfeu sound,
+Over som wide-water'd shoar,
+Swinging slow with sullen roar;
+Or if the Ayr will not permit,
+Som still removed place will fit,
+Where glowing Embers through the room
+Teach light to counterfeit a gloom                                   80
+Far from all resort of mirth,
+Save the Cricket on the hearth,
+Or the Belmans drowsie charm,
+To bless the dores from nightly harm:
+Or let my Lamp at midnight hour,
+Be seen in som high lonely Towr,
+Where I may oft out-watch the Bear,
+With thrice great Hermes, or unsphear
+The spirit of Plato to unfold
+What Worlds, or what vast Regions hold                               90
+The immortal mind that hath forsook
+Her mansion in this fleshly nook:
+And of those Daemons that are found
+In fire, air, flood, or under ground,
+Whose power hath a true consent
+With planet or with Element.
+Som time let Gorgeous Tragedy
+In Scepter'd Pall com sweeping by,
+Presenting Thebs, or Pelops line,
+Or the tale of Troy divine.                                         100
+Or what (though rare) of later age,
+Ennobled hath the Buskind stage.
+But, O sad Virgin, that thy power
+Might raise Musaeus from his bower,
+Or bid the soul of Orpheus sing
+Such notes as warbled to the string,
+Drew Iron tears down Pluto's cheek,
+And made Hell grant what Love did seek.
+Or call up him that left half told
+The story of Cambuscan bold,                                        110
+Of Camball, and of Algarsife,
+And who had Canace to wife,
+That own'd the vertuous Ring and Glass,
+And of the wondrous Hors of Brass,
+On which the Tartar King did ride;
+And if ought els, great Bards beside,
+In sage and solemn tunes have sung,
+Of Turneys and of Trophies hung;
+Of Forests, and inchantments drear,
+Where more is meant then meets the ear.                             120
+Thus night oft see me in thy pale career,
+Till civil-suited Morn appeer,
+Not trickt and frounc't as she was wont,
+With the Attick Boy to hunt,
+But Cherchef't in a comly Cloud,
+While rocking Winds are Piping loud,
+Or usher'd with a shower still,
+When the gust hath blown his fill,
+Ending on the russling Leaves,
+With minute drops from off the Eaves.                               130
+And when the Sun begins to fling
+His flaring beams, me Goddes bring
+To arched walks of twilight groves,
+And shadows brown that Sylvan loves
+Of Pine, or monumental Oake,
+Where the rude Ax with heaved stroke,
+Was never heard the Nymphs to daunt,
+Or fright them from their hallow'd haunt.
+There in close covert by som Brook,
+Where no profaner eye may look,                                     140
+Hide me from Day's garish eie,
+While the Bee with Honied thie,
+That at her flowry work doth sing,
+And the Waters murmuring
+With such consort as they keep,
+Entice the dewy-feather'd Sleep;
+And let som strange mysterious dream,
+Wave at his Wings in Airy stream,
+Of lively portrature display'd,
+Softly on my eye-lids laid.                                         150
+And as I wake, sweet musick breath
+Above, about, or underneath,
+Sent by som spirit to mortals good,
+Or th'unseen Genius of the Wood.
+But let my due feet never fail,
+To walk the studious Cloysters pale,
+And love the high embowed Roof
+With antick Pillars massy proof,
+And storied Windows richly dight,
+Casting a dimm religious light.                                     160
+There let the pealing Organ blow,
+To the full voic'd Quire below,
+In Service high, and Anthems cleer,
+As may with sweetnes, through mine ear,
+Dissolve me into extasies,
+And bring all Heav'n before mine eyes.
+And may at last my weary age
+Find out the peacefull hermitage,
+The Hairy Gown and Mossy Cell,
+Where I may sit and rightly spell                                   170
+Of every Star that Heav'n doth shew,
+And every Herb that sips the dew;
+Till old  experience do attain
+To somthing like prophetic strain.
+These pleasures Melancholy give,
+And I with thee will choose to live.
+
+
+
+SONNETS.
+
+
+I
+
+O Nightingale, that on yon bloomy Spray
+Warbl'st at eeve, when all the Woods are still,
+Thou with fresh hope the Lovers heart dost fill,
+While the jolly hours lead on propitious May,
+Thy liquid notes that close the eye of Day,
+First heard before the shallow Cuccoo's bill
+Portend success in love; O if Jove's will
+Have linkt that amorous power to thy soft lay,
+Now timely sing, ere the rude Bird of Hate
+Foretell my hopeles doom in som Grove ny:                            10
+As thou from yeer to yeer hast sung too late
+For my relief; yet hadst no reason why,
+Whether the Muse, or Love call thee his mate,
+Both them I serve, and of their train am I.
+
+II
+
+Donna leggiadra il cui bel nome honora
+L'herbosa val di Rheno, e il nobil varco,
+Ben e colui d'ogni valore scarco
+Qual tuo spirto gentil non innamora,
+Che dolcemente mostra si di fuora
+De suoi atti soavi giamai parco,
+E i don', che son d'amor saette ed arco,
+La onde l' alta tua virtu s'infiora.
+Quando tu vaga parli, O lieta canti
+Che mover possa duro alpestre legno,                                 10
+Guardi ciascun a gli occhi ed a gli orecchi
+L'entrata, chi di te si truova indegno;
+Gratia sola di su gli vaglia, inanti
+Che'l disio amoroso al cuor s'invecchi.
+
+III
+
+Qual in colle aspro, al imbrunir di sera
+L'avezza giovinetta pastorella
+Va bagnando l'herbetta strana e bella
+Che mal si spande a disusata spera
+Fuor di sua natia alma primavera,
+Cosi Amor meco insu la lingua snella
+Desta il fior novo di strania favella,
+Mentre io di te, vezzosamente altera,
+Canto, dal mio buon popol non inteso
+
+
+=== SECTION 2: HINDI (TULSIDAS RAMCHARITMANAS) ===
+https://github.com/cltk/hindi_text_ltrc/blob/master/tulasidaas/Raamacharita_maanasa/1/main.txt
+जो सुमिरत सिधि होइ गन नायक करिबर बदन।
+करउ अनुग्रह सोइ बुद्धि रासि सुभ गुन सदन॥1॥
+मूक होइ बाचाल पंगु चढइ गिरिबर गहन।
+जासु कृपाँ सो दयाल द्रवउ सकल कलि मल दहन॥2॥
+नील सरोरुह स्याम तरुन अरुन बारिज नयन।
+करउ सो मम उर धाम सदा छीरसागर सयन॥3॥
+कुंद इंदु सम देह उमा रमन करुना अयन।
+जाहि दीन पर नेह करउ कृपा मर्दन मयन॥4॥
+बंदउ गुरु पद कंज कृपा सिंधु नररूप हरि।
+महामोह तम पुंज जासु बचन रबि कर निकर॥5॥
+बंदउ गुरु पद पदुम परागा। सुरुचि सुबास सरस अनुरागा॥
+अमिय मूरिमय चूरन चारू। समन सकल भव रुज परिवारू॥
+सुकृति संभु तन बिमल बिभूती। मंजुल मंगल मोद प्रसूती॥
+जन मन मंजु मुकुर मल हरनी। किएँ तिलक गुन गन बस करनी॥
+श्रीगुर पद नख मनि गन जोती। सुमिरत दिब्य द्रृष्टि हियँ होती॥
+दलन मोह तम सो सप्रकासू। बड़े भाग उर आवइ जासू॥
+उघरहिं बिमल बिलोचन ही के। मिटहिं दोष दुख भव रजनी के॥
+सूझहिं राम चरित मनि मानिक। गुपुत प्रगट जहँ जो जेहि खानिक॥
+दो0-जथा सुअंजन अंजि दृग साधक सिद्ध सुजान।
+कौतुक देखत सैल बन भूतल भूरि निधान॥1॥
+
+एहि महँ रघुपति नाम उदारा। अति पावन पुरान श्रुति सारा॥
+मंगल भवन अमंगल हारी। उमा सहित जेहि जपत पुरारी॥
+भनिति बिचित्र सुकबि कृत जोऊ। राम नाम बिनु सोह न सोऊ॥
+बिधुबदनी सब भाँति सँवारी। सोन न बसन बिना बर नारी॥
+सब गुन रहित कुकबि कृत बानी। राम नाम जस अंकित जानी॥
+सादर कहहिं सुनहिं बुध ताही। मधुकर सरिस संत गुनग्राही॥
+जदपि कबित रस एकउ नाही। राम प्रताप प्रकट एहि माहीं॥
+सोइ भरोस मोरें मन आवा। केहिं न सुसंग बडप्पनु पावा॥
+धूमउ तजइ सहज करुआई। अगरु प्रसंग सुगंध बसाई॥
+भनिति भदेस बस्तु भलि बरनी। राम कथा जग मंगल करनी॥
+छं0-मंगल करनि कलि मल हरनि तुलसी कथा रघुनाथ की॥
+गति कूर कबिता सरित की ज्यों सरित पावन पाथ की॥
+प्रभु सुजस संगति भनिति भलि होइहि सुजन मन भावनी॥
+भव अंग भूति मसान की सुमिरत सुहावनि पावनी॥
+दो0-प्रिय लागिहि अति सबहि मम भनिति राम जस संग।
+दारु बिचारु कि करइ कोउ बंदिअ मलय प्रसंग॥10(क)॥
+स्याम सुरभि पय बिसद अति गुनद करहिं सब पान।
+गिरा ग्राम्य सिय राम जस गावहिं सुनहिं सुजान॥10(ख)॥
+
+गुरु पद रज मृदु मंजुल अंजन। नयन अमिअ दृग दोष बिभंजन॥
+तेहिं करि बिमल बिबेक बिलोचन। बरनउँ राम चरित भव मोचन॥
+बंदउँ प्रथम महीसुर चरना। मोह जनित संसय सब हरना॥
+सुजन समाज सकल गुन खानी। करउँ प्रनाम सप्रेम सुबानी॥
+साधु चरित सुभ चरित कपासू। निरस बिसद गुनमय फल जासू॥
+जो सहि दुख परछिद्र दुरावा। बंदनीय जेहिं जग जस पावा॥
+मुद मंगलमय संत समाजू। जो जग जंगम तीरथराजू॥
+राम भक्ति जहँ सुरसरि धारा। सरसइ ब्रह्म बिचार प्रचारा॥
+बिधि निषेधमय कलि मल हरनी। करम कथा रबिनंदनि बरनी॥
+हरि हर कथा बिराजति बेनी। सुनत सकल मुद मंगल देनी॥
+बटु बिस्वास अचल निज धरमा। तीरथराज समाज सुकरमा॥
+सबहिं सुलभ सब दिन सब देसा। सेवत सादर समन कलेसा॥
+अकथ अलौकिक तीरथराऊ। देइ सद्य फल प्रगट प्रभाऊ॥
+दो0-सुनि समुझहिं जन मुदित मन मज्जहिं अति अनुराग।
+लहहिं चारि फल अछत तनु साधु समाज प्रयाग॥2॥
+
+मज्जन फल पेखिअ ततकाला। काक होहिं पिक बकउ मराला॥
+सुनि आचरज करै जनि कोई। सतसंगति महिमा नहिं गोई॥
+बालमीक नारद घटजोनी। निज निज मुखनि कही निज होनी॥
+जलचर थलचर नभचर नाना। जे जड़ चेतन जीव जहाना॥
+मति कीरति गति भूति भलाई। जब जेहिं जतन जहाँ जेहिं पाई॥
+सो जानब सतसंग प्रभाऊ। लोकहुँ बेद न आन उपाऊ॥
+बिनु सतसंग बिबेक न होई। राम कृपा बिनु सुलभ न सोई॥
+सतसंगत मुद मंगल मूला। सोइ फल सिधि सब साधन फूला॥
+सठ सुधरहिं सतसंगति पाई। पारस परस कुधात सुहाई॥
+बिधि बस सुजन कुसंगत परहीं। फनि मनि सम निज गुन अनुसरहीं॥
+बिधि हरि हर कबि कोबिद बानी। कहत साधु महिमा सकुचानी॥
+सो मो सन कहि जात न कैसें। साक बनिक मनि गुन गन जैसें॥
+दो0-बंदउँ संत समान चित हित अनहित नहिं कोइ।
+अंजलि गत सुभ सुमन जिमि सम सुगंध कर दोइ॥3(क)॥
+संत सरल चित जगत हित जानि सुभाउ सनेहु।
+बालबिनय सुनि करि कृपा राम चरन रति देहु॥3(ख)॥
+
+बहुरि बंदि खल गन सतिभाएँ। जे बिनु काज दाहिनेहु बाएँ॥
+पर हित हानि लाभ जिन्ह केरें। उजरें हरष बिषाद बसेरें॥
+हरि हर जस राकेस राहु से। पर अकाज भट सहसबाहु से॥
+जे पर दोष लखहिं सहसाखी। पर हित घृत जिन्ह के मन माखी॥
+तेज कृसानु रोष महिषेसा। अघ अवगुन धन धनी धनेसा॥
+उदय केत सम हित सबही के। कुंभकरन सम सोवत नीके॥
+पर अकाजु लगि तनु परिहरहीं। जिमि हिम उपल कृषी दलि गरहीं॥
+बंदउँ खल जस सेष सरोषा। सहस बदन बरनइ पर दोषा॥
+पुनि प्रनवउँ पृथुराज समाना। पर अघ सुनइ सहस दस काना॥
+बहुरि सक्र सम बिनवउँ तेही। संतत सुरानीक हित जेही॥
+बचन बज्र जेहि सदा पिआरा। सहस नयन पर दोष निहारा॥
+दो0-उदासीन अरि मीत हित सुनत जरहिं खल रीति।
+जानि पानि जुग जोरि जन बिनती करइ सप्रीति॥4॥
+
+मैं अपनी दिसि कीन्ह निहोरा। तिन्ह निज ओर न लाउब भोरा॥
+बायस पलिअहिं अति अनुरागा। होहिं निरामिष कबहुँ कि कागा॥
+बंदउँ संत असज्जन चरना। दुखप्रद उभय बीच कछु बरना॥
+बिछुरत एक प्रान हरि लेहीं। मिलत एक दुख दारुन देहीं॥
+उपजहिं एक संग जग माहीं। जलज जोंक जिमि गुन बिलगाहीं॥
+सुधा सुरा सम साधू असाधू। जनक एक जग जलधि अगाधू॥
+भल अनभल निज निज करतूती। लहत सुजस अपलोक बिभूती॥
+सुधा सुधाकर सुरसरि साधू। गरल अनल कलिमल सरि ब्याधू॥
+गुन अवगुन जानत सब कोई। जो जेहि भाव नीक तेहि सोई॥
+दो0-भलो भलाइहि पै लहइ लहइ निचाइहि नीचु।
+सुधा सराहिअ अमरताँ गरल सराहिअ मीचु॥5॥
+
+खल अघ अगुन साधू गुन गाहा। उभय अपार उदधि अवगाहा॥
+तेहि तें कछु गुन दोष बखाने। संग्रह त्याग न बिनु पहिचाने॥
+भलेउ पोच सब बिधि उपजाए। गनि गुन दोष बेद बिलगाए॥
+कहहिं बेद इतिहास पुराना। बिधि प्रपंचु गुन अवगुन साना॥
+दुख सुख पाप पुन्य दिन राती। साधु असाधु सुजाति कुजाती॥
+दानव देव ऊँच अरु नीचू। अमिअ सुजीवनु माहुरु मीचू॥
+माया ब्रह्म जीव जगदीसा। लच्छि अलच्छि रंक अवनीसा॥
+कासी मग सुरसरि क्रमनासा। मरु मारव महिदेव गवासा॥
+सरग नरक अनुराग बिरागा। निगमागम गुन दोष बिभागा॥
+दो0-जड़ चेतन गुन दोषमय बिस्व कीन्ह करतार।
+संत हंस गुन गहहिं पय परिहरि बारि बिकार॥6॥
+
+अस बिबेक जब देइ बिधाता। तब तजि दोष गुनहिं मनु राता॥
+काल सुभाउ करम बरिआई। भलेउ प्रकृति बस चुकइ भलाई॥
+सो सुधारि हरिजन जिमि लेहीं। दलि दुख दोष बिमल जसु देहीं॥
+खलउ करहिं भल पाइ सुसंगू। मिटइ न मलिन सुभाउ अभंगू॥
+लखि सुबेष जग बंचक जेऊ। बेष प्रताप पूजिअहिं तेऊ॥
+उधरहिं अंत न होइ निबाहू। कालनेमि जिमि रावन राहू॥
+किएहुँ कुबेष साधु सनमानू। जिमि जग जामवंत हनुमानू॥
+हानि कुसंग सुसंगति लाहू। लोकहुँ बेद बिदित सब काहू॥
+गगन चढ़इ रज पवन प्रसंगा। कीचहिं मिलइ नीच जल संगा॥
+साधु असाधु सदन सुक सारीं। सुमिरहिं राम देहिं गनि गारी॥
+धूम कुसंगति कारिख होई। लिखिअ पुरान मंजु मसि सोई॥
+सोइ जल अनल अनिल संघाता। होइ जलद जग जीवन दाता॥
+दो0-ग्रह भेषज जल पवन पट पाइ कुजोग सुजोग।
+होहि कुबस्तु सुबस्तु जग लखहिं सुलच्छन लोग॥7(क)॥
+सम प्रकास तम पाख दुहुँ नाम भेद बिधि कीन्ह।
+ससि सोषक पोषक समुझि जग जस अपजस दीन्ह॥7(ख)॥
+जड़ चेतन जग जीव जत सकल राममय जानि।
+बंदउँ सब के पद कमल सदा जोरि जुग पानि॥7(ग)॥
+देव दनुज नर नाग खग प्रेत पितर गंधर्ब।
+बंदउँ किंनर रजनिचर कृपा करहु अब सर्ब॥7(घ)॥
+
+आकर चारि लाख चौरासी। जाति जीव जल थल नभ बासी॥
+सीय राममय सब जग जानी। करउँ प्रनाम जोरि जुग पानी॥
+जानि कृपाकर किंकर मोहू। सब मिलि करहु छाड़ि छल छोहू॥
+निज बुधि बल भरोस मोहि नाहीं। तातें बिनय करउँ सब पाही॥
+करन चहउँ रघुपति गुन गाहा। लघु मति मोरि चरित अवगाहा॥
+सूझ न एकउ अंग उपाऊ। मन मति रंक मनोरथ राऊ॥
+मति अति नीच ऊँचि रुचि आछी। चहिअ अमिअ जग जुरइ न छाछी॥
+छमिहहिं सज्जन मोरि ढिठाई। सुनिहहिं बालबचन मन लाई॥
+जौ बालक कह तोतरि बाता। सुनहिं मुदित मन पितु अरु माता॥
+हँसिहहि कूर कुटिल कुबिचारी। जे पर दूषन भूषनधारी॥
+निज कवित केहि लाग न नीका। सरस होउ अथवा अति फीका॥
+जे पर भनिति सुनत हरषाही। ते बर पुरुष बहुत जग नाहीं॥
+जग बहु नर सर सरि सम भाई। जे निज बाढ़ि बढ़हिं जल पाई॥
+सज्जन सकृत सिंधु सम कोई। देखि पूर बिधु बाढ़इ जोई॥
+दो0-भाग छोट अभिलाषु बड़ करउँ एक बिस्वास।
+पैहहिं सुख सुनि सुजन सब खल करहहिं उपहास॥8॥
+
+खल परिहास होइ हित मोरा। काक कहहिं कलकंठ कठोरा॥
+हंसहि बक दादुर चातकही। हँसहिं मलिन खल बिमल बतकही॥
+कबित रसिक न राम पद नेहू। तिन्ह कहँ सुखद हास रस एहू॥
+भाषा भनिति भोरि मति मोरी। हँसिबे जोग हँसें नहिं खोरी॥
+प्रभु पद प्रीति न सामुझि नीकी। तिन्हहि कथा सुनि लागहि फीकी॥
+हरि हर पद रति मति न कुतरकी। तिन्ह कहुँ मधुर कथा रघुवर की॥
+राम भगति भूषित जियँ जानी। सुनिहहिं सुजन सराहि सुबानी॥
+कबि न होउँ नहिं बचन प्रबीनू। सकल कला सब बिद्या हीनू॥
+आखर अरथ अलंकृति नाना। छंद प्रबंध अनेक बिधाना॥
+भाव भेद रस भेद अपारा। कबित दोष गुन बिबिध प्रकारा॥
+कबित बिबेक एक नहिं मोरें। सत्य कहउँ लिखि कागद कोरे॥
+दो0-भनिति मोरि सब गुन रहित बिस्व बिदित गुन एक।
+सो बिचारि सुनिहहिं सुमति जिन्ह कें बिमल बिवेक॥9॥
+
+
+
+मनि मानिक मुकुता छबि जैसी। अहि गिरि गज सिर सोह न तैसी॥
+नृप किरीट तरुनी तनु पाई। लहहिं सकल सोभा अधिकाई॥
+तैसेहिं सुकबि कबित बुध कहहीं। उपजहिं अनत अनत छबि लहहीं॥
+भगति हेतु बिधि भवन बिहाई। सुमिरत सारद आवति धाई॥
+राम चरित सर बिनु अन्हवाएँ। सो श्रम जाइ न कोटि उपाएँ॥
+कबि कोबिद अस हृदयँ बिचारी। गावहिं हरि जस कलि मल हारी॥
+कीन्हें प्राकृत जन गुन गाना। सिर धुनि गिरा लगत पछिताना॥
+हृदय सिंधु मति सीप समाना। स्वाति सारदा कहहिं सुजाना॥
+जौं बरषइ बर बारि बिचारू। होहिं कबित मुकुतामनि चारू॥
+दो0-जुगुति बेधि पुनि पोहिअहिं रामचरित बर ताग।
+पहिरहिं सज्जन बिमल उर सोभा अति अनुराग॥11॥
+
+जे जनमे कलिकाल कराला। करतब बायस बेष मराला॥
+चलत कुपंथ बेद मग छाँड़े। कपट कलेवर कलि मल भाँड़ें॥
+बंचक भगत कहाइ राम के। किंकर कंचन कोह काम के॥
+तिन्ह महँ प्रथम रेख जग मोरी। धींग धरमध्वज धंधक धोरी॥
+जौं अपने अवगुन सब कहऊँ। बाढ़इ कथा पार नहिं लहऊँ॥
+ताते मैं अति अलप बखाने। थोरे महुँ जानिहहिं सयाने॥
+समुझि बिबिधि बिधि बिनती मोरी। कोउ न कथा सुनि देइहि खोरी॥
+एतेहु पर करिहहिं जे असंका। मोहि ते अधिक ते जड़ मति रंका॥
+कबि न होउँ नहिं चतुर कहावउँ। मति अनुरूप राम गुन गावउँ॥
+कहँ रघुपति के चरित अपारा। कहँ मति मोरि निरत संसारा॥
+जेहिं मारुत गिरि मेरु उड़ाहीं। कहहु तूल केहि लेखे माहीं॥
+समुझत अमित राम प्रभुताई। करत कथा मन अति कदराई॥
+दो0-सारद सेस महेस बिधि आगम निगम पुरान।
+नेति नेति कहि जासु गुन करहिं निरंतर गान॥12॥
+
+सब जानत प्रभु प्रभुता सोई। तदपि कहें बिनु रहा न कोई॥
+तहाँ बेद अस कारन राखा। भजन प्रभाउ भाँति बहु भाषा॥
+एक अनीह अरूप अनामा। अज सच्चिदानंद पर धामा॥
+ब्यापक बिस्वरूप भगवाना। तेहिं धरि देह चरित कृत नाना॥
+सो केवल भगतन हित लागी। परम कृपाल प्रनत अनुरागी॥
+जेहि जन पर ममता अति छोहू। जेहिं करुना करि कीन्ह न कोहू॥
+गई बहोर गरीब नेवाजू। सरल सबल साहिब रघुराजू॥
+बुध बरनहिं हरि जस अस जानी। करहि पुनीत सुफल निज बानी॥
+तेहिं बल मैं रघुपति गुन गाथा। कहिहउँ नाइ राम पद माथा॥
+मुनिन्ह प्रथम हरि कीरति गाई। तेहिं मग चलत सुगम मोहि भाई॥
+
+दो0-अति अपार जे सरित बर जौं नृप सेतु कराहिं।
+चढि पिपीलिकउ परम लघु बिनु श्रम पारहि जाहिं॥13॥
+
+एहि प्रकार बल मनहि देखाई। करिहउँ रघुपति कथा सुहाई॥
+ब्यास आदि कबि पुंगव नाना। जिन्ह सादर हरि सुजस बखाना॥
+चरन कमल बंदउँ तिन्ह केरे। पुरवहुँ सकल मनोरथ मेरे॥
+कलि के कबिन्ह करउँ परनामा। जिन्ह बरने रघुपति गुन ग्रामा॥
+जे प्राकृत कबि परम सयाने। भाषाँ जिन्ह हरि चरित बखाने॥
+भए जे अहहिं जे होइहहिं आगें। प्रनवउँ सबहिं कपट सब त्यागें॥
+होहु प्रसन्न देहु बरदानू। साधु समाज भनिति सनमानू॥
+जो प्रबंध बुध नहिं आदरहीं। सो श्रम बादि बाल कबि करहीं॥
+कीरति भनिति भूति भलि सोई। सुरसरि सम सब कहँ हित होई॥
+राम सुकीरति भनिति भदेसा। असमंजस अस मोहि अँदेसा॥
+तुम्हरी कृपा सुलभ सोउ मोरे। सिअनि सुहावनि टाट पटोरे॥
+दो0-सरल कबित कीरति बिमल सोइ आदरहिं सुजान।
+सहज बयर बिसराइ रिपु जो सुनि करहिं बखान॥14(क)॥
+सो न होइ बिनु बिमल मति मोहि मति बल अति थोर।
+करहु कृपा हरि जस कहउँ पुनि पुनि करउँ निहोर॥14(ख)॥
+कबि कोबिद रघुबर चरित मानस मंजु मराल।
+बाल बिनय सुनि सुरुचि लखि मोपर होहु कृपाल॥14(ग)॥
+
+सो0-बंदउँ मुनि पद कंजु रामायन जेहिं निरमयउ।
+सखर सुकोमल मंजु दोष रहित दूषन सहित॥14(घ)॥
+बंदउँ चारिउ बेद भव बारिधि बोहित सरिस।
+जिन्हहि न सपनेहुँ खेद बरनत रघुबर बिसद जसु॥14(ङ)॥
+बंदउँ बिधि पद रेनु भव सागर जेहि कीन्ह जहँ।
+संत सुधा ससि धेनु प्रगटे खल बिष बारुनी॥14(च)॥
+दो0-बिबुध बिप्र बुध ग्रह चरन बंदि कहउँ कर जोरि।
+होइ प्रसन्न पुरवहु सकल मंजु मनोरथ मोरि॥14(छ)॥
+
+पुनि बंदउँ सारद सुरसरिता। जुगल पुनीत मनोहर चरिता॥
+मज्जन पान पाप हर एका। कहत सुनत एक हर अबिबेका॥
+गुर पितु मातु महेस भवानी। प्रनवउँ दीनबंधु दिन दानी॥
+सेवक स्वामि सखा सिय पी के। हित निरुपधि सब बिधि तुलसीके॥
+कलि बिलोकि जग हित हर गिरिजा। साबर मंत्र जाल जिन्ह सिरिजा॥
+अनमिल आखर अरथ न जापू। प्रगट प्रभाउ महेस प्रतापू॥
+सो उमेस मोहि पर अनुकूला। करिहिं कथा मुद मंगल मूला॥
+सुमिरि सिवा सिव पाइ पसाऊ। बरनउँ रामचरित चित चाऊ॥
+भनिति मोरि सिव कृपाँ बिभाती। ससि समाज मिलि मनहुँ सुराती॥
+जे एहि कथहि सनेह समेता। कहिहहिं सुनिहहिं समुझि सचेता॥
+होइहहिं राम चरन अनुरागी। कलि मल रहित सुमंगल भागी॥
+दो0-सपनेहुँ साचेहुँ मोहि पर जौं हर गौरि पसाउ।
+तौ फुर होउ जो कहेउँ सब भाषा भनिति प्रभाउ॥15॥
+
+बंदउँ अवध पुरी अति पावनि। सरजू सरि कलि कलुष नसावनि॥
+प्रनवउँ पुर नर नारि बहोरी। ममता जिन्ह पर प्रभुहि न थोरी॥
+सिय निंदक अघ ओघ नसाए। लोक बिसोक बनाइ बसाए॥
+बंदउँ कौसल्या दिसि प्राची। कीरति जासु सकल जग माची॥
+प्रगटेउ जहँ रघुपति ससि चारू। बिस्व सुखद खल कमल तुसारू॥
+दसरथ राउ सहित सब रानी। सुकृत सुमंगल मूरति मानी॥
+करउँ प्रनाम करम मन बानी। करहु कृपा सुत सेवक जानी॥
+जिन्हहि बिरचि बड़ भयउ बिधाता। महिमा अवधि राम पितु माता॥
+सो0-बंदउँ अवध भुआल सत्य प्रेम जेहि राम पद।
+बिछुरत दीनदयाल प्रिय तनु तृन इव परिहरेउ॥16॥
+प्रनवउँ परिजन सहित बिदेहू। जाहि राम पद गूढ़ सनेहू॥
+जोग भोग महँ राखेउ गोई। राम बिलोकत प्रगटेउ सोई॥
+प्रनवउँ प्रथम भरत के चरना। जासु नेम ब्रत जाइ न बरना॥
+राम चरन पंकज मन जासू। लुबुध मधुप इव तजइ न पासू॥
+बंदउँ लछिमन पद जलजाता। सीतल सुभग भगत सुख दाता॥
+रघुपति कीरति बिमल पताका। दंड समान भयउ जस जाका॥
+सेष सहस्त्रसीस जग कारन। जो अवतरेउ भूमि भय टारन॥
+सदा सो सानुकूल रह मो पर। कृपासिंधु सौमित्रि गुनाकर॥
+रिपुसूदन पद कमल नमामी। सूर सुसील भरत अनुगामी॥
+महावीर बिनवउँ हनुमाना। राम जासु जस आप बखाना॥
+सो0-प्रनवउँ पवनकुमार खल बन पावक ग्यानधन।
+जासु हृदय आगार बसहिं राम सर चाप धर॥17॥
+कपिपति रीछ निसाचर राजा। अंगदादि जे कीस समाजा॥
+बंदउँ सब के चरन सुहाए। अधम सरीर राम जिन्ह पाए॥
+रघुपति चरन उपासक जेते। खग मृग सुर नर असुर समेते॥
+बंदउँ पद सरोज सब केरे। जे बिनु काम राम के चेरे॥
+सुक सनकादि भगत मुनि नारद। जे मुनिबर बिग्यान बिसारद॥
+प्रनवउँ सबहिं धरनि धरि सीसा। करहु कृपा जन जानि मुनीसा॥
+जनकसुता जग जननि जानकी। अतिसय प्रिय करुना निधान की॥
+ताके जुग पद कमल मनावउँ। जासु कृपाँ निरमल मति पावउँ॥
+पुनि मन बचन कर्म रघुनायक। चरन कमल बंदउँ सब लायक॥
+राजिवनयन धरें धनु सायक। भगत बिपति भंजन सुख दायक॥
+दो0-गिरा अरथ जल बीचि सम कहिअत भिन्न न भिन्न।
+बदउँ सीता राम पद जिन्हहि परम प्रिय खिन्न॥18॥
+
+बंदउँ नाम राम रघुवर को। हेतु कृसानु भानु हिमकर को॥
+बिधि हरि हरमय बेद प्रान सो। अगुन अनूपम गुन निधान सो॥
+महामंत्र जोइ जपत महेसू। कासीं मुकुति हेतु उपदेसू॥
+महिमा जासु जान गनराउ। प्रथम पूजिअत नाम प्रभाऊ॥
+जान आदिकबि नाम प्रतापू। भयउ सुद्ध करि उलटा जापू॥
+सहस नाम सम सुनि सिव बानी। जपि जेई पिय संग भवानी॥
+हरषे हेतु हेरि हर ही को। किय भूषन तिय भूषन ती को॥
+नाम प्रभाउ जान सिव नीको। कालकूट फलु दीन्ह अमी को॥
+दो0-बरषा रितु रघुपति भगति तुलसी सालि सुदास॥
+राम नाम बर बरन जुग सावन भादव मास॥19॥
+
+आखर मधुर मनोहर दोऊ। बरन बिलोचन जन जिय जोऊ॥
+सुमिरत सुलभ सुखद सब काहू। लोक लाहु परलोक निबाहू॥
+कहत सुनत सुमिरत सुठि नीके। राम लखन सम प्रिय तुलसी के॥
+बरनत बरन प्रीति बिलगाती। ब्रह्म जीव सम सहज सँघाती॥
+नर नारायन सरिस सुभ्राता। जग पालक बिसेषि जन त्राता॥
+भगति सुतिय कल करन बिभूषन। जग हित हेतु बिमल बिधु पूषन ।
+स्वाद तोष सम सुगति सुधा के। कमठ सेष सम धर बसुधा के॥
+जन मन मंजु कंज मधुकर से। जीह जसोमति हरि हलधर से॥
+दो0-एकु छत्रु एकु मुकुटमनि सब बरननि पर जोउ।
+तुलसी रघुबर नाम के बरन बिराजत दोउ॥20॥
+
+समुझत सरिस नाम अरु नामी। प्रीति परसपर प्रभु अनुगामी॥
+नाम रूप दुइ ईस उपाधी। अकथ अनादि सुसामुझि साधी॥
+को बड़ छोट कहत अपराधू। सुनि गुन भेद समुझिहहिं साधू॥
+देखिअहिं रूप नाम आधीना। रूप ग्यान नहिं नाम बिहीना॥
+रूप बिसेष नाम बिनु जानें। करतल गत न परहिं पहिचानें॥
+सुमिरिअ नाम रूप बिनु देखें। आवत हृदयँ सनेह बिसेषें॥
+नाम रूप गति अकथ कहानी। समुझत सुखद न परति बखानी॥
+अगुन सगुन बिच नाम सुसाखी। उभय प्रबोधक चतुर दुभाषी॥
+दो0-राम नाम मनिदीप धरु जीह देहरी द्वार।
+तुलसी भीतर बाहेरहुँ जौं चाहसि उजिआर॥21॥
+
+नाम जीहँ जपि जागहिं जोगी। बिरति बिरंचि प्रपंच बियोगी॥
+ब्रह्मसुखहि अनुभवहिं अनूपा। अकथ अनामय नाम न रूपा॥
+जाना चहहिं गूढ़ गति जेऊ। नाम जीहँ जपि जानहिं तेऊ॥
+साधक नाम जपहिं लय लाएँ। होहिं सिद्ध अनिमादिक पाएँ॥
+जपहिं नामु जन आरत भारी। मिटहिं कुसंकट होहिं सुखारी॥
+राम भगत जग चारि प्रकारा। सुकृती चारिउ अनघ उदारा॥
+चहू चतुर कहुँ नाम अधारा। ग्यानी प्रभुहि बिसेषि पिआरा॥
+चहुँ जुग चहुँ श्रुति ना प्रभाऊ। कलि बिसेषि नहिं आन उपाऊ॥
+दो0-सकल कामना हीन जे राम भगति रस लीन।
+नाम सुप्रेम पियूष हद तिन्हहुँ किए मन मीन॥22॥
+
+अगुन सगुन दुइ ब्रह्म सरूपा। अकथ अगाध अनादि अनूपा॥
+मोरें मत बड़ नामु दुहू तें। किए जेहिं जुग निज बस निज बूतें॥
+प्रोढ़ि सुजन जनि जानहिं जन की। कहउँ प्रतीति प्रीति रुचि मन की॥
+एकु दारुगत देखिअ एकू। पावक सम जुग ब्रह्म बिबेकू॥
+उभय अगम जुग सुगम नाम तें। कहेउँ नामु बड़ ब्रह्म राम तें॥
+ब्यापकु एकु ब्रह्म अबिनासी। सत चेतन धन आनँद रासी॥
+अस प्रभु हृदयँ अछत अबिकारी। सकल जीव जग दीन दुखारी॥
+नाम निरूपन नाम जतन तें। सोउ प्रगटत जिमि मोल रतन तें॥
+दो0-निरगुन तें एहि भाँति बड़ नाम प्रभाउ अपार।
+कहउँ नामु बड़ राम तें निज बिचार अनुसार॥23॥
+
+राम भगत हित नर तनु धारी। सहि संकट किए साधु सुखारी॥
+नामु सप्रेम जपत अनयासा। भगत होहिं मुद मंगल बासा॥
+राम एक तापस तिय तारी। नाम कोटि खल कुमति सुधारी॥
+रिषि हित राम सुकेतुसुता की। सहित सेन सुत कीन्ह बिबाकी॥
+सहित दोष दुख दास दुरासा। दलइ नामु जिमि रबि निसि नासा॥
+भंजेउ राम आपु भव चापू। भव भय भंजन नाम प्रतापू॥
+दंडक बनु प्रभु कीन्ह सुहावन। जन मन अमित नाम किए पावन॥।
+निसिचर निकर दले रघुनंदन। नामु सकल कलि कलुष निकंदन॥
+दो0-सबरी गीध सुसेवकनि सुगति दीन्हि रघुनाथ।
+नाम उधारे अमित खल बेद बिदित गुन गाथ॥24॥
+
+राम सुकंठ बिभीषन दोऊ। राखे सरन जान सबु कोऊ॥
+नाम गरीब अनेक नेवाजे। लोक बेद बर बिरिद बिराजे॥
+राम भालु कपि कटकु बटोरा। सेतु हेतु श्रमु कीन्ह न थोरा॥
+नामु लेत भवसिंधु सुखाहीं। करहु बिचारु सुजन मन माहीं॥
+राम सकुल रन रावनु मारा। सीय सहित निज पुर पगु धारा॥
+राजा रामु अवध रजधानी। गावत गुन सुर मुनि बर बानी॥
+सेवक सुमिरत नामु सप्रीती। बिनु श्रम प्रबल मोह दलु जीती॥
+फिरत सनेहँ मगन सुख अपनें। नाम प्रसाद सोच नहिं सपनें॥
+दो0-ब्रह्म राम तें नामु बड़ बर दायक बर दानि।
+रामचरित सत कोटि महँ लिय महेस जियँ जानि॥25॥
+मासपारायण, पहला विश्राम
+
+नाम प्रसाद संभु अबिनासी। साजु अमंगल मंगल रासी॥
+सुक सनकादि सिद्ध मुनि जोगी। नाम प्रसाद ब्रह्मसुख भोगी॥
+नारद जानेउ नाम प्रतापू। जग प्रिय हरि हरि हर प्रिय आपू॥
+नामु जपत प्रभु कीन्ह प्रसादू। भगत सिरोमनि भे प्रहलादू॥
+ध्रुवँ सगलानि जपेउ हरि नाऊँ। पायउ अचल अनूपम ठाऊँ॥
+सुमिरि पवनसुत पावन नामू। अपने बस करि राखे रामू॥
+अपतु अजामिलु गजु गनिकाऊ। भए मुकुत हरि नाम प्रभाऊ॥
+कहौं कहाँ लगि नाम बड़ाई। रामु न सकहिं नाम गुन गाई॥
+दो0-नामु राम को कलपतरु कलि कल्यान निवासु।
+जो सुमिरत भयो भाँग तें तुलसी तुलसीदासु॥26॥
+
+चहुँ जुग तीनि काल तिहुँ लोका। भए नाम जपि जीव बिसोका॥
+बेद पुरान संत मत एहू। सकल सुकृत फल राम सनेहू॥
+ध्यानु प्रथम जुग मखबिधि दूजें। द्वापर परितोषत प्रभु पूजें॥
+कलि केवल मल मूल मलीना। पाप पयोनिधि जन जन मीना॥
+नाम कामतरु काल कराला। सुमिरत समन सकल जग जाला॥
+राम नाम कलि अभिमत दाता। हित परलोक लोक पितु माता॥
+नहिं कलि करम न भगति बिबेकू। राम नाम अवलंबन एकू॥
+कालनेमि कलि कपट निधानू। नाम सुमति समरथ हनुमानू॥
+दो0-राम नाम नरकेसरी कनककसिपु कलिकाल।
+जापक जन प्रहलाद जिमि पालिहि दलि सुरसाल॥27॥
+
+भायँ कुभायँ अनख आलसहूँ। नाम जपत मंगल दिसि दसहूँ॥
+सुमिरि सो नाम राम गुन गाथा। करउँ नाइ रघुनाथहि माथा॥
+मोरि सुधारिहि सो सब भाँती। जासु कृपा नहिं कृपाँ अघाती॥
+राम सुस्वामि कुसेवकु मोसो। निज दिसि दैखि दयानिधि पोसो॥
+लोकहुँ बेद सुसाहिब रीतीं। बिनय सुनत पहिचानत प्रीती॥
+गनी गरीब ग्रामनर नागर। पंडित मूढ़ मलीन उजागर॥
+सुकबि कुकबि निज मति अनुहारी। नृपहि सराहत सब नर नारी॥
+साधु सुजान सुसील नृपाला। ईस अंस भव परम कृपाला॥
+सुनि सनमानहिं सबहि सुबानी। भनिति भगति नति गति पहिचानी॥
+यह प्राकृत महिपाल सुभाऊ। जान सिरोमनि कोसलराऊ॥
+रीझत राम सनेह निसोतें। को जग मंद मलिनमति मोतें॥
+दो0-सठ सेवक की प्रीति रुचि रखिहहिं राम कृपालु।
+उपल किए जलजान जेहिं सचिव सुमति कपि भालु॥28(क)॥
+हौहु कहावत सबु कहत राम सहत उपहास।
+साहिब सीतानाथ सो सेवक तुलसीदास॥28(ख)॥
+
+अति बड़ि मोरि ढिठाई खोरी। सुनि अघ नरकहुँ नाक सकोरी॥
+समुझि सहम मोहि अपडर अपनें। सो सुधि राम कीन्हि नहिं सपनें॥
+सुनि अवलोकि सुचित चख चाही। भगति मोरि मति स्वामि सराही॥
+कहत नसाइ होइ हियँ नीकी। रीझत राम जानि जन जी की॥
+रहति न प्रभु चित चूक किए की। करत सुरति सय बार हिए की॥
+जेहिं अघ बधेउ ब्याध जिमि बाली। फिरि सुकंठ सोइ कीन्ह कुचाली॥
+सोइ करतूति बिभीषन केरी। सपनेहुँ सो न राम हियँ हेरी॥
+ते भरतहि भेंटत सनमाने। राजसभाँ रघुबीर बखाने॥
+दो0-प्रभु तरु तर कपि डार पर ते किए आपु समान॥
+तुलसी कहूँ न राम से साहिब सीलनिधान॥29(क)॥
+राम निकाईं रावरी है सबही को नीक।
+जों यह साँची है सदा तौ नीको तुलसीक॥29(ख)॥
+एहि बिधि निज गुन दोष कहि सबहि बहुरि सिरु नाइ।
+बरनउँ रघुबर बिसद जसु सुनि कलि कलुष नसाइ॥29(ग)॥
+
+जागबलिक जो कथा सुहाई। भरद्वाज मुनिबरहि सुनाई॥
+कहिहउँ सोइ संबाद बखानी। सुनहुँ सकल सज्जन सुखु मानी॥
+संभु कीन्ह यह चरित सुहावा। बहुरि कृपा करि उमहि सुनावा॥
+सोइ सिव कागभुसुंडिहि दीन्हा। राम भगत अधिकारी चीन्हा॥
+तेहि सन जागबलिक पुनि पावा। तिन्ह पुनि भरद्वाज प्रति गावा॥
+ते श्रोता बकता समसीला। सवँदरसी जानहिं हरिलीला॥
+जानहिं तीनि काल निज ग्याना। करतल गत आमलक समाना॥
+औरउ जे हरिभगत सुजाना। कहहिं सुनहिं समुझहिं बिधि नाना॥
+दो0-मै पुनि निज गुर सन सुनी कथा सो सूकरखेत।
+समुझी नहि तसि बालपन तब अति रहेउँ अचेत॥30(क)॥
+श्रोता बकता ग्याननिधि कथा राम कै गूढ़।
+किमि समुझौं मै जीव जड़ कलि मल ग्रसित बिमूढ़॥30(ख)
+
+तदपि कही गुर बारहिं बारा। समुझि परी कछु मति अनुसारा॥
+भाषाबद्ध करबि मैं सोई। मोरें मन प्रबोध जेहिं होई॥
+जस कछु बुधि बिबेक बल मेरें। तस कहिहउँ हियँ हरि के प्रेरें॥
+निज संदेह मोह भ्रम हरनी। करउँ कथा भव सरिता तरनी॥
+बुध बिश्राम सकल जन रंजनि। रामकथा कलि कलुष बिभंजनि॥
+रामकथा कलि पंनग भरनी। पुनि बिबेक पावक कहुँ अरनी॥
+रामकथा कलि कामद गाई। सुजन सजीवनि मूरि सुहाई॥
+सोइ बसुधातल सुधा तरंगिनि। भय भंजनि भ्रम भेक भुअंगिनि॥
+असुर सेन सम नरक निकंदिनि। साधु बिबुध कुल हित गिरिनंदिनि॥
+संत समाज पयोधि रमा सी। बिस्व भार भर अचल छमा सी॥
+जम गन मुहँ मसि जग जमुना सी। जीवन मुकुति हेतु जनु कासी॥
+रामहि प्रिय पावनि तुलसी सी। तुलसिदास हित हियँ हुलसी सी॥
+सिवप्रय मेकल सैल सुता सी। सकल सिद्धि सुख संपति रासी॥
+सदगुन सुरगन अंब अदिति सी। रघुबर भगति प्रेम परमिति सी॥
+दो0- राम कथा मंदाकिनी चित्रकूट चित चारु।
+तुलसी सुभग सनेह बन सिय रघुबीर बिहारु॥31॥
+
+राम चरित चिंतामनि चारू। संत सुमति तिय सुभग सिंगारू॥
+जग मंगल गुन ग्राम राम के। दानि मुकुति धन धरम धाम के॥
+सदगुर ग्यान बिराग जोग के। बिबुध बैद भव भीम रोग के॥
+जननि जनक सिय राम प्रेम के। बीज सकल ब्रत धरम नेम के॥
+समन पाप संताप सोक के। प्रिय पालक परलोक लोक के॥
+सचिव सुभट भूपति बिचार के। कुंभज लोभ उदधि अपार के॥
+काम कोह कलिमल करिगन के। केहरि सावक जन मन बन के॥
+अतिथि पूज्य प्रियतम पुरारि के। कामद घन दारिद दवारि के॥
+मंत्र महामनि बिषय ब्याल के। मेटत कठिन कुअंक भाल के॥
+हरन मोह तम दिनकर कर से। सेवक सालि पाल जलधर से॥
+अभिमत दानि देवतरु बर से। सेवत सुलभ सुखद हरि हर से॥
+सुकबि सरद नभ मन उडगन से। रामभगत जन जीवन धन से॥
+सकल सुकृत फल भूरि भोग से। जग हित निरुपधि साधु लोग से॥
+सेवक मन मानस मराल से। पावक गंग तंरग माल से॥
+दो0-कुपथ कुतरक कुचालि कलि कपट दंभ पाषंड।
+दहन राम गुन ग्राम जिमि इंधन अनल प्रचंड॥32(क)॥
+रामचरित राकेस कर सरिस सुखद सब काहु।
+सज्जन कुमुद चकोर चित हित बिसेषि बड़ लाहु॥32(ख)॥
+
+कीन्हि प्रस्न जेहि भाँति भवानी। जेहि बिधि संकर कहा बखानी॥
+सो सब हेतु कहब मैं गाई। कथाप्रबंध बिचित्र बनाई॥
+जेहि यह कथा सुनी नहिं होई। जनि आचरजु करैं सुनि सोई॥
+कथा अलौकिक सुनहिं जे ग्यानी। नहिं आचरजु करहिं अस जानी॥
+रामकथा कै मिति जग नाहीं। असि प्रतीति तिन्ह के मन माहीं॥
+नाना भाँति राम अवतारा। रामायन सत कोटि अपारा॥
+कलपभेद हरिचरित सुहाए। भाँति अनेक मुनीसन्ह गाए॥
+करिअ न संसय अस उर आनी। सुनिअ कथा सारद रति मानी॥
+दो0-राम अनंत अनंत गुन अमित कथा बिस्तार।
+सुनि आचरजु न मानिहहिं जिन्ह कें बिमल बिचार॥33॥
+
+एहि बिधि सब संसय करि दूरी। सिर धरि गुर पद पंकज धूरी॥
+पुनि सबही बिनवउँ कर जोरी। करत कथा जेहिं लाग न खोरी॥
+सादर सिवहि नाइ अब माथा। बरनउँ बिसद राम गुन गाथा॥
+संबत सोरह सै एकतीसा। करउँ कथा हरि पद धरि सीसा॥
+नौमी भौम बार मधु मासा। अवधपुरीं यह चरित प्रकासा॥
+जेहि दिन राम जनम श्रुति गावहिं। तीरथ सकल तहाँ चलि आवहिं॥
+असुर नाग खग नर मुनि देवा। आइ करहिं रघुनायक सेवा॥
+जन्म महोत्सव रचहिं सुजाना। करहिं राम कल कीरति गाना॥
+दो0-मज्जहि सज्जन बृंद बहु पावन सरजू नीर।
+जपहिं राम धरि ध्यान उर सुंदर स्याम सरीर॥34॥
+
+दरस परस मज्जन अरु पाना। हरइ पाप कह बेद पुराना॥
+नदी पुनीत अमित महिमा अति। कहि न सकइ सारद बिमलमति॥
+राम धामदा पुरी सुहावनि। लोक समस्त बिदित अति पावनि॥
+चारि खानि जग जीव अपारा। अवध तजे तनु नहि संसारा॥
+सब बिधि पुरी मनोहर जानी। सकल सिद्धिप्रद मंगल खानी॥
+बिमल कथा कर कीन्ह अरंभा। सुनत नसाहिं काम मद दंभा॥
+रामचरितमानस एहि नामा। सुनत श्रवन पाइअ बिश्रामा॥
+मन करि विषय अनल बन जरई। होइ सुखी जौ एहिं सर परई॥
+रामचरितमानस मुनि भावन। बिरचेउ संभु सुहावन पावन॥
+त्रिबिध दोष दुख दारिद दावन। कलि कुचालि कुलि कलुष नसावन॥
+रचि महेस निज मानस राखा। पाइ सुसमउ सिवा सन भाषा॥
+तातें रामचरितमानस बर। धरेउ नाम हियँ हेरि हरषि हर॥
+कहउँ कथा सोइ सुखद सुहाई। सादर सुनहु सुजन मन लाई॥
+दो0-जस मानस जेहि बिधि भयउ जग प्रचार जेहि हेतु।
+अब सोइ कहउँ प्रसंग सब सुमिरि उमा बृषकेतु॥35॥
+
+संभु प्रसाद सुमति हियँ हुलसी। रामचरितमानस कबि तुलसी॥
+करइ मनोहर मति अनुहारी। सुजन सुचित सुनि लेहु सुधारी॥
+सुमति भूमि थल हृदय अगाधू। बेद पुरान उदधि घन साधू॥
+बरषहिं राम सुजस बर बारी। मधुर मनोहर मंगलकारी॥
+लीला सगुन जो कहहिं बखानी। सोइ स्वच्छता करइ मल हानी॥
+प्रेम भगति जो बरनि न जाई। सोइ मधुरता सुसीतलताई॥
+सो जल सुकृत सालि हित होई। राम भगत जन जीवन सोई॥
+मेधा महि गत सो जल पावन। सकिलि श्रवन मग चलेउ सुहावन॥
+भरेउ सुमानस सुथल थिराना। सुखद सीत रुचि चारु चिराना॥
+दो0-सुठि सुंदर संबाद बर बिरचे बुद्धि बिचारि।
+तेइ एहि पावन सुभग सर घाट मनोहर चारि॥36॥
+
+सप्त प्रबन्ध सुभग सोपाना। ग्यान नयन निरखत मन माना॥
+रघुपति महिमा अगुन अबाधा। बरनब सोइ बर बारि अगाधा॥
+राम सीय जस सलिल सुधासम। उपमा बीचि बिलास मनोरम॥
+पुरइनि सघन चारु चौपाई। जुगुति मंजु मनि सीप सुहाई॥
+छंद सोरठा सुंदर दोहा। सोइ बहुरंग कमल कुल सोहा॥
+अरथ अनूप सुमाव सुभासा। सोइ पराग मकरंद सुबासा॥
+सुकृत पुंज मंजुल अलि माला। ग्यान बिराग बिचार मराला॥
+धुनि अवरेब कबित गुन जाती। मीन मनोहर ते बहुभाँती॥
+अरथ धरम कामादिक चारी। कहब ग्यान बिग्यान बिचारी॥
+नव रस जप तप जोग बिरागा। ते सब जलचर चारु तड़ागा॥
+सुकृती साधु नाम गुन गाना। ते बिचित्र जल बिहग समाना॥
+संतसभा चहुँ दिसि अवँराई। श्रद्धा रितु बसंत सम गाई॥
+भगति निरुपन बिबिध बिधाना। छमा दया दम लता बिताना॥
+सम जम नियम फूल फल ग्याना। हरि पत रति रस बेद बखाना॥
+औरउ कथा अनेक प्रसंगा। तेइ सुक पिक बहुबरन बिहंगा॥
+दो0-पुलक बाटिका बाग बन सुख सुबिहंग बिहारु।
+माली सुमन सनेह जल सींचत लोचन चारु॥37॥
+
+जे गावहिं यह चरित सँभारे। तेइ एहि ताल चतुर रखवारे॥
+सदा सुनहिं सादर नर नारी। तेइ सुरबर मानस अधिकारी॥
+अति खल जे बिषई बग कागा। एहिं सर निकट न जाहिं अभागा॥
+संबुक भेक सेवार समाना। इहाँ न बिषय कथा रस नाना॥
+तेहि कारन आवत हियँ हारे। कामी काक बलाक बिचारे॥
+आवत एहिं सर अति कठिनाई। राम कृपा बिनु आइ न जाई॥
+कठिन कुसंग कुपंथ कराला। तिन्ह के बचन बाघ हरि ब्याला॥
+गृह कारज नाना जंजाला। ते अति दुर्गम सैल बिसाला॥
+बन बहु बिषम मोह मद माना। नदीं कुतर्क भयंकर नाना॥
+दो0-जे श्रद्धा संबल रहित नहि संतन्ह कर साथ।
+तिन्ह कहुँ मानस अगम अति जिन्हहि न प्रिय रघुनाथ॥38॥
+
+जौं करि कष्ट जाइ पुनि कोई। जातहिं नींद जुड़ाई होई॥
+जड़ता जाड़ बिषम उर लागा। गएहुँ न मज्जन पाव अभागा॥
+करि न जाइ सर मज्जन पाना। फिरि आवइ समेत अभिमाना॥
+जौं बहोरि कोउ पूछन आवा। सर निंदा करि ताहि बुझावा॥
+सकल बिघ्न ब्यापहि नहिं तेही। राम सुकृपाँ बिलोकहिं जेही॥
+सोइ सादर सर मज्जनु करई। महा घोर त्रयताप न जरई॥
+ते नर यह सर तजहिं न काऊ। जिन्ह के राम चरन भल भाऊ॥
+जो नहाइ चह एहिं सर भाई। सो सतसंग करउ मन लाई॥
+अस मानस मानस चख चाही। भइ कबि बुद्धि बिमल अवगाही॥
+भयउ हृदयँ आनंद उछाहू। उमगेउ प्रेम प्रमोद प्रबाहू॥
+चली सुभग कबिता सरिता सो। राम बिमल जस जल भरिता सो॥
+सरजू नाम सुमंगल मूला। लोक बेद मत मंजुल कूला॥
+नदी पुनीत सुमानस नंदिनि। कलिमल तृन तरु मूल निकंदिनि॥
+दो0-श्रोता त्रिबिध समाज पुर ग्राम नगर दुहुँ कूल।
+संतसभा अनुपम अवध सकल सुमंगल मूल॥39॥
+
+रामभगति सुरसरितहि जाई। मिली सुकीरति सरजु सुहाई॥
+सानुज राम समर जसु पावन। मिलेउ महानदु सोन सुहावन॥
+जुग बिच भगति देवधुनि धारा। सोहति सहित सुबिरति बिचारा॥
+त्रिबिध ताप त्रासक तिमुहानी। राम सरुप सिंधु समुहानी॥
+मानस मूल मिली सुरसरिही। सुनत सुजन मन पावन करिही॥
+बिच बिच कथा बिचित्र बिभागा। जनु सरि तीर तीर बन बागा॥
+उमा महेस बिबाह बराती। ते जलचर अगनित बहुभाँती॥
+रघुबर जनम अनंद बधाई। भवँर तरंग मनोहरताई॥
+दो0-बालचरित चहु बंधु के बनज बिपुल बहुरंग।
+नृप रानी परिजन सुकृत मधुकर बारिबिहंग॥40॥
+
+सीय स्वयंबर कथा सुहाई। सरित सुहावनि सो छबि छाई॥
+नदी नाव पटु प्रस्न अनेका। केवट कुसल उतर सबिबेका॥
+सुनि अनुकथन परस्पर होई। पथिक समाज सोह सरि सोई॥
+घोर धार भृगुनाथ रिसानी। घाट सुबद्ध राम बर बानी॥
+सानुज राम बिबाह उछाहू। सो सुभ उमग सुखद सब काहू॥
+कहत सुनत हरषहिं पुलकाहीं। ते सुकृती मन मुदित नहाहीं॥
+राम तिलक हित मंगल साजा। परब जोग जनु जुरे समाजा॥
+काई कुमति केकई केरी। परी जासु फल बिपति घनेरी॥
+दो0-समन अमित उतपात सब भरतचरित जपजाग।
+कलि अघ खल अवगुन कथन ते जलमल बग काग॥41॥
+
+कीरति सरित छहूँ रितु रूरी। समय सुहावनि पावनि भूरी॥
+हिम हिमसैलसुता सिव ब्याहू। सिसिर सुखद प्रभु जनम उछाहू॥
+बरनब राम बिबाह समाजू। सो मुद मंगलमय रितुराजू॥
+ग्रीषम दुसह राम बनगवनू। पंथकथा खर आतप पवनू॥
+बरषा घोर निसाचर रारी। सुरकुल सालि सुमंगलकारी॥
+राम राज सुख बिनय बड़ाई। बिसद सुखद सोइ सरद सुहाई॥
+सती सिरोमनि सिय गुनगाथा। सोइ गुन अमल अनूपम पाथा॥
+भरत सुभाउ सुसीतलताई। सदा एकरस बरनि न जाई॥
+दो0- अवलोकनि बोलनि मिलनि प्रीति परसपर हास।
+भायप भलि चहु बंधु की जल माधुरी सुबास॥42॥
+
+आरति बिनय दीनता मोरी। लघुता ललित सुबारि न थोरी॥
+अदभुत सलिल सुनत गुनकारी। आस पिआस मनोमल हारी॥
+राम सुप्रेमहि पोषत पानी। हरत सकल कलि कलुष गलानौ॥
+भव श्रम सोषक तोषक तोषा। समन दुरित दुख दारिद दोषा॥
+काम कोह मद मोह नसावन। बिमल बिबेक बिराग बढ़ावन॥
+सादर मज्जन पान किए तें। मिटहिं पाप परिताप हिए तें॥
+जिन्ह एहि बारि न मानस धोए। ते कायर कलिकाल बिगोए॥
+तृषित निरखि रबि कर भव बारी। फिरिहहि मृग जिमि जीव दुखारी॥
+दो0-मति अनुहारि सुबारि गुन गनि मन अन्हवाइ।
+सुमिरि भवानी संकरहि कह कबि कथा सुहाइ॥43(क)॥
+
+अब रघुपति पद पंकरुह हियँ धरि पाइ प्रसाद ।
+कहउँ जुगल मुनिबर्ज कर मिलन सुभग संबाद॥43(ख)॥
+भरद्वाज मुनि बसहिं प्रयागा। तिन्हहि राम पद अति अनुरागा॥
+तापस सम दम दया निधाना। परमारथ पथ परम सुजाना॥
+माघ मकरगत रबि जब होई। तीरथपतिहिं आव सब कोई॥
+देव दनुज किंनर नर श्रेनी। सादर मज्जहिं सकल त्रिबेनीं॥
+पूजहि माधव पद जलजाता। परसि अखय बटु हरषहिं गाता॥
+भरद्वाज आश्रम अति पावन। परम रम्य मुनिबर मन भावन॥
+तहाँ होइ मुनि रिषय समाजा। जाहिं जे मज्जन तीरथराजा॥
+मज्जहिं प्रात समेत उछाहा। कहहिं परसपर हरि गुन गाहा॥
+दो0-ब्रह्म निरूपम धरम बिधि बरनहिं तत्त्व बिभाग।
+
+कहहिं भगति भगवंत कै संजुत ग्यान बिराग॥44॥
+
+एहि प्रकार भरि माघ नहाहीं। पुनि सब निज निज आश्रम जाहीं॥
+प्रति संबत अति होइ अनंदा। मकर मज्जि गवनहिं मुनिबृंदा॥
+एक बार भरि मकर नहाए। सब मुनीस आश्रमन्ह सिधाए॥
+जगबालिक मुनि परम बिबेकी। भरव्दाज राखे पद टेकी॥
+सादर चरन सरोज पखारे। अति पुनीत आसन बैठारे॥
+करि पूजा मुनि सुजस बखानी। बोले अति पुनीत मृदु बानी॥
+नाथ एक संसउ बड़ मोरें। करगत बेदतत्व सबु तोरें॥
+कहत सो मोहि लागत भय लाजा। जौ न कहउँ बड़ होइ अकाजा॥
+दो0-संत कहहि असि नीति प्रभु श्रुति पुरान मुनि गाव।
+होइ न बिमल बिबेक उर गुर सन किएँ दुराव॥45॥
+
+अस बिचारि प्रगटउँ निज मोहू। हरहु नाथ करि जन पर छोहू॥
+रास नाम कर अमित प्रभावा। संत पुरान उपनिषद गावा॥
+संतत जपत संभु अबिनासी। सिव भगवान ग्यान गुन रासी॥
+आकर चारि जीव जग अहहीं। कासीं मरत परम पद लहहीं॥
+सोपि राम महिमा मुनिराया। सिव उपदेसु करत करि दाया॥
+रामु कवन प्रभु पूछउँ तोही। कहिअ बुझाइ कृपानिधि मोही॥
+एक राम अवधेस कुमारा। तिन्ह कर चरित बिदित संसारा॥
+नारि बिरहँ दुखु लहेउ अपारा। भयहु रोषु रन रावनु मारा॥
+दो0-प्रभु सोइ राम कि अपर कोउ जाहि जपत त्रिपुरारि।
+सत्यधाम सर्बग्य तुम्ह कहहु बिबेकु बिचारि॥46॥
+
+जैसे मिटै मोर भ्रम भारी। कहहु सो कथा नाथ बिस्तारी॥
+जागबलिक बोले मुसुकाई। तुम्हहि बिदित रघुपति प्रभुताई॥
+राममगत तुम्ह मन क्रम बानी। चतुराई तुम्हारी मैं जानी॥
+चाहहु सुनै राम गुन गूढ़ा। कीन्हिहु प्रस्न मनहुँ अति मूढ़ा॥
+तात सुनहु सादर मनु लाई। कहउँ राम कै कथा सुहाई॥
+महामोहु महिषेसु बिसाला। रामकथा कालिका कराला॥
+रामकथा ससि किरन समाना। संत चकोर करहिं जेहि पाना॥
+ऐसेइ संसय कीन्ह भवानी। महादेव तब कहा बखानी॥
+दो0-कहउँ सो मति अनुहारि अब उमा संभु संबाद।
+भयउ समय जेहि हेतु जेहि सुनु मुनि मिटिहि बिषाद॥47॥
+
+एक बार त्रेता जुग माहीं। संभु गए कुंभज रिषि पाहीं॥
+संग सती जगजननि भवानी। पूजे रिषि अखिलेस्वर जानी॥
+रामकथा मुनीबर्ज बखानी। सुनी महेस परम सुखु मानी॥
+रिषि पूछी हरिभगति सुहाई। कही संभु अधिकारी पाई॥
+कहत सुनत रघुपति गुन गाथा। कछु दिन तहाँ रहे गिरिनाथा॥
+मुनि सन बिदा मागि त्रिपुरारी। चले भवन सँग दच्छकुमारी॥
+तेहि अवसर भंजन महिभारा। हरि रघुबंस लीन्ह अवतारा॥
+पिता बचन तजि राजु उदासी। दंडक बन बिचरत अबिनासी॥
+दो0-ह्दयँ बिचारत जात हर केहि बिधि दरसनु होइ।
+गुप्त रुप अवतरेउ प्रभु गएँ जान सबु कोइ॥48(क)॥
+
+सो0-संकर उर अति छोभु सती न जानहिं मरमु सोइ॥
+तुलसी दरसन लोभु मन डरु लोचन लालची॥48(ख)॥
+रावन मरन मनुज कर जाचा। प्रभु बिधि बचनु कीन्ह चह साचा॥
+जौं नहिं जाउँ रहइ पछितावा। करत बिचारु न बनत बनावा॥
+एहि बिधि भए सोचबस ईसा। तेहि समय जाइ दससीसा॥
+लीन्ह नीच मारीचहि संगा। भयउ तुरत सोइ कपट कुरंगा॥
+करि छलु मूढ़ हरी बैदेही। प्रभु प्रभाउ तस बिदित न तेही॥
+मृग बधि बन्धु सहित हरि आए। आश्रमु देखि नयन जल छाए॥
+बिरह बिकल नर इव रघुराई। खोजत बिपिन फिरत दोउ भाई॥
+कबहूँ जोग बियोग न जाकें। देखा प्रगट बिरह दुख ताकें॥
+दो0-अति विचित्र रघुपति चरित जानहिं परम सुजान।
+जे मतिमंद बिमोह बस हृदयँ धरहिं कछु आन॥49॥
+
+संभु समय तेहि रामहि देखा। उपजा हियँ अति हरपु बिसेषा॥
+भरि लोचन छबिसिंधु निहारी। कुसमय जानिन कीन्हि चिन्हारी॥
+जय सच्चिदानंद जग पावन। अस कहि चलेउ मनोज नसावन॥
+चले जात सिव सती समेता। पुनि पुनि पुलकत कृपानिकेता॥
+सतीं सो दसा संभु कै देखी। उर उपजा संदेहु बिसेषी॥
+संकरु जगतबंद्य जगदीसा। सुर नर मुनि सब नावत सीसा॥
+तिन्ह नृपसुतहि नह परनामा। कहि सच्चिदानंद परधमा॥
+भए मगन छबि तासु बिलोकी। अजहुँ प्रीति उर रहति न रोकी॥
+दो0-ब्रह्म जो व्यापक बिरज अज अकल अनीह अभेद।
+सो कि देह धरि होइ नर जाहि न जानत वेद॥ 50॥ 
+
+चौ०-बिष्नु जो सुर हित नरतनु धारी। सोउ सर्बग्य जथा त्रिपुरारी॥
+खोजइ सो कि अग्य इव नारी। ग्यानधाम श्रीपति असुरारी॥१॥
+संभुगिरा पुनि मृषा न होई। सिव सर्बग्य जान सबु कोई॥
+अस संसय मन भयउ अपारा। होई न हृदयँ प्रबोध प्रचारा॥२॥
+जद्यपि प्रगट न कहेउ भवानी। हर अंतरजामी सब जानी॥
+सुनहि सती तव नारि सुभाऊ। संसय अस न धरिअ उर काऊ॥३॥
+जासु कथा कुभंज रिषि गाई। भगति जासु मैं मुनिहि सुनाई॥
+सोउ मम इष्टदेव रघुबीरा। सेवत जाहि सदा मुनि धीरा॥४॥
+छं०-मुनि धीर जोगी सिद्ध संतत बिमल मन जेहि ध्यावहीं।
+कहि नेति निगम पुरान आगम जासु कीरति गावहीं॥
+सोइ रामु ब्यापक ब्रह्म भुवन निकाय पति माया धनी।
+अवतरेउ अपने भगत हित निजतंत्र नित रघुकुलमनि॥
+सो०-लाग न उर उपदेसु जदपि कहेउ सिवँ बार बहु।
+बोले बिहसि महेसु हरिमाया बलु जानि जियँ॥५१॥
+
+चौ०-जौं तुम्हरें मन अति संदेहू। तौ किन जाइ परीछा लेहू॥
+तब लगि बैठ अहउँ बटछाहिं। जब लगि तुम्ह ऐहहु मोहि पाहीं॥१॥
+जैसें जाइ मोह भ्रम भारी। करेहु सो जतनु बिबेक बिचारी॥
+चलीं सती सिव आयसु पाई। करहिं बिचारु करौं का भाई॥२॥
+इहाँ संभु अस मन अनुमाना। दच्छसुता कहुँ नहिं कल्याना॥
+मोरेहु कहें न संसय जाहीं। बिधि बिपरीत भलाई नाहीं॥३॥
+होइहि सोइ जो राम रचि राखा। को करि तर्क बढ़ावै साखा॥
+अस कहि लगे जपन हरिनामा। गई सती जहँ प्रभु सुखधामा॥४॥
+दो०-पुनि पुनि हृदयँ विचारु करि धरि सीता कर रुप।
+आगें होइ चलि पंथ तेहि जेहिं आवत नरभूप॥५२॥
+
+चौ०-लछिमन दीख उमाकृत बेषा। चकित भए भ्रम हृदयँ बिसेषा॥
+कहि न सकत कछु अति गंभीरा। प्रभु प्रभाउ जानत मतिधीरा॥१॥
+सती कपटु जानेउ सुरस्वामी। सबदरसी सब अंतरजामी॥
+सुमिरत जाहि मिटइ अग्याना। सोइ सरबग्य रामु भगवाना॥२॥
+सती कीन्ह चह तहँहुँ दुराऊ। देखहु नारि सुभाव प्रभाऊ॥
+निज माया बलु हृदयँ बखानी। बोले बिहसि रामु मृदु बानी॥३॥
+जोरि पानि प्रभु कीन्ह प्रनामू। पिता समेत लीन्ह निज नामू॥
+कहेउ बहोरि कहाँ बृषकेतू। बिपिन अकेलि फिरहु केहि हेतू॥४॥
+दो०-राम बचन मृदु गूढ़ सुनि उपजा अति संकोचु।
+सती सभीत महेस पहिं चलीं हृदयँ बड़ सोचु॥५३॥
+
+चौ०-मैं संकर कर कहा न माना। निज अग्यानु राम पर आना॥
+जाइ उतरु अब देहउँ काहा। उर उपजा अति दारुन दाहा॥१॥
+जाना राम सतीं दुखु पावा। निज प्रभाउ कछु प्रगटि जनावा॥
+सतीं दीख कौतुकु मग जाता। आगें रामु सहित श्री भ्राता॥२॥
+फिरि चितवा पाछें प्रभु देखा। सहित बंधु सिय सुंदर वेषा॥
+जहँ चितवहिं तहँ प्रभु आसीना। सेवहिं सिद्ध मुनीस प्रबीना॥३॥
+देखे सिव बिधि बिष्नु अनेका। अमित प्रभाउ एक तें एका॥
+बंदत चरन करत प्रभु सेवा। बिबिध बेष देखे सब देवा॥४॥
+दो०-सती बिधात्री इंदिरा देखीं अमित अनूप।
+जेहिं जेहिं बेष अजादि सुर तेहि तेहि तन अनुरूप॥५४॥
+
+चौ०-देखे जहँ तहँ रघुपति जेते। सक्तिन्ह सहित सकल सुर तेते॥
+जीव चराचर जो संसारा। देखे सकल अनेक प्रकारा॥१॥
+पूजहिं प्रभुहि देव बहु बेषा। राम रूप दूसर नहिं देखा॥
+अवलोके रघुपति बहुतेरे। सीता सहित न बेष घनेरे॥२॥
+सोइ रघुबर सोइ लछिमनु सीता। देखि सती अति भई सभीता॥
+हृदय कंप तन सुधि कछु नाहीं। नयन मूदि बैठीं मग माहीं॥३॥
+बहुरि बिलोकेउ नयन उघारी। कछु न दीख तहँ दच्छकुमारी॥
+पुनि पुनि नाइ राम पद सीसा। चलीं तहाँ जहँ रहे गिरीसा॥४॥
+दो०-गई समीप महेस तब हँसि पूछी कुसलात।
+लीन्हि परीछा कवन बिधि कहहु सत्य सब बात॥५५॥
+मासपारायण, दूसरा विश्राम
+
+चौ०-सतीं समुझि रघुबीर प्रभाऊ। भय बस सिव सन कीन्ह दुराऊ॥
+कछु न परीछा लीन्हि गोसाईं। कीन्ह प्रनामु तुम्हारिहि नाईं॥१॥
+जो तुम्ह कहा सो मृषा न होई। मोरें मन प्रतीति अति सोई॥
+तब संकर देखेउ धरि ध्याना। सतीं जो कीन्ह चरित सबु जाना॥२॥
+बहुरि राममायहि सिरु नावा। प्रेरि सतिहि जेहिं झूँठ कहावा॥
+हरि इच्छा भावी बलवाना। हृदयँ बिचारत संभु सुजाना॥३॥
+सतीं कीन्ह सीता कर बेषा। सिव उर भयउ बिषाद बिसेषा॥
+जौं अब करउँ सती सन प्रीती। मिटइ भगति पथु होइ अनीती॥४॥
+दो०-परम पुनीत न जाइ तजि किएँ प्रेम बड़ पापु।
+प्रगटि न कहत महेसु कछु हृदयँ अधिक संतापु॥५६॥
+
+चौ०-तब संकर प्रभु पद सिरु नावा। सुमिरत रामु हृदयँ अस आवा॥
+एहिं तन सतिहि भेट मोहि नाहीं। सिव संकल्पु कीन्ह मन माहीं॥१॥
+अस बिचारि संकरु मतिधीरा। चले भवन सुमिरत रघुबीरा॥
+चलत गगन भै गिरा सुहाई। जय महेस भलि भगति दृढ़ाई॥२॥
+अस पन तुम्ह बिनु करइ को आना। रामभगत समरथ भगवाना॥
+सुनि नभगिरा सती उर सोचा। पूछा सिवहि समेत सकोचा॥३॥
+कीन्ह कवन पन कहहु कृपाला। सत्यधाम प्रभु दीनदयाला॥
+जदपि सतीं पूछा बहु भाँती। तदपि न कहेउ त्रिपुर आराती॥४॥
+दो०-सतीं हृदय अनुमान किय सबु जानेउ सर्बग्य।
+कीन्ह कपटु मैं संभु सन नारि सहज जड़ अग्य॥५७क॥
+सो०-जलु पय सरिस बिकाइ देखहु प्रीति कि रीति भलि।
+बिलग होइ रसु जाइ कपट खटाई परत पुनि॥५७ख॥
+
+चौ०-हृदयँ सोचु समुझत निज करनी। चिंता अमित जाइ नहि बरनी॥
+कृपासिंधु सिव परम अगाधा। प्रगट न कहेउ मोर अपराधा॥१॥
+संकर रुख अवलोकि भवानी। प्रभु मोहि तजेउ हृदयँ अकुलानी॥
+निज अघ समुझि न कछु कहि जाई। तपइ अवाँ इव उर अधिकाई॥२॥
+सतिहि ससोच जानि बृषकेतू। कहीं कथा सुंदर सुख हेतू॥
+बरनत पंथ बिबिध इतिहासा। बिस्वनाथ पहुँचे कैलासा॥३॥
+तहँ पुनि संभु समुझि पन आपन। बैठे बट तर करि कमलासन॥
+संकर सहज सरुप सम्हारा। लागि समाधि अखंड अपारा॥४॥
+दो०-सती बसहि कैलास तब अधिक सोचु मन माहिं।
+मरमु न कोऊ जान कछु जुग सम दिवस सिराहिं॥५८॥
+
+चौ०-नित नव सोचु सतीं उर भारा। कब जैहउँ दुख सागर पारा॥
+मैं जो कीन्ह रघुपति अपमाना। पुनि पतिबचनु मृषा करि जाना॥१॥
+सो फलु मोहि बिधाताँ दीन्हा। जो कछु उचित रहा सोइ कीन्हा॥
+अब बिधि अस बूझिअ नहिं तोही। संकर बिमुख जिआवसि मोही॥२॥
+कहि न जाई कछु हृदय गलानी। मन महुँ रामहि सुमिर सयानी॥
+जौं प्रभु दीनदयालु कहावा। आरति हरन बेद जसु गावा॥३॥
+तौ मैं बिनय करउँ कर जोरी। छूटउ बेगि देह यह मोरी॥
+जौं मोरे सिव चरन सनेहू। मन क्रम बचन सत्य ब्रतु एहू॥४॥
+दो०- तौ सबदरसी सुनिअ प्रभु करउ सो बेगि उपाइ।
+होइ मरनु जेहि बिनहिं श्रम दुसह बिपत्ति बिहाइ॥५९॥
+
+चौ०-एहि बिधि दुखित प्रजेसकुमारी। अकथनीय दारुन दुखु भारी॥
+बीतें संबत सहस सतासी। तजी समाधि संभु अबिनासी॥१॥
+राम नाम सिव सुमिरन लागे। जानेउ सतीं जगतपति जागे॥
+जाइ संभु पद बंदनु कीन्हा। सनमुख संकर आसनु दीन्हा॥२॥
+लगे कहन हरिकथा रसाला। दच्छ प्रजेस भए तेहि काला॥
+देखा बिधि बिचारि सब लायक। दच्छहि कीन्ह प्रजापति नायक॥३॥
+बड़ अधिकार दच्छ जब पावा। अति अभिमानु हृदयँ तब आवा॥
+नहिं कोउ अस जनमा जग माहीं। प्रभुता पाइ जाहि मद नाहीं॥४॥
+दो०- दच्छ लिए मुनि बोलि सब करन लगे बड़ जाग।
+नेवते सादर सकल सुर जे पावत मख भाग॥६०॥
+
+चौ०-किंनर नाग सिद्ध गंधर्बा। बधुन्ह समेत चले सुर सर्बा॥
+बिष्नु बिरंचि महेसु बिहाई। चले सकल सुर जान बनाई॥१॥
+सतीं बिलोके ब्योम बिमाना। जात चले सुंदर बिधि नाना॥
+सुर सुंदरी करहिं कल गाना। सुनत श्रवन छूटहिं मुनि ध्याना॥२॥
+पूछेउ तब सिवँ कहेउ बखानी। पिता जग्य सुनि कछु हरषानी॥
+जौं महेसु मोहि आयसु देहीं। कछु दिन जाइ रहौं मिस एहीं॥३॥
+पति परित्याग हृदयँ दुखु भारी। कहइ न निज अपराध बिचारी॥
+बोली सती मनोहर बानी। भय संकोच प्रेम रस सानी॥४॥
+दो०-पिता भवन उत्सव परम जौं प्रभु आयसु होइ।
+तौ मै जाउँ कृपायतन सादर देखन सोइ॥६१॥
+
+चौ०-कहेहु नीक मोरेहुँ मन भावा। यह अनुचित नहिं नेवत पठावा॥
+दच्छ सकल निज सुता बोलाईं। हमरें बयर तुम्हउ बिसराईं॥१॥
+ब्रह्मसभाँ हम सन दुखु माना। तेहि तें अजहुँ करहिं अपमाना॥
+जौं बिनु बोलें जाहु भवानी। रहइ न सीलु सनेहु न कानी॥२॥
+जदपि मित्र प्रभु पितु गुर गेहा। जाइअ बिनु बोलेहुँ न सँदेहा॥
+तदपि बिरोध मान जहँ कोई। तहाँ गएँ कल्यानु न होई॥३॥
+भाँति अनेक संभु समुझावा। भावी बस न ग्यानु उर आवा॥
+कह प्रभु जाहु जो बिनहिं बोलाएँ। नहिं भलि बात हमारे भाएँ॥४॥
+दो०-कहि देखा हर जतन बहु रहइ न दच्छकुमारि।
+दिए मुख्य गन संग तब बिदा कीन्ह त्रिपुरारि॥६२॥
+
+चौ०-पिता भवन जब गई भवानी। दच्छ त्रास काहुँ न सनमानी॥
+सादर भलेहिं मिली एक माता। भगिनीं मिलीं बहुत मुसुकाता॥१॥
+दच्छ न कछु पूछी कुसलाता। सतिहि बिलोकि जरे सब गाता॥
+सतीं जाइ देखेउ तब जागा। कतहुँ न दीख संभु कर भागा॥२॥
+तब चित चढ़ेउ जो संकर कहेऊ। प्रभु अपमानु समुझि उर दहेऊ॥
+पाछिल दुखु न हृदयँ अस ब्यापा। जस यह भयउ महा परितापा॥३॥
+जद्यपि जग दारुन दुख नाना। सब तें कठिन जाति अवमाना॥
+समुझि सो सतिहि भयउ अति क्रोधा। बहु बिधि जननीं कीन्ह प्रबोधा॥४॥
+दो०-सिव अपमानु न जाइ सहि हृदयँ न होइ प्रबोध।
+सकल सभहि हठि हटकि तब बोलीं बचन सक्रोध॥६३॥
+
+चौ०-सुनहु सभासद सकल मुनिंदा। कही सुनी जिन्ह संकर निंदा॥
+सो फलु तुरत लहब सब काहूँ। भली भाँति पछिताब पिताहूँ॥१॥
+संत संभु श्रीपति अपबादा। सुनिअ जहाँ तहँ असि मरजादा॥
+काटिअ तासु जीभ जो बसाई। श्रवन मूदि न त चलिअ पराई॥२॥
+जगदातमा महेसु पुरारी। जगत जनक सब के हितकारी॥
+पिता मंदमति निंदत तेही। दच्छ सुक्र संभव यह देही॥३॥
+तजिहउँ तुरत देह तेहि हेतू। उर धरि चंद्रमौलि बृषकेतू॥
+अस कहि जोग अगिनि तनु जारा। भयउ सकल मख हाहाकारा॥४॥
+दो०-सती मरनु सुनि संभु गन लगे करन मख खीस।
+जग्य बिधंस बिलोकि भृगु रच्छा कीन्हि मुनीस॥६४॥
+
+चौ०-समाचार सब संकर पाए। बीरभद्रु करि कोप पठाए॥
+जग्य बिधंस जाइ तिन्ह कीन्हा। सकल सुरन्ह बिधिवत फलु दीन्हा॥१॥
+भे जगबिदित दच्छ गति सोई। जसि कछु संभु बिमुख कै होई॥
+यह इतिहास सकल जग जानी। ताते मैं संक्षेप बखानी॥२॥
+सतीं मरत हरि सन बरु मागा। जनम जनम सिव पद अनुरागा॥
+तेहि कारन हिमगिरि गृह जाई। जनमीं पारबती तनु पाई॥३॥
+जब तें उमा सैल गृह जाईं। सकल सिद्धि संपति तहँ छाई॥
+जहँ तहँ मुनिन्ह सुआश्रम कीन्हे। उचित बास हिम भूधर दीन्हे॥४॥
+दो०-सदा सुमन फल सहित सब द्रुम नव नाना जाति।
+प्रगटीं सुंदर सैल पर मनि आकर बहु भाँति॥६५॥
+
+चौ०-सरिता सब पुनीत जलु बहहीं। खग मृग मधुप सुखी सब रहहीं॥
+सहज बयरु सब जीवन्ह त्यागा। गिरि पर सकल करहि अनुरागा॥१॥
+सोह सैल गिरिजा गृह आएँ। जिमि जनु रामभगति के पाएँ॥
+नित नूतन मंगल गृह तासू। ब्रह्मादिक गावहिं जसु जासू॥२॥
+नारद समाचार सब पाए। कौतुकहीं गिरि गेह सिधाए॥
+सैलराज बड़ आदर कीन्हा। पद पखारि बर आसनु दीन्हा॥३॥
+नारि सहित मुनि पद सिरु नावा। चरन सलिल सबु भवनु सिंचावा॥
+निज सौभाग्य बहुत गिरि बरना। सुता बोलि मेली मुनि चरना॥४॥
+दो०-त्रिकालग्य सर्बग्य तुम्ह गति सर्बत्र तुम्हारि॥
+कहहु सुता के दोष गुन मुनिबर हृदयँ बिचारि॥६६॥
+
+चौ०-कह मुनि बिहसि गूढ़ मृदु बानी। सुता तुम्हारि सकल गुन खानी॥
+सुंदर सहज सुसील सयानी। नाम उमा अंबिका भवानी॥१॥
+सब लच्छन संपन्न कुमारी। होइहि संतत पियहि पिआरी॥
+सदा अचल एहि कर अहिवाता। एहि तें जसु पैहहिं पितु माता॥२॥
+होइहि पूज्य सकल जग माहीं। एहि सेवत कछु दुर्लभ नाहीं॥
+एहि कर नामु सुमिरि संसारा। त्रिय चढ़हहिँ पतिब्रत असिधारा॥३॥
+सैल सुलच्छन सुता तुम्हारी। सुनहु जे अब अवगुन दुइ चारी॥
+अगुन अमान मातु पितु हीना। उदासीन सब संसय छीना॥४॥
+दो०-जोगी जटिल अकाम मन नगन अमंगल बेष॥
+अस स्वामी एहि कहँ मिलिहि परी हस्त असि रेख॥६७॥
+
+चौ०-सुनि मुनि गिरा सत्य जियँ जानी। दुख दंपतिहि उमा हरषानी॥
+नारदहुँ यह भेदु न जाना। दसा एक समुझब बिलगाना॥१॥
+सकल सखीं गिरिजा गिरि मैना। पुलक सरीर भरे जल नैना॥
+होइ न मृषा देवरिषि भाषा। उमा सो बचनु हृदयँ धरि राखा॥२॥
+उपजेउ सिव पद कमल सनेहू। मिलन कठिन मन भा संदेहू॥
+जानि कुअवसरु प्रीति दुराई। सखी उछँग बैठी पुनि जाई॥३॥
+झूठि न होइ देवरिषि बानी। सोचहि दंपति सखीं सयानी॥
+उर धरि धीर कहइ गिरिराऊ। कहहु नाथ का करिअ उपाऊ॥४॥
+दो०-कह मुनीस हिमवंत सुनु जो बिधि लिखा लिलार।
+देव दनुज नर नाग मुनि कोउ न मेटनिहार॥६८॥
+
+चौ०-तदपि एक मैं कहउँ उपाई। होइ करै जौं दैउ सहाई॥
+जस बरु मैं बरनेउँ तुम्ह पाहीं। मिलहि उमहि तस संसय नाहीं॥१॥
+जे जे बर के दोष बखाने। ते सब सिव पहि मैं अनुमाने॥
+जौं बिबाहु संकर सन होई। दोषउ गुन सम कह सबु कोई॥२॥
+जौं अहि सेज सयन हरि करहीं। बुध कछु तिन्ह कर दोषु न धरहीं॥
+भानु कृसानु सर्ब रस खाहीं। तिन्ह कहँ मंद कहत कोउ नाहीं॥३॥
+सुभ अरु असुभ सलिल सब बहई। सुरसरि कोउ अपुनीत न कहई॥
+समरथ कहुँ नहिं दोषु गोसाई। रबि पावक सुरसरि की नाईं॥४॥
+दो०-जौं अस हिसिषा करहिं नर जड़ि बिबेक अभिमान।
+परहिं कलप भरि नरक महुँ जीव कि ईस समान॥६९॥
+
+चौ०-सुरसरि जल कृत बारुनि जाना। कबहुँ न संत करहिं तेहि पाना॥
+सुरसरि मिलें सो पावन जैसें। ईस अनीसहि अंतरु तैसें॥१॥
+संभु सहज समरथ भगवाना। एहि बिबाहँ सब बिधि कल्याना॥
+दुराराध्य पै अहहिं महेसू। आसुतोष पुनि किएँ कलेसू॥२॥
+जौं तपु करै कुमारि तुम्हारी। भाविउ मेटि सकहिं त्रिपुरारी॥
+जद्यपि बर अनेक जग माहीं। एहि कहँ सिव तजि दूसर नाहीं॥३॥
+बर दायक प्रनतारति भंजन। कृपासिंधु सेवक मन रंजन॥
+इच्छित फल बिनु सिव अवराधें। लहिअ न कोटि जोग जप साधें॥४॥
+दो०-अस कहि नारद सुमिरि हरि गिरिजहि दीन्हि असीस।
+होइहि यह कल्यान अब संसय तजहु गिरीस॥७०॥
+
+चौ०-कहि अस ब्रह्मभवन मुनि गयऊ। आगिल चरित सुनहु जस भयऊ॥
+पतिहि एकांत पाइ कह मैना। नाथ न मैं समुझे मुनि बैना॥१॥
+जौं घरु बरु कुलु होइ अनूपा। करिअ बिबाहु सुता अनुरुपा॥
+न त कन्या बरु रहउ कुआरी। कंत उमा मम प्रानपिआरी॥२॥
+जौं न मिलहि बरु गिरिजहि जोगू। गिरि जड़ सहज कहिहि सबु लोगू॥
+सोइ बिचारि पति करेहु बिबाहू। जेहिं न बहोरि होइ उर दाहू॥३॥
+अस कहि परी चरन धरि सीसा। बोले सहित सनेह गिरीसा॥
+बरु पावक प्रगटै ससि माहीं। नारद बचनु अन्यथा नाहीं॥४॥
+दो०-प्रिया सोचु परिहरहु सबु सुमिरहु श्रीभगवान।
+पारबतिहि निरमयउ जेहिं सोइ करिहि कल्यान॥७१॥
+
+चौ०-अब जौ तुम्हहि सुता पर नेहू। तौ अस जाइ सिखावन देहू॥
+करै सो तपु जेहिं मिलहिं महेसू। आन उपायँ न मिटहि कलेसू॥१॥
+नारद बचन सगर्भ सहेतू। सुंदर सब गुन निधि बृषकेतू॥
+अस बिचारि तुम्ह तजहु असंका। सबहि भाँति संकरु अकलंका॥२॥
+सुनि पति बचन हरषि मन माहीं। गई तुरत उठि गिरिजा पाहीं॥
+उमहि बिलोकि नयन भरे बारी। सहित सनेह गोद बैठारी॥३॥
+बारहिं बार लेति उर लाई। गदगद कंठ न कछु कहि जाई॥
+जगत मातु सर्बग्य भवानी। मातु सुखद बोलीं मृदु बानी॥४॥
+दो०-सुनहि मातु मैं दीख अस सपन सुनावउँ तोहि।
+सुंदर गौर सुबिप्रबर अस उपदेसेउ मोहि॥७२॥
+
+चौ०-करहि जाइ तपु सैलकुमारी। नारद कहा सो सत्य बिचारी॥
+मातु पितहि पुनि यह मत भावा। तपु सुखप्रद दुख दोष नसावा॥१॥
+तपबल रचइ प्रपंच बिधाता। तपबल बिष्नु सकल जग त्राता॥
+तपबल संभु करहिं संघारा। तपबल सेषु धरइ महिभारा॥२॥
+तप अधार सब सृष्टि भवानी। करहि जाइ तपु अस जियँ जानी॥
+सुनत बचन बिसमित महतारी। सपन सुनायउ गिरिहि हँकारी॥३॥
+मातु पितुहि बहुबिधि समुझाई। चलीं उमा तप हित हरषाई॥
+प्रिय परिवार पिता अरु माता। भए बिकल मुख आव न बाता॥४॥
+दो०-बेदसिरा मुनि आइ तब सबहि कहा समुझाइ॥
+पारबती महिमा सुनत रहे प्रबोधहि पाइ॥७३॥
+
+चौ०-उर धरि उमा प्रानपति चरना। जाइ बिपिन लागीं तपु करना॥
+अति सुकुमार न तनु तप जोगू। पति पद सुमिरि तजेउ सबु भोगू॥१॥
+नित नव चरन उपज अनुरागा। बिसरी देह तपहिं मनु लागा॥
+संबत सहस मूल फल खाए। सागु खाइ सत बरष गवाँए॥२॥
+कछु दिन भोजनु बारि बतासा। किए कठिन कछु दिन उपबासा॥
+बेल पाती महि परइ सुखाई। तीनि सहस संबत सोई खाई॥३॥
+पुनि परिहरे सुखानेउ परना। उमहि नाम तब भयउ अपरना॥
+देखि उमहि तप खीन सरीरा। ब्रह्मगिरा भै गगन गभीरा ॥४॥
+दो०-भयउ मनोरथ सुफल तव सुनु गिरिराजकुमारि।
+परिहरु दुसह कलेस सब अब मिलिहहिं त्रिपुरारि॥७४॥
+
+चौ०-अस तपु काहुँ न कीन्ह भवानी। भए अनेक धीर मुनि ग्यानी॥
+अब उर धरहु ब्रह्म बर बानी। सत्य सदा संतत सुचि जानी॥१॥
+आवै पिता बोलावन जबहीं। हठ परिहरि घर जाएहु तबहीं॥
+मिलहिं तुम्हहि जब सप्त रिषीसा। जानेहु तब प्रमान बागीसा॥२॥
+सुनत गिरा बिधि गगन बखानी। पुलक गात गिरिजा हरषानी॥
+उमा चरित सुंदर मैं गावा। सुनहु संभु कर चरित सुहावा॥३॥
+जब तें सती जाइ तनु त्यागा। तब तें सिव मन भयउ बिरागा॥
+जपहिं सदा रघुनायक नामा। जहँ तहँ सुनहिं राम गुन ग्रामा॥४॥
+दो०-चिदानन्द सुखधाम सिव बिगत मोह मद काम।
+बिचरहिं महि धरि हृदयँ हरि सकल लोक अभिराम॥७५॥
+
+चौ०-कतहुँ मुनिन्ह उपदेसहिं ग्याना। कतहुँ राम गुन करहिं बखाना॥
+जदपि अकाम तदपि भगवाना। भगत बिरह दुख दुखित सुजाना॥१॥
+एहि बिधि गयउ कालु बहु बीती। नित नै होइ राम पद प्रीती॥
+नेमु प्रेमु संकर कर देखा। अबिचल हृदयँ भगति कै रेखा॥२॥
+प्रगटे रामु कृतग्य कृपाला। रूप सील निधि तेज बिसाला॥
+बहु प्रकार संकरहि सराहा। तुम्ह बिनु अस ब्रतु को निरबाहा॥३॥
+बहुबिधि राम सिवहि समुझावा। पारबती कर जन्मु सुनावा॥
+अति पुनीत गिरिजा कै करनी। बिस्तर सहित कृपानिधि बरनी॥४॥
+दो०-अब बिनती मम सुनेहु सिव जौं मो पर निज नेहु।
+जाइ बिबाहहु सैलजहि यह मोहि मागें देहु॥७६॥
+
+चौ०-कह सिव जदपि उचित अस नाहीं। नाथ बचन पुनि मेटि न जाहीं॥
+सिर धरि आयसु करिअ तुम्हारा। परम धरमु यह नाथ हमारा॥१॥
+मातु पिता गुर प्रभु कै बानी। बिनहिं बिचार करिअ सुभ जानी॥
+तुम्ह सब भाँति परम हितकारी। अग्या सिर पर नाथ तुम्हारी॥२॥
+प्रभु तोषेउ सुनि संकर बचना। भक्ति बिबेक धर्म जुत रचना॥
+कह प्रभु हर तुम्हार पन रहेऊ। अब उर राखेहु जो हम कहेऊ॥३॥
+अंतरधान भए अस भाषी। संकर सोइ मूरति उर राखी॥
+तबहिं सप्तरिषि सिव पहिं आए। बोले प्रभु अति बचन सुहाए॥४॥
+दो०-पारबती पहिं जाइ तुम्ह प्रेम परिच्छा लेहु।
+गिरिहि प्रेरि पठएहु भवन दूरि करेहु संदेहु॥७७॥
+
+चौ०-रिषिन्ह गौरि देखी तहँ कैसी। मूरतिमंत तपस्या जैसी॥
+बोले मुनि सुनु सैलकुमारी। करहु कवन कारन तपु भारी॥१॥
+केहि अवराधहु का तुम्ह चहहू। हम सन सत्य मरमु किन कहहू॥
+कहत बचत मनु अति सकुचाई। हँसिहहु सुनि हमारि जड़ताई॥२॥
+मनु हठ परा न सुनइ सिखावा। चहत बारि पर भीति उठावा॥
+नारद कहा सत्य सोइ जाना। बिनु पंखन्ह हम चहहिं उड़ाना॥३॥
+देखहु मुनि अबिबेकु हमारा। चाहिअ सदा सिवहि भरतारा॥४॥
+दो०-सुनत बचन बिहसे रिषय गिरिसंभव तव देह।
+नारद कर उपदेसु सुनि कहहु बसेउ किसु गेह॥७८॥
+
+चौ०-दच्छसुतन्ह उपदेसेन्हि जाई। तिन्ह फिरि भवनु न देखा आई॥
+चित्रकेतु कर घरु उन घाला। कनककसिपु कर पुनि अस हाला॥१॥
+नारद सिख जे सुनहिं नर नारी। अवसि होहिं तजि भवनु भिखारी॥
+मन कपटी तन सज्जन चीन्हा। आपु सरिस सबही चह कीन्हा॥२॥
+तेहि कें बचन मानि बिस्वासा। तुम्ह चाहहु पति सहज उदासा॥
+निर्गुन निलज कुबेष कपाली। अकुल अगेह दिगंबर ब्याली॥३॥
+कहहु कवन सुखु अस बरु पाएँ। भल भूलिहु ठग के बौराएँ॥
+पंच कहें सिवँ सती बिबाही। पुनि अवडेरि मराएन्हि ताही॥४॥
+दो०-अब सुख सोवत सोचु नहिं भीख मागि भव खाहिं।
+सहज एकाकिन्ह के भवन कबहुँ कि नारि खटाहिं॥७९॥
+
+चौ०-अजहूँ मानहु कहा हमारा। हम तुम्ह कहुँ बरु नीक बिचारा॥
+अति सुंदर सुचि सुखद सुसीला। गावहिं बेद जासु जस लीला॥१॥
+दूषन रहित सकल गुन रासी। श्रीपति पुर बैकुंठ निवासी॥
+अस बरु तुम्हहि मिलाउब आनी। सुनत बिहसि कह बचन भवानी॥२॥
+सत्य कहेहु गिरिभव तनु एहा। हठ न छूट छूटै बरु देहा॥
+कनकउ पुनि पषान तें होई। जारेहुँ सहजु न परिहर सोई॥३॥
+नारद बचन न मैं परिहरऊँ। बसउ भवनु उजरउ नहिं डरऊँ॥
+गुर कें बचन प्रतीति न जेही। सपनेहुँ सुगम न सुख सिधि तेही॥४॥
+दो०-महादेव अवगुन भवन बिष्नु सकल गुन धाम।
+जेहि कर मनु रम जाहि सन तेहि तेही सन काम॥८०॥
+
+चौ०-जौं तुम्ह मिलतेहु प्रथम मुनीसा। सुनतिउँ सिख तुम्हारि धरि सीसा॥
+अब मैं जन्मु संभु हित हारा। को गुन दूषन करै बिचारा॥१॥
+जौं तुम्हरे हठ हृदयँ बिसेषी। रहि न जाइ बिनु किएँ बरेषी॥
+तौ कौतुकिअन्ह आलसु नाहीं। बर कन्या अनेक जग माहीं॥२॥
+जन्म कोटि लगि रगर हमारी। बरउँ संभु न त रहउँ कुआरी॥
+तजउँ न नारद कर उपदेसू। आपु कहहि सत बार महेसू॥३॥
+मैं पा परउँ कहइ जगदंबा। तुम्ह गृह गवनहु भयउ बिलंबा॥
+देखि प्रेमु बोले मुनि ग्यानी। जय जय जगदंबिके भवानी॥४॥
+दो०-तुम्ह माया भगवान सिव सकल जगत पितु मातु।
+नाइ चरन सिर मुनि चले पुनि पुनि हरषत गातु॥८१॥
+
+चौ०-जाइ मुनिन्ह हिमवंतु पठाए। करि बिनती गिरजहिं गृह ल्याए॥
+बहुरि सप्तरिषि सिव पहिं जाई। कथा उमा कै सकल सुनाई॥१॥
+भए मगन सिव सुनत सनेहा। हरषि सप्तरिषि गवने गेहा॥
+मनु थिर करि तब संभु सुजाना। लगे करन रघुनायक ध्याना॥२॥
+तारकु असुर भयउ तेहि काला। भुज प्रताप बल तेज बिसाला॥
+तेंहि सब लोक लोकपति जीते। भए देव सुख संपति रीते॥३॥
+अजर अमर सो जीति न जाई। हारे सुर करि बिबिध लराई॥
+तब बिरंचि सन जाइ पुकारे। देखे बिधि सब देव दुखारे॥४॥
+दो०-सब सन कहा बुझाइ बिधि दनुज निधन तब होइ।
+संभु सुक्र संभूत सुत एहि जीतइ रन सोइ॥८२॥
+
+चौ०-मोर कहा सुनि करहु उपाई। होइहि ईस्वर करिहि सहाई॥
+सतीं जो तजी दच्छ मख देहा। जनमी जाइ हिमाचल गेहा॥१॥
+तेहिं तपु कीन्ह संभु पति लागी। सिव समाधि बैठे सबु त्यागी॥
+जदपि अहइ असमंजस भारी। तदपि बात एक सुनहु हमारी॥२॥
+पठवहु कामु जाइ सिव पाहीं। करै छोभु संकर मन माहीं॥
+तब हम जाइ सिवहि सिर नाई। करवाउब बिबाहु बरिआई॥३॥
+एहि बिधि भलेहि देवहित होई। मर अति नीक कहइ सबु कोई॥
+अस्तुति सुरन्ह कीन्हि अति हेतू। प्रगटेउ बिषमबान झषकेतू॥४॥
+दो०-सुरन्ह कहीं निज बिपति सब सुनि मन कीन्ह बिचार।
+संभु बिरोध न कुसल मोहि बिहसि कहेउ अस मार॥८३॥
+
+चौ०-तदपि करब मैं काजु तुम्हारा। श्रुति कह परम धरम उपकारा॥
+पर हित लागि तजइ जो देही। संतत संत प्रसंसहिं तेही॥१॥
+अस कहि चलेउ सबहि सिरु नाई। सुमन धनुष कर सहित सहाई॥
+चलत मार अस हृदयँ बिचारा। सिव बिरोध ध्रुव मरनु हमारा॥२॥
+तब आपन प्रभाउ बिस्तारा। निज बस कीन्ह सकल संसारा॥
+कोपेउ जबहि बारिचरकेतू। छन महुँ मिटे सकल श्रुति सेतू॥३॥
+ब्रह्मचर्ज ब्रत संजम नाना। धीरज धरम ग्यान बिग्याना॥
+सदाचार जप जोग बिरागा। सभय बिबेक कटकु सब भागा॥४॥
+छं०-भागेउ बिबेक सहाय सहित सो सुभट संजुग महि मुरे।
+सदग्रंथ पर्बत कंदरन्हि महुँ जाइ तेहि अवसर दुरे॥
+होनिहार का करतार को रखवार जग खरभरु परा।
+दुइ माथ केहि रतिनाथ जेहि कहुँ कोपि कर धनु सरु धरा॥
+दो०-जे सजीव जग अचर चर नारि पुरुष अस नाम।
+ते निज निज मरजाद तजि भए सकल बस काम॥८४॥
+
+चौ०-सब के हृदयँ मदन अभिलाषा। लता निहारि नवहिं तरु साखा॥
+नदीं उमगि अंबुधि कहुँ धाईं। संगम करहिं तलाव तलाईं॥१॥
+जहँ असि दसा जड़न्ह कै बरनी। को कहि सकइ सचेतन करनी॥
+पसु पच्छी नभ जल थलचारी। भए कामबस समय बिसारी॥२॥
+मदन अंध ब्याकुल सब लोका। निसिदिनु नहिं अवलोकहिं कोका॥
+देव दनुज नर किंनर ब्याला। प्रेत पिसाच भूत बेताला॥३॥
+इन्ह कै दसा न कहेउँ बखानी। सदा काम के चेरे जानी॥
+सिद्ध बिरक्त महामुनि जोगी। तेपि कामबस भए बियोगी॥४॥
+छं०-भए कामबस जोगीस तापस पावँरन्हि की को कहै।
+देखहिं चराचर नारिमय जे ब्रह्ममय देखत रहे॥
+अबला बिलोकहिं पुरुषमय जगु पुरुष सब अबलामयं।
+दुइ दंड भरि ब्रह्मांड भीतर कामकृत कौतुक अयं॥
+सो०-धरी न काहूँ धीर सबके मन मनसिज हरे।
+जे राखे रघुबीर ते उबरे तेहि काल महुँ॥८५॥
+
+उभय घरी अस कौतुक भयऊ। जौ लगि कामु संभु पहिं गयऊ॥
+सिवहि बिलोकि ससंकेउ मारू। भयउ जथाथिति सबु संसारू॥१॥
+भए तुरत सब जीव सुखारे। जिमि मद उतरि गएँ मतवारे॥
+रुद्रहि देखि मदन भय माना। दुराधरष दुर्गम भगवाना॥२॥
+फिरत लाज कछु करि नहिं जाई। मरनु ठानि मन रचेसि उपाई॥
+प्रगटेसि तुरत रुचिर रितुराजा। कुसुमित नव तरु राजि बिराजा॥३॥
+बन उपबन बापिका तड़ागा। परम सुभग सब दिसा बिभागा॥
+जहँ तहँ जनु उमगत अनुरागा। देखि मुएहुँ मन मनसिज जागा॥४॥
+छं०-जागइ मनोभव मुएहुँ मन बन सुभगता न परै कही।
+सीतल सुगंध सुमंद मारुत मदन अनल सखा सही॥
+बिकसे सरन्हि बहु कंज गुंजत पुंज मंजुल मधुकरा।
+कलहंस पिक सुक सरस रव करि गान नाचहिं अपछरा॥
+दो०-सकल कला करि कोटि बिधि हारेउ सेन समेत।
+चली न अचल समाधि सिव कोपेउ हृदयनिकेत॥८६॥
+
+चौ०-देखि रसाल बिटप बर साखा। तेहि पर चढ़ेउ मदनु मन माखा॥
+सुमन चाप निज सर संधाने। अति रिस ताकि श्रवन लगि ताने॥१॥
+छाड़े बिषम बिसिख उर लागे। छूटि समाधि संभु तब जागे॥
+भयउ ईस मन छोभु बिसेषी। नयन उघारि सकल दिसि देखी॥२॥
+सौरभ पल्लव मदनु बिलोका। भयउ कोपु कंपेउ त्रैलोका॥
+तब सिवँ तीसर नयन उघारा। चितवत कामु भयउ जरि छारा॥३॥
+हाहाकार भयउ जग भारी। डरपे सुर भए असुर सुखारी॥
+समुझि कामसुखु सोचहिं भोगी। भए अकंटक साधक जोगी॥४॥
+छं०-जोगी अकंटक भए पति गति सुनत रति मुरुछित भई।
+रोदति बदति बहु भाँति करुना करति संकर पहिं गई।
+अति प्रेम करि बिनती बिबिध बिधि जोरि कर सन्मुख रही।
+प्रभु आसुतोष कृपाल सिव अबला निरखि बोले सही॥
+दो०-अब तें रति तव नाथ कर होइहि नामु अनंगु।
+बिनु बपु ब्यापिहि सबहि पुनि सुनु निज मिलन प्रसंगु॥८७॥
+
+चौ०-जब जदुबंस कृष्न अवतारा। होइहि हरन महा महिभारा॥
+कृष्न तनय होइहि पति तोरा। बचनु अन्यथा होइ न मोरा॥१॥
+रति गवनी सुनि संकर बानी। कथा अपर अब कहउँ बखानी॥
+देवन्ह समाचार सब पाए। ब्रह्मादिक बैकुंठ सिधाए॥२॥
+सब सुर बिष्नु बिरंचि समेता। गए जहाँ सिव कृपानिकेता॥
+पृथक पृथक तिन्ह कीन्हि प्रसंसा। भए प्रसन्न चंद्र अवतंसा॥३॥
+बोले कृपासिंधु बृषकेतू। कहहु अमर आए केहि हेतू॥
+कह बिधि तुम्ह प्रभु अंतरजामी। तदपि भगति बस बिनवउँ स्वामी॥४॥
+दो०-सकल सुरन्ह के हृदयँ अस संकर परम उछाहु।
+निज नयनन्हि देखा चहहिं नाथ तुम्हार बिबाहु॥८८॥
+
+चौ०-यह उत्सव देखिअ भरि लोचन। सोइ कछु करहु मदन मद मोचन।
+कामु जारि रति कहुँ बरु दीन्हा। कृपासिंधु यह अति भल कीन्हा॥१॥
+सासति करि पुनि करहिं पसाऊ। नाथ प्रभुन्ह कर सहज सुभाऊ॥
+पारबतीं तपु कीन्ह अपारा। करहु तासु अब अंगीकारा॥२॥
+सुनि बिधि बिनय समुझि प्रभु बानी। ऐसेइ होउ कहा सुखु मानी॥
+तब देवन्ह दुंदुभीं बजाईं। बरषि सुमन जय जय सुर साईं॥३॥
+अवसरु जानि सप्तरिषि आए। तुरतहिं बिधि गिरिभवन पठाए॥
+प्रथम गए जहँ रही भवानी। बोले मधुर बचन छल सानी॥४॥
+दो०-कहा हमार न सुनेहु तब नारद कें उपदेस।
+अब भा झूठ तुम्हार पन जारेउ कामु महेस॥८९॥
+मासपारायण,तीसरा विश्राम
+
+चौ०-सुनि बोलीं मुसकाइ भवानी। उचित कहेहु मुनिबर बिग्यानी॥
+तुम्हरें जान कामु अब जारा। अब लगि संभु रहे सबिकारा॥१॥
+हमरें जान सदा सिव जोगी। अज अनवद्य अकाम अभोगी॥
+जौं मैं सिव सेये अस जानी। प्रीति समेत कर्म मन बानी॥२॥
+तौ हमार पन सुनहु मुनीसा। करिहहिं सत्य कृपानिधि ईसा॥
+तुम्ह जो कहा हर जारेउ मारा। सोइ अति बड़ अबिबेकु तुम्हारा॥३॥
+तात अनल कर सहज सुभाऊ। हिम तेहि निकट जाइ नहिं काऊ॥
+गएँ समीप सो अवसि नसाई। असि मन्मथ महेस की नाई॥४॥
+दो०-हियँ हरषे मुनि बचन सुनि देखि प्रीति बिस्वास॥
+चले भवानिहि नाइ सिर गए हिमाचल पास॥९०॥
+
+चौ०-सबु प्रसंगु गिरिपतिहि सुनावा। मदन दहन सुनि अति दुखु पावा॥
+बहुरि कहेउ रति कर बरदाना। सुनि हिमवंत बहुत सुखु माना॥१॥
+हृदयँ बिचारि संभु प्रभुताई। सादर मुनिबर लिए बोलाई॥
+सुदिनु सुनखतु सुघरी सोचाई। बेगि बेदबिधि लगन धराई॥२॥
+पत्री सप्तरिषिन्ह सोइ दीन्ही। गहि पद बिनय हिमाचल कीन्ही॥
+जाइ बिधिहि दीन्हि सो पाती। बाचत प्रीति न हृदयँ समाती॥३॥
+लगन बाचि अज सबहि सुनाई। हरषे मुनि सब सुर समुदाई॥
+सुमन बृष्टि नभ बाजन बाजे। मंगल कलस दसहुँ दिसि साजे॥४॥
+दो०-लगे सँवारन सकल सुर बाहन बिबिध बिमान।
+होहिं सगुन मंगल सुभद करहिं अपछरा गान॥९१॥
+
+
+सिवहि संभुगन करहिं सिंगारा। जटा मुकुट अहि मौरु सँवारा॥
+कुंडल कंकन पहिरे ब्याला। तन बिभूति पट केहरि छाला॥१॥
+ससि ललाट सुंदर सिर गंगा। नयन तीनि उपबीत भुजंगा॥
+गरल कंठ उर नर सिर माला। असिव बेष सिवधाम कृपाला॥२॥
+कर त्रिसूल अरु डमरु बिराजा। चले बसहँ चढ़ि बाजहिं बाजा॥
+देखि सिवहि सुरत्रिय मुसुकाहीं। बर लायक दुलहिनि जग नाहीं॥३॥
+बिष्नु बिरंचि आदि सुरब्राता। चढ़ि चढ़ि बाहन चले बराता॥
+सुर समाज सब भाँति अनूपा। नहिं बरात दूलह अनुरूपा॥४॥
+दो०-बिष्नु कहा अस बिहसि तब बोलि सकल दिसिराज।
+बिलग बिलग होइ चलहु सब निज निज सहित समाज॥९२॥
+
+चौ०-बर अनुहारि बरात न भाई। हँसी करैहहु पर पुर जाई॥
+बिष्नु बचन सुनि सुर मुसकाने। निज निज सेन सहित बिलगाने॥१॥
+मनहीं मन महेसु मुसुकाहीं। हरि के बिंग्य बचन नहिं जाहीं॥
+अति प्रिय बचन सुनत प्रिय केरे। भृंगिहि प्रेरि सकल गन टेरे॥२॥
+सिव अनुसासन सुनि सब आए। प्रभु पद जलज सीस तिन्ह नाए॥
+नाना बाहन नाना बेषा। बिहसे सिव समाज निज देखा॥॥३॥
+कोउ मुखहीन बिपुल मुख काहू। बिनु पद कर कोउ बहु पद बाहू॥
+बिपुल नयन कोउ नयन बिहीना। रिष्टपुष्ट कोउ अति तनखीना॥४॥
+छं०-तन खीन कोउ अति पीन पावन कोउ अपावन गति धरें।
+भूषन कराल कपाल कर सब सद्य सोनित तन भरें॥
+खर स्वान सुअर सृकाल मुख गन बेष अगनित को गनै।
+बहु जिनस प्रेत पिसाच जोगि जमात बरनत नहिं बनै॥
+सो०-नाचहिं गावहिं गीत परम तरंगी भूत सब।
+देखत अति बिपरीत बोलहिं बचन बिचित्र बिधि॥९३॥
+जस दूलहु तसि बनी बराता। कौतुक बिबिध होहिं मग जाता॥
+इहाँ हिमाचल रचेउ बिताना। अति बिचित्र नहिं जाइ बखाना॥१॥
+सैल सकल जहँ लगि जग माहीं। लघु बिसाल नहिं बरनि सिराहीं॥
+बन सागर सब नदीं तलावा। हिमगिरि सब कहुँ नेवत पठावा॥२॥
+कामरूप सुंदर तन धारी। सहित समाज सहित बर नारी॥
+गए सकल तुहिनाचल गेहा। गावहिं मंगल सहित सनेहा॥॥३॥
+प्रथमहिं गिरि बहु गृह सँवराए। जथाजोगु तहँ तहँ सब छाए॥
+पुर सोभा अवलोकि सुहाई। लागइ लघु बिरंचि निपुनाई॥४॥
+छं०-लघु लाग बिधि की निपुनता अवलोकि पुर सोभा सही।
+बन बाग कूप तड़ाग सरिता सुभग सब सक को कही॥
+मंगल बिपुल तोरन पताका केतु गृह गृह सोहहीं॥
+बनिता पुरुष सुंदर चतुर छबि देखि मुनि मन मोहहीं॥
+दो०-जगदंबा जहँ अवतरी सो पुरु बरनि कि जाइ।
+रिद्धि सिद्धि संपत्ति सुख नित नूतन अधिकाइ॥९४॥
+
+चौ०-नगर निकट बरात सुनि आई। पुर खरभरु सोभा अधिकाई॥
+करि बनाव सजि बाहन नाना। चले लेन सादर अगवाना॥१॥
+हियँ हरषे सुर सेन निहारी। हरिहि देखि अति भए सुखारी॥
+सिव समाज जब देखन लागे। बिडरि चले बाहन सब भागे॥२॥
+धरि धीरजु तहँ रहे सयाने। बालक सब लै जीव पराने॥
+गएँ भवन पूछहिं पितु माता। कहहिं बचन भय कंपित गाता॥॥३॥
+कहिअ काह कहि जाइ न बाता। जम कर धार किधौं बरिआता॥
+बरु बौराह बसहँ असवारा। ब्याल कपाल बिभूषन छारा॥४॥
+छं०-तन छार ब्याल कपाल भूषन नगन जटिल भयंकरा।
+सँग भूत प्रेत पिसाच जोगिनि बिकट मुख रजनीचरा॥
+जो जिअत रहिहि बरात देखत पुन्य बड़ तेहि कर सही।
+देखिहि सो उमा बिबाहु घर घर बात असि लरिकन्ह कही॥
+दो०-समुझि महेस समाज सब जननि जनक मुसुकाहिं।
+बाल बुझाए बिबिध बिधि निडर होहु डरु नाहिं॥९५॥
+
+चौ०-लै अगवान बरातहि आए। दिए सबहि जनवास सुहाए॥
+मैनाँ सुभ आरती सँवारी। संग सुमंगल गावहिं नारी॥१॥
+कंचन थार सोह बर पानी। परिछन चली हरहि हरषानी॥
+बिकट बेष रुद्रहि जब देखा। अबलन्ह उर भय भयउ बिसेषा॥२॥
+भागि भवन पैठीं अति त्रासा। गए महेसु जहाँ जनवासा॥
+मैना हृदयँ भयउ दुखु भारी। लीन्ही बोलि गिरीसकुमारी॥३॥
+अधिक सनेहँ गोद बैठारी। स्याम सरोज नयन भरे बारी॥
+जेहिं बिधि तुम्हहि रूपु अस दीन्हा। तेहिं जड़ बरु बाउर कस कीन्हा॥४॥
+छं०- कस कीन्ह बरु बौराह बिधि जेहिं तुम्हहि सुंदरता दई।
+जो फलु चहिअ सुरतरुहिं सो बरबस बबूरहिं लागई॥
+तुम्ह सहित गिरि तें गिरौं पावक जरौं जलनिधि महुँ परौं॥
+घरु जाउ अपजसु होउ जग जीवत बिबाहु न हौं करौं॥
+दो०-भईं बिकल अबला सकल दुखित देखि गिरिनारि।
+करि बिलापु रोदति बदति सुता सनेहु सँभारि॥९६॥
+
+चौ०-नारद कर मैं काह बिगारा। भवनु मोर जिन्ह बसत उजारा॥
+अस उपदेसु उमहि जिन्ह दीन्हा। बौरे बरहि लगि तपु कीन्हा॥१॥
+साचेहुँ उन्ह के मोह न माया। उदासीन धनु धामु न जाया॥
+पर घर घालक लाज न भीरा। बाझँ कि जान प्रसव कै पीरा॥२॥
+जननिहि बिकल बिलोकि भवानी। बोली जुत बिबेक मृदु बानी॥
+अस बिचारि सोचहि मति माता। सो न टरइ जो रचइ बिधाता॥३॥
+करम लिखा जौ बाउर नाहू। तौ कत दोसु लगाइअ काहू॥
+तुम्ह सन मिटहिं कि बिधि के अंका। मातु ब्यर्थ जनि लेहु कलंका॥४॥
+छं०-जनि लेहु मातु कलंकु करुना परिहरहु अवसर नहीं।
+दुखु सुखु जो लिखा लिलार हमरें जाब जहँ पाउब तहीं॥
+सुनि उमा बचन बिनीत कोमल सकल अबला सोचहीं॥
+बहु भाँति बिधिहि लगाइ दूषन नयन बारि बिमोचहीं॥
+दो०-तेहि अवसर नारद सहित अरु रिषि सप्त समेत।
+समाचार सुनि तुहिनगिरि गवने तुरत निकेत॥९७॥
+
+चौ०-तब नारद सबहि समुझावा। पूरुब कथाप्रसंगु सुनावा॥
+मयना सत्य सुनहु मम बानी। जगदंबा तव सुता भवानी॥१॥
+अजा अनादि सक्ति अबिनासिनि। सदा संभु अरधंग निवासिनि॥
+जग संभव पालन लय कारिनि। निज इच्छा लीला बपु धारिनि॥२॥
+जनमीं प्रथम दच्छ गृह जाई। नामु सती सुंदर तनु पाई॥
+तहँहुँ सती संकरहि बिबाहीं। कथा प्रसिद्ध सकल जग माहीं॥३॥
+एक बार आवत सिव संगा। देखेउ रघुकुल कमल पतंगा॥
+भयउ मोहु सिव कहा न कीन्हा। भ्रम बस बेषु सीय कर लीन्हा॥४॥
+छं०-सिय बेषु सती जो कीन्ह तेहि अपराध संकर परिहरीं।
+हर बिरहँ जाइ बहोरि पितु कें जग्य जोगानल जरीं॥
+अब जनमि तुम्हरे भवन निज पति लागि दारुन तपु किया।
+अस जानि संसय तजहु गिरिजा सर्बदा संकर प्रिया॥
+दो०-सुनि नारद के बचन तब सब कर मिटा बिषाद।
+छन महुँ ब्यापेउ सकल पुर घर घर यह संबाद॥९८॥
+
+चौ०-तब मयना हिमवंतु अनंदे। पुनि पुनि पारबती पद बंदे॥
+नारि पुरुष सिसु जुबा सयाने। नगर लोग सब अति हरषाने॥१॥
+लगे होन पुर मंगलगाना। सजे सबहि हाटक घट नाना॥
+भाँति अनेक भई जेवनारा। सूपसास्त्र जस कछु ब्यवहारा॥२॥
+सो जेवनार कि जाइ बखानी। बसहिं भवन जेहिं मातु भवानी॥
+सादर बोले सकल बराती। बिष्नु बिरंचि देव सब जाती॥३॥
+बिबिधि पाँति बैठी जेवनारा। लागे परुसन निपुन सुआरा॥
+नारिबृंद सुर जेवँत जानी। लगीं देन गारीं मृदु बानी॥४॥
+छं०-गारीं मधुर स्वर देहिं सुंदरि बिंग्य बचन सुनावहीं।
+भोजनु करहिं सुर अति बिलंबु बिनोदु सुनि सचु पावहीं॥
+जेवँत जो बढ़्यो अनंदु सो मुख कोटिहूँ न परै कह्यो।
+अचवाँइ दीन्हे पान गवने बास जहँ जाको रह्यो॥
+दो०-बहुरि मुनिन्ह हिमवंत कहुँ लगन सुनाई आइ।
+समय बिलोकि बिबाह कर पठए देव बोलाइ॥९९॥
+
+चौ०-बोलि सकल सुर सादर लीन्हे। सबहि जथोचित आसन दीन्हे॥
+बेदी बेद बिधान सँवारी। सुभग सुमंगल गावहिं नारी॥१॥
+सिंघासनु अति दिब्य सुहावा। जाइ न बरनि बिरंचि बनावा॥
+बैठे सिव बिप्रन्ह सिरु नाई। हृदयँ सुमिरि निज प्रभु रघुराई॥२॥
+बहुरि मुनीसन्ह उमा बोलाई। करि सिंगारु सखीं लै आई॥
+देखत रूपु सकल सुर मोहे। बरनै छबि अस जग कबि को है॥३॥
+जगदंबिका जानि भव भामा। सुरन्ह मनहिं मन कीन्ह प्रनामा॥
+सुंदरता मरजाद भवानी। जाइ न कोटिहुँ बदन बखानी॥४॥
+छं०-कोटिहुँ बदन नहिं बनै बरनत जग जननि सोभा महा।
+सकुचहिं कहत श्रुति सेष सारद मंदमति तुलसी कहा॥
+छबिखानि मातु भवानि गवनी मध्य मंडप सिव जहाँ॥
+अवलोकि सकहिं न सकुच पति पद कमल मनु मधुकरु तहाँ॥
+दो०-मुनि अनुसासन गनपतिहि पूजेउ संभु भवानि।
+
+कोउ सुनि संसय करै जनि सुर अनादि जियँ जानि॥१००॥ 
+
+जसि बिबाह कै बिधि श्रुति गाई। महामुनिन्ह सो सब करवाई॥
+गहि गिरीस कुस कन्या पानी। भवहि समरपीं जानि भवानी॥
+पानिग्रहन जब कीन्ह महेसा। हिंयँ हरषे तब सकल सुरेसा॥
+बेद मंत्र मुनिबर उच्चरहीं। जय जय जय संकर सुर करहीं॥
+बाजहिं बाजन बिबिध बिधाना। सुमनबृष्टि नभ भै बिधि नाना॥
+हर गिरिजा कर भयउ बिबाहू। सकल भुवन भरि रहा उछाहू॥
+दासीं दास तुरग रथ नागा। धेनु बसन मनि बस्तु बिभागा॥
+अन्न कनकभाजन भरि जाना। दाइज दीन्ह न जाइ बखाना॥
+छं0-दाइज दियो बहु भाँति पुनि कर जोरि हिमभूधर कह्यो।
+का देउँ पूरनकाम संकर चरन पंकज गहि रह्यो॥
+सिवँ कृपासागर ससुर कर संतोषु सब भाँतिहिं कियो।
+पुनि गहे पद पाथोज मयनाँ प्रेम परिपूरन हियो॥
+दो0-नाथ उमा मन प्रान सम गृहकिंकरी करेहु।
+छमेहु सकल अपराध अब होइ प्रसन्न बरु देहु॥101॥
+
+बहु बिधि संभु सास समुझाई। गवनी भवन चरन सिरु नाई॥
+जननीं उमा बोलि तब लीन्ही। लै उछंग सुंदर सिख दीन्ही॥
+करेहु सदा संकर पद पूजा। नारिधरमु पति देउ न दूजा॥
+बचन कहत भरे लोचन बारी। बहुरि लाइ उर लीन्हि कुमारी॥
+कत बिधि सृजीं नारि जग माहीं। पराधीन सपनेहुँ सुखु नाहीं॥
+भै अति प्रेम बिकल महतारी। धीरजु कीन्ह कुसमय बिचारी॥
+पुनि पुनि मिलति परति गहि चरना। परम प्रेम कछु जाइ न बरना॥
+सब नारिन्ह मिलि भेटि भवानी। जाइ जननि उर पुनि लपटानी॥
+छं0-जननिहि बहुरि मिलि चली उचित असीस सब काहूँ दईं।
+फिरि फिरि बिलोकति मातु तन तब सखीं लै सिव पहिं गई॥
+जाचक सकल संतोषि संकरु उमा सहित भवन चले।
+सब अमर हरषे सुमन बरषि निसान नभ बाजे भले॥
+दो0-चले संग हिमवंतु तब पहुँचावन अति हेतु।
+बिबिध भाँति परितोषु करि बिदा कीन्ह बृषकेतु॥102॥
+
+तुरत भवन आए गिरिराई। सकल सैल सर लिए बोलाई॥
+आदर दान बिनय बहुमाना। सब कर बिदा कीन्ह हिमवाना॥
+जबहिं संभु कैलासहिं आए। सुर सब निज निज लोक सिधाए॥
+जगत मातु पितु संभु भवानी। तेही सिंगारु न कहउँ बखानी॥
+करहिं बिबिध बिधि भोग बिलासा। गनन्ह समेत बसहिं कैलासा॥
+हर गिरिजा बिहार नित नयऊ। एहि बिधि बिपुल काल चलि गयऊ॥
+तब जनमेउ षटबदन कुमारा। तारकु असुर समर जेहिं मारा॥
+आगम निगम प्रसिद्ध पुराना। षन्मुख जन्मु सकल जग जाना॥
+छं0-जगु जान षन्मुख जन्मु कर्मु प्रतापु पुरुषारथु महा।
+तेहि हेतु मैं बृषकेतु सुत कर चरित संछेपहिं कहा॥
+यह उमा संगु बिबाहु जे नर नारि कहहिं जे गावहीं।
+कल्यान काज बिबाह मंगल सर्बदा सुखु पावहीं॥
+दो0-चरित सिंधु गिरिजा रमन बेद न पावहिं पारु।
+बरनै तुलसीदासु किमि अति मतिमंद गवाँरु॥103॥
+
+संभु चरित सुनि सरस सुहावा। भरद्वाज मुनि अति सुख पावा॥
+बहु लालसा कथा पर बाढ़ी। नयनन्हि नीरु रोमावलि ठाढ़ी॥
+प्रेम बिबस मुख आव न बानी। दसा देखि हरषे मुनि ग्यानी॥
+अहो धन्य तव जन्मु मुनीसा। तुम्हहि प्रान सम प्रिय गौरीसा॥
+सिव पद कमल जिन्हहि रति नाहीं। रामहि ते सपनेहुँ न सोहाहीं॥
+बिनु छल बिस्वनाथ पद नेहू। राम भगत कर लच्छन एहू॥
+सिव सम को रघुपति ब्रतधारी। बिनु अघ तजी सती असि नारी॥
+पनु करि रघुपति भगति देखाई। को सिव सम रामहि प्रिय भाई॥
+दो0-प्रथमहिं मै कहि सिव चरित बूझा मरमु तुम्हार।
+सुचि सेवक तुम्ह राम के रहित समस्त बिकार॥104॥
+
+मैं जाना तुम्हार गुन सीला। कहउँ सुनहु अब रघुपति लीला॥
+सुनु मुनि आजु समागम तोरें। कहि न जाइ जस सुखु मन मोरें॥
+राम चरित अति अमित मुनिसा। कहि न सकहिं सत कोटि अहीसा॥
+तदपि जथाश्रुत कहउँ बखानी। सुमिरि गिरापति प्रभु धनुपानी॥
+सारद दारुनारि सम स्वामी। रामु सूत्रधर अंतरजामी॥
+जेहि पर कृपा करहिं जनु जानी। कबि उर अजिर नचावहिं बानी॥
+प्रनवउँ सोइ कृपाल रघुनाथा। बरनउँ बिसद तासु गुन गाथा॥
+परम रम्य गिरिबरु कैलासू। सदा जहाँ सिव उमा निवासू॥
+दो0-सिद्ध तपोधन जोगिजन सूर किंनर मुनिबृंद।
+बसहिं तहाँ सुकृती सकल सेवहिं सिब सुखकंद॥105॥
+
+हरि हर बिमुख धर्म रति नाहीं। ते नर तहँ सपनेहुँ नहिं जाहीं॥
+तेहि गिरि पर बट बिटप बिसाला। नित नूतन सुंदर सब काला॥
+त्रिबिध समीर सुसीतलि छाया। सिव बिश्राम बिटप श्रुति गाया॥
+एक बार तेहि तर प्रभु गयऊ। तरु बिलोकि उर अति सुखु भयऊ॥
+निज कर डासि नागरिपु छाला। बैठै सहजहिं संभु कृपाला॥
+कुंद इंदु दर गौर सरीरा। भुज प्रलंब परिधन मुनिचीरा॥
+तरुन अरुन अंबुज सम चरना। नख दुति भगत हृदय तम हरना॥
+भुजग भूति भूषन त्रिपुरारी। आननु सरद चंद छबि हारी॥
+दो0-जटा मुकुट सुरसरित सिर लोचन नलिन बिसाल।
+नीलकंठ लावन्यनिधि सोह बालबिधु भाल॥106॥
+
+बैठे सोह कामरिपु कैसें। धरें सरीरु सांतरसु जैसें॥
+पारबती भल अवसरु जानी। गई संभु पहिं मातु भवानी॥
+जानि प्रिया आदरु अति कीन्हा। बाम भाग आसनु हर दीन्हा॥
+बैठीं सिव समीप हरषाई। पूरुब जन्म कथा चित आई॥
+पति हियँ हेतु अधिक अनुमानी। बिहसि उमा बोलीं प्रिय बानी॥
+कथा जो सकल लोक हितकारी। सोइ पूछन चह सैलकुमारी॥
+बिस्वनाथ मम नाथ पुरारी। त्रिभुवन महिमा बिदित तुम्हारी॥
+चर अरु अचर नाग नर देवा। सकल करहिं पद पंकज सेवा॥
+दो0-प्रभु समरथ सर्बग्य सिव सकल कला गुन धाम॥
+जोग ग्यान बैराग्य निधि प्रनत कलपतरु नाम॥107॥
+
+जौं मो पर प्रसन्न सुखरासी। जानिअ सत्य मोहि निज दासी॥
+तौं प्रभु हरहु मोर अग्याना। कहि रघुनाथ कथा बिधि नाना॥
+जासु भवनु सुरतरु तर होई। सहि कि दरिद्र जनित दुखु सोई॥
+ससिभूषन अस हृदयँ बिचारी। हरहु नाथ मम मति भ्रम भारी॥
+प्रभु जे मुनि परमारथबादी। कहहिं राम कहुँ ब्रह्म अनादी॥
+सेस सारदा बेद पुराना। सकल करहिं रघुपति गुन गाना॥
+तुम्ह पुनि राम राम दिन राती। सादर जपहु अनँग आराती॥
+रामु सो अवध नृपति सुत सोई। की अज अगुन अलखगति कोई॥
+दो0-जौं नृप तनय त ब्रह्म किमि नारि बिरहँ मति भोरि।
+देख चरित महिमा सुनत भ्रमति बुद्धि अति मोरि॥108॥
+
+जौं अनीह ब्यापक बिभु कोऊ। कबहु बुझाइ नाथ मोहि सोऊ॥
+अग्य जानि रिस उर जनि धरहू। जेहि बिधि मोह मिटै सोइ करहू॥
+मै बन दीखि राम प्रभुताई। अति भय बिकल न तुम्हहि सुनाई॥
+तदपि मलिन मन बोधु न आवा। सो फलु भली भाँति हम पावा॥
+अजहूँ कछु संसउ मन मोरे। करहु कृपा बिनवउँ कर जोरें॥
+प्रभु तब मोहि बहु भाँति प्रबोधा। नाथ सो समुझि करहु जनि क्रोधा॥
+तब कर अस बिमोह अब नाहीं। रामकथा पर रुचि मन माहीं॥
+कहहु पुनीत राम गुन गाथा। भुजगराज भूषन सुरनाथा॥
+दो0-बंदउ पद धरि धरनि सिरु बिनय करउँ कर जोरि।
+बरनहु रघुबर बिसद जसु श्रुति सिद्धांत निचोरि॥109॥
+
+जदपि जोषिता नहिं अधिकारी। दासी मन क्रम बचन तुम्हारी॥
+गूढ़उ तत्व न साधु दुरावहिं। आरत अधिकारी जहँ पावहिं॥
+अति आरति पूछउँ सुरराया। रघुपति कथा कहहु करि दाया॥
+प्रथम सो कारन कहहु बिचारी। निर्गुन ब्रह्म सगुन बपु धारी॥
+पुनि प्रभु कहहु राम अवतारा। बालचरित पुनि कहहु उदारा॥
+कहहु जथा जानकी बिबाहीं। राज तजा सो दूषन काहीं॥
+बन बसि कीन्हे चरित अपारा। कहहु नाथ जिमि रावन मारा॥
+राज बैठि कीन्हीं बहु लीला। सकल कहहु संकर सुखलीला॥
+दो0-बहुरि कहहु करुनायतन कीन्ह जो अचरज राम।
+प्रजा सहित रघुबंसमनि किमि गवने निज धाम॥110॥
+
+पुनि प्रभु कहहु सो तत्व बखानी। जेहिं बिग्यान मगन मुनि ग्यानी॥
+भगति ग्यान बिग्यान बिरागा। पुनि सब बरनहु सहित बिभागा॥
+औरउ राम रहस्य अनेका। कहहु नाथ अति बिमल बिबेका॥
+जो प्रभु मैं पूछा नहि होई। सोउ दयाल राखहु जनि गोई॥
+तुम्ह त्रिभुवन गुर बेद बखाना। आन जीव पाँवर का जाना॥
+प्रस्न उमा कै सहज सुहाई। छल बिहीन सुनि सिव मन भाई॥
+हर हियँ रामचरित सब आए। प्रेम पुलक लोचन जल छाए॥
+श्रीरघुनाथ रूप उर आवा। परमानंद अमित सुख पावा॥
+दो0-मगन ध्यानरस दंड जुग पुनि मन बाहेर कीन्ह।
+रघुपति चरित महेस तब हरषित बरनै लीन्ह॥111॥
+
+झूठेउ सत्य जाहि बिनु जानें। जिमि भुजंग बिनु रजु पहिचानें॥
+जेहि जानें जग जाइ हेराई। जागें जथा सपन भ्रम जाई॥
+बंदउँ बालरूप सोई रामू। सब सिधि सुलभ जपत जिसु नामू॥
+मंगल भवन अमंगल हारी। द्रवउ सो दसरथ अजिर बिहारी॥
+करि प्रनाम रामहि त्रिपुरारी। हरषि सुधा सम गिरा उचारी॥
+धन्य धन्य गिरिराजकुमारी। तुम्ह समान नहिं कोउ उपकारी॥
+पूँछेहु रघुपति कथा प्रसंगा। सकल लोक जग पावनि गंगा॥
+तुम्ह रघुबीर चरन अनुरागी। कीन्हहु प्रस्न जगत हित लागी॥
+दो0-रामकृपा तें पारबति सपनेहुँ तव मन माहिं।
+सोक मोह संदेह भ्रम मम बिचार कछु नाहिं॥112॥
+
+तदपि असंका कीन्हिहु सोई। कहत सुनत सब कर हित होई॥
+जिन्ह हरि कथा सुनी नहिं काना। श्रवन रंध्र अहिभवन समाना॥
+नयनन्हि संत दरस नहिं देखा। लोचन मोरपंख कर लेखा॥
+ते सिर कटु तुंबरि समतूला। जे न नमत हरि गुर पद मूला॥
+जिन्ह हरिभगति हृदयँ नहिं आनी। जीवत सव समान तेइ प्रानी॥
+जो नहिं करइ राम गुन गाना। जीह सो दादुर जीह समाना॥
+कुलिस कठोर निठुर सोइ छाती। सुनि हरिचरित न जो हरषाती॥
+गिरिजा सुनहु राम कै लीला। सुर हित दनुज बिमोहनसीला॥
+दो0-रामकथा सुरधेनु सम सेवत सब सुख दानि।
+सतसमाज सुरलोक सब को न सुनै अस जानि॥113॥
+
+रामकथा सुंदर कर तारी। संसय बिहग उडावनिहारी॥
+रामकथा कलि बिटप कुठारी। सादर सुनु गिरिराजकुमारी॥
+राम नाम गुन चरित सुहाए। जनम करम अगनित श्रुति गाए॥
+जथा अनंत राम भगवाना। तथा कथा कीरति गुन नाना॥
+तदपि जथा श्रुत जसि मति मोरी। कहिहउँ देखि प्रीति अति तोरी॥
+उमा प्रस्न तव सहज सुहाई। सुखद संतसंमत मोहि भाई॥
+एक बात नहि मोहि सोहानी। जदपि मोह बस कहेहु भवानी॥
+तुम जो कहा राम कोउ आना। जेहि श्रुति गाव धरहिं मुनि ध्याना॥
+दो0-कहहि सुनहि अस अधम नर ग्रसे जे मोह पिसाच।
+पाषंडी हरि पद बिमुख जानहिं झूठ न साच॥114॥
+
+अग्य अकोबिद अंध अभागी। काई बिषय मुकर मन लागी॥
+लंपट कपटी कुटिल बिसेषी। सपनेहुँ संतसभा नहिं देखी॥
+कहहिं ते बेद असंमत बानी। जिन्ह कें सूझ लाभु नहिं हानी॥
+मुकर मलिन अरु नयन बिहीना। राम रूप देखहिं किमि दीना॥
+जिन्ह कें अगुन न सगुन बिबेका। जल्पहिं कल्पित बचन अनेका॥
+हरिमाया बस जगत भ्रमाहीं। तिन्हहि कहत कछु अघटित नाहीं॥
+बातुल भूत बिबस मतवारे। ते नहिं बोलहिं बचन बिचारे॥
+जिन्ह कृत महामोह मद पाना। तिन् कर कहा करिअ नहिं काना॥
+सो0-अस निज हृदयँ बिचारि तजु संसय भजु राम पद।
+सुनु गिरिराज कुमारि भ्रम तम रबि कर बचन मम॥115॥
+
+सगुनहि अगुनहि नहिं कछु भेदा। गावहिं मुनि पुरान बुध बेदा॥
+अगुन अरुप अलख अज जोई। भगत प्रेम बस सगुन सो होई॥
+जो गुन रहित सगुन सोइ कैसें। जलु हिम उपल बिलग नहिं जैसें॥
+जासु नाम भ्रम तिमिर पतंगा। तेहि किमि कहिअ बिमोह प्रसंगा॥
+राम सच्चिदानंद दिनेसा। नहिं तहँ मोह निसा लवलेसा॥
+सहज प्रकासरुप भगवाना। नहिं तहँ पुनि बिग्यान बिहाना॥
+हरष बिषाद ग्यान अग्याना। जीव धर्म अहमिति अभिमाना॥
+राम ब्रह्म ब्यापक जग जाना। परमानन्द परेस पुराना॥
+दो0-पुरुष प्रसिद्ध प्रकास निधि प्रगट परावर नाथ॥
+रघुकुलमनि मम स्वामि सोइ कहि सिवँ नायउ माथ॥116॥
+
+निज भ्रम नहिं समुझहिं अग्यानी। प्रभु पर मोह धरहिं जड़ प्रानी॥
+जथा गगन घन पटल निहारी। झाँपेउ मानु कहहिं कुबिचारी॥
+चितव जो लोचन अंगुलि लाएँ। प्रगट जुगल ससि तेहि के भाएँ॥
+उमा राम बिषइक अस मोहा। नभ तम धूम धूरि जिमि सोहा॥
+बिषय करन सुर जीव समेता। सकल एक तें एक सचेता॥
+सब कर परम प्रकासक जोई। राम अनादि अवधपति सोई॥
+जगत प्रकास्य प्रकासक रामू। मायाधीस ग्यान गुन धामू॥
+जासु सत्यता तें जड माया। भास सत्य इव मोह सहाया॥
+दो0-रजत सीप महुँ मास जिमि जथा भानु कर बारि।
+जदपि मृषा तिहुँ काल सोइ भ्रम न सकइ कोउ टारि॥117॥
+
+एहि बिधि जग हरि आश्रित रहई। जदपि असत्य देत दुख अहई॥
+जौं सपनें सिर काटै कोई। बिनु जागें न दूरि दुख होई॥
+जासु कृपाँ अस भ्रम मिटि जाई। गिरिजा सोइ कृपाल रघुराई॥
+आदि अंत कोउ जासु न पावा। मति अनुमानि निगम अस गावा॥
+बिनु पद चलइ सुनइ बिनु काना। कर बिनु करम करइ बिधि नाना॥
+आनन रहित सकल रस भोगी। बिनु बानी बकता बड़ जोगी॥
+तनु बिनु परस नयन बिनु देखा। ग्रहइ घ्रान बिनु बास असेषा॥
+असि सब भाँति अलौकिक करनी। महिमा जासु जाइ नहिं बरनी॥
+दो0-जेहि इमि गावहि बेद बुध जाहि धरहिं मुनि ध्यान॥
+सोइ दसरथ सुत भगत हित कोसलपति भगवान॥118॥
+
+
+=== SECTION 3: ARABIC (LITERATURE & PHILOSOPHY) ===
+# نصوص تعليمية عربية لتدريب النماذج اللغوية (Arabic Educational Corpus)
+
+العلم نور يضيء دروب الحياة، والمعرفة كنز لا يفنى على مر العصور. 
+في كل زمان ومكان، يسعى الإنسان إلى فهم العالم من حوله، واستكشاف أسرار الكون الواسع.
+
+اللغة هي وسيلة التواصل الأولى بين البشر، وأداة الفكر التي تبني الحضارات.
+باللغة نكتب القصص، وننقل العلوم، ونحفظ التراث من النسيان عبر الأجيال المتعاقبة.
+
+من حكم الحكماء وتجارب الأولين:
+العقل زينة الإنسان، والصبر مفتاح الفرج في كل أمر عسير.
+من سار على الدرب وصل، ومن طلب العلا سهر الليالي في طلب العلم والمعرفة.
+ليس الجمال بأثواب تزيننا، إن الجمال جمال العلم والأدب وحسن المعاملة.
+
+في وصف الطبيعة والرحلة:
+أشرقت شمس الصباح على الجبال العالية والوديان الخضراء، فانتشر الدفء في كل مكان.
+سارت القوافل في الصحراء الواسعة تحت ضوء النجوم اللامعة، تبحث عن الواحات ومنابع المياه العذبة.
+صوت الرياح الهادئة بين أوراق الأشجار يعزف لحناً طبيعياً جميلاً يبعث الطمأنينة في القلوب.
+
+عن التفكير والتأمل:
+التأمل في بديع صنع السماوات والأرض يفتح آفاق العقل ويقود إلى الإبداع.
+إن كل فكرة عظيمة بدأت بسؤال بسيط، وكل اختراع كبير نشأ من رغبة في حل مشكلة وتيسير الحياة.
+القراءة تمنح الإنسان حيوات متعددة، وتفتح أمامه أبواباً واسعة نحو عوالم جديدة لم يرها من قبل.
+
+عن علوم الفلك والنجوم في التاريخ:
+كان العرب قديماً ينظرون إلى السماء المظلمة ويهتدون بالنجوم في رحلاتهم عبر الصحاري والبحار.
+رصدوا حركة الكواكب ومنازل القمر بدقة فائقة، ووضعوا خرائط تفصيلية للسماء ما زالت أسماء نجومها مستعملة حتى اليوم.
+من أشهر النجوم التي سموها: الدبران، وسهيل، والنسر الواقع، وقلب العقرب، والشعرى اليمانية.
+كان هذا العلم يساعد المزارعين في معرفة مواسم الزرع ومواعيد هطول الأمطار، والتجار في توجيه قوافلهم ليلاً.
+
+عن الطب والصيدلة وتطور العلوم:
+قام الأطباء القدماء بدراسة خواص النباتات والأعشاب البرية، واكتشفوا فوائدها في مداواة الجروح وتسكين الآلام.
+أسسوا المشافي التي كانت تقدم العلاج لجميع الناس دون تفرقة، واهتموا بالنظافة والبيئة المحيطة بالمريض.
+كتب الأطباء موسوعات ضخمة في التشريح ووظائف الأعضاء، وأكدوا على أن الوقاية خير من العلاج، وأن الغذاء الصحي أساس العافية.
+
+قصة من وحي الحكمة:
+يُحكى أن تاجراً حكيماً سافر عبر بلدان كثيرة، وكان يجمع التجارب والمعارف في كل مدينة ينزل بها.
+سأله أهل قريته عند عودته: ما أثمن ما ربحته في أسفارك الطويلة؟
+فأجابهم مبتسماً: لم تكن البضائع والذهب أثمن ما وجدت، بل معرفة الناس وطباعهم، وتعلم لغات جديدة، واكتساب أصدقاء مخلصين.
+إن التجربة مدرسة كبرى لا تغلق أبوابها، ومن يسمع للآخرين يتعلم أكثر مما لو تحدث هو وحده.
+
+عن الكتابة والخط العربي:
+يعد الخط العربي فناً بصرياً عريقاً يجمع بين الدقة الهندسية والجمال الإنساني.
+تتنوع أشكاله بين الكوفي الرصين والنسخ الواضح والديواني الانسيابي والثلث المهيب.
+تزين به المساجد والقصور والمخطوطات، حيث تتحول الحروف إلى لوحات فنية تحكي عراقة الحضارة وأصالة الفكر.
+
+في التعاون وبناء المجتمعات:
+لا يستطيع الإنسان أن يعيش منفرداً بمعزل عن محيطه، فالإنسان مدني بطبعه واجتماعي بفطرته.
+بالتعاون تُبنى الجسور وتُشيد المدن، وبتبادل المعارف تتطور الأمم وتزدهر العلوم.
+حين تتضافر جهود المعلم والمهندس والطبيب والمزارع، يكتمل بناء المجتمع ويسود الرخاء والأمان.
+العطاء بلا مقابل يترك في النفوس أثراً طيباً لا تمحوه الأيام، والكلمة الطيبة صدقة تثمر محبة وتفاهماً بين الناس.
+# نصوص تعليمية عربية لتدريب النماذج اللغوية (Arabic Educational Corpus)
+
+العلم نور يضيء دروب الحياة، والمعرفة كنز لا يفنى على مر العصور. 
+في كل زمان ومكان، يسعى الإنسان إلى فهم العالم من حوله، واستكشاف أسرار الكون الواسع.
+
+اللغة هي وسيلة التواصل الأولى بين البشر، وأداة الفكر التي تبني الحضارات.
+باللغة نكتب القصص، وننقل العلوم، ونحفظ التراث من النسيان عبر الأجيال المتعاقبة.
+
+من حكم الحكماء وتجارب الأولين:
+العقل زينة الإنسان، والصبر مفتاح الفرج في كل أمر عسير.
+من سار على الدرب وصل، ومن طلب العلا سهر الليالي في طلب العلم والمعرفة.
+ليس الجمال بأثواب تزيننا، إن الجمال جمال العلم والأدب وحسن المعاملة.
+
+في وصف الطبيعة والرحلة:
+أشرقت شمس الصباح على الجبال العالية والوديان الخضراء، فانتشر الدفء في كل مكان.
+سارت القوافل في الصحراء الواسعة تحت ضوء النجوم اللامعة، تبحث عن الواحات ومنابع المياه العذبة.
+صوت الرياح الهادئة بين أوراق الأشجار يعزف لحناً طبيعياً جميلاً يبعث الطمأنينة في القلوب.
+
+عن التفكير والتأمل:
+التأمل في بديع صنع السماوات والأرض يفتح آفاق العقل ويقود إلى الإبداع.
+إن كل فكرة عظيمة بدأت بسؤال بسيط، وكل اختراع كبير نشأ من رغبة في حل مشكلة وتيسير الحياة.
+القراءة تمنح الإنسان حيوات متعددة، وتفتح أمامه أبواباً واسعة نحو عوالم جديدة لم يرها من قبل.
+
+عن علوم الفلك والنجوم في التاريخ:
+كان العرب قديماً ينظرون إلى السماء المظلمة ويهتدون بالنجوم في رحلاتهم عبر الصحاري والبحار.
+رصدوا حركة الكواكب ومنازل القمر بدقة فائقة، ووضعوا خرائط تفصيلية للسماء ما زالت أسماء نجومها مستعملة حتى اليوم.
+من أشهر النجوم التي سموها: الدبران، وسهيل، والنسر الواقع، وقلب العقرب، والشعرى اليمانية.
+كان هذا العلم يساعد المزارعين في معرفة مواسم الزرع ومواعيد هطول الأمطار، والتجار في توجيه قوافلهم ليلاً.
+
+عن الطب والصيدلة وتطور العلوم:
+قام الأطباء القدماء بدراسة خواص النباتات والأعشاب البرية، واكتشفوا فوائدها في مداواة الجروح وتسكين الآلام.
+أسسوا المشافي التي كانت تقدم العلاج لجميع الناس دون تفرقة، واهتموا بالنظافة والبيئة المحيطة بالمريض.
+كتب الأطباء موسوعات ضخمة في التشريح ووظائف الأعضاء، وأكدوا على أن الوقاية خير من العلاج، وأن الغذاء الصحي أساس العافية.
+
+قصة من وحي الحكمة:
+يُحكى أن تاجراً حكيماً سافر عبر بلدان كثيرة، وكان يجمع التجارب والمعارف في كل مدينة ينزل بها.
+سأله أهل قريته عند عودته: ما أثمن ما ربحته في أسفارك الطويلة؟
+فأجابهم مبتسماً: لم تكن البضائع والذهب أثمن ما وجدت، بل معرفة الناس وطباعهم، وتعلم لغات جديدة، واكتساب أصدقاء مخلصين.
+إن التجربة مدرسة كبرى لا تغلق أبوابها، ومن يسمع للآخرين يتعلم أكثر مما لو تحدث هو وحده.
+
+عن الكتابة والخط العربي:
+يعد الخط العربي فناً بصرياً عريقاً يجمع بين الدقة الهندسية والجمال الإنساني.
+تتنوع أشكاله بين الكوفي الرصين والنسخ الواضح والديواني الانسيابي والثلث المهيب.
+تزين به المساجد والقصور والمخطوطات، حيث تتحول الحروف إلى لوحات فنية تحكي عراقة الحضارة وأصالة الفكر.
+
+في التعاون وبناء المجتمعات:
+لا يستطيع الإنسان أن يعيش منفرداً بمعزل عن محيطه، فالإنسان مدني بطبعه واجتماعي بفطرته.
+بالتعاون تُبنى الجسور وتُشيد المدن، وبتبادل المعارف تتطور الأمم وتزدهر العلوم.
+حين تتضافر جهود المعلم والمهندس والطبيب والمزارع، يكتمل بناء المجتمع ويسود الرخاء والأمان.
+العطاء بلا مقابل يترك في النفوس أثراً طيباً لا تمحوه الأيام، والكلمة الطيبة صدقة تثمر محبة وتفاهماً بين الناس.
+# نصوص تعليمية عربية لتدريب النماذج اللغوية (Arabic Educational Corpus)
+
+العلم نور يضيء دروب الحياة، والمعرفة كنز لا يفنى على مر العصور. 
+في كل زمان ومكان، يسعى الإنسان إلى فهم العالم من حوله، واستكشاف أسرار الكون الواسع.
+
+اللغة هي وسيلة التواصل الأولى بين البشر، وأداة الفكر التي تبني الحضارات.
+باللغة نكتب القصص، وننقل العلوم، ونحفظ التراث من النسيان عبر الأجيال المتعاقبة.
+
+من حكم الحكماء وتجارب الأولين:
+العقل زينة الإنسان، والصبر مفتاح الفرج في كل أمر عسير.
+من سار على الدرب وصل، ومن طلب العلا سهر الليالي في طلب العلم والمعرفة.
+ليس الجمال بأثواب تزيننا، إن الجمال جمال العلم والأدب وحسن المعاملة.
+
+في وصف الطبيعة والرحلة:
+أشرقت شمس الصباح على الجبال العالية والوديان الخضراء، فانتشر الدفء في كل مكان.
+سارت القوافل في الصحراء الواسعة تحت ضوء النجوم اللامعة، تبحث عن الواحات ومنابع المياه العذبة.
+صوت الرياح الهادئة بين أوراق الأشجار يعزف لحناً طبيعياً جميلاً يبعث الطمأنينة في القلوب.
+
+عن التفكير والتأمل:
+التأمل في بديع صنع السماوات والأرض يفتح آفاق العقل ويقود إلى الإبداع.
+إن كل فكرة عظيمة بدأت بسؤال بسيط، وكل اختراع كبير نشأ من رغبة في حل مشكلة وتيسير الحياة.
+القراءة تمنح الإنسان حيوات متعددة، وتفتح أمامه أبواباً واسعة نحو عوالم جديدة لم يرها من قبل.
+
+عن علوم الفلك والنجوم في التاريخ:
+كان العرب قديماً ينظرون إلى السماء المظلمة ويهتدون بالنجوم في رحلاتهم عبر الصحاري والبحار.
+رصدوا حركة الكواكب ومنازل القمر بدقة فائقة، ووضعوا خرائط تفصيلية للسماء ما زالت أسماء نجومها مستعملة حتى اليوم.
+من أشهر النجوم التي سموها: الدبران، وسهيل، والنسر الواقع، وقلب العقرب، والشعرى اليمانية.
+كان هذا العلم يساعد المزارعين في معرفة مواسم الزرع ومواعيد هطول الأمطار، والتجار في توجيه قوافلهم ليلاً.
+
+عن الطب والصيدلة وتطور العلوم:
+قام الأطباء القدماء بدراسة خواص النباتات والأعشاب البرية، واكتشفوا فوائدها في مداواة الجروح وتسكين الآلام.
+أسسوا المشافي التي كانت تقدم العلاج لجميع الناس دون تفرقة، واهتموا بالنظافة والبيئة المحيطة بالمريض.
+كتب الأطباء موسوعات ضخمة في التشريح ووظائف الأعضاء، وأكدوا على أن الوقاية خير من العلاج، وأن الغذاء الصحي أساس العافية.
+
+قصة من وحي الحكمة:
+يُحكى أن تاجراً حكيماً سافر عبر بلدان كثيرة، وكان يجمع التجارب والمعارف في كل مدينة ينزل بها.
+سأله أهل قريته عند عودته: ما أثمن ما ربحته في أسفارك الطويلة؟
+فأجابهم مبتسماً: لم تكن البضائع والذهب أثمن ما وجدت، بل معرفة الناس وطباعهم، وتعلم لغات جديدة، واكتساب أصدقاء مخلصين.
+إن التجربة مدرسة كبرى لا تغلق أبوابها، ومن يسمع للآخرين يتعلم أكثر مما لو تحدث هو وحده.
+
+عن الكتابة والخط العربي:
+يعد الخط العربي فناً بصرياً عريقاً يجمع بين الدقة الهندسية والجمال الإنساني.
+تتنوع أشكاله بين الكوفي الرصين والنسخ الواضح والديواني الانسيابي والثلث المهيب.
+تزين به المساجد والقصور والمخطوطات، حيث تتحول الحروف إلى لوحات فنية تحكي عراقة الحضارة وأصالة الفكر.
+
+في التعاون وبناء المجتمعات:
+لا يستطيع الإنسان أن يعيش منفرداً بمعزل عن محيطه، فالإنسان مدني بطبعه واجتماعي بفطرته.
+بالتعاون تُبنى الجسور وتُشيد المدن، وبتبادل المعارف تتطور الأمم وتزدهر العلوم.
+حين تتضافر جهود المعلم والمهندس والطبيب والمزارع، يكتمل بناء المجتمع ويسود الرخاء والأمان.
+العطاء بلا مقابل يترك في النفوس أثراً طيباً لا تمحوه الأيام، والكلمة الطيبة صدقة تثمر محبة وتفاهماً بين الناس.
+# نصوص تعليمية عربية لتدريب النماذج اللغوية (Arabic Educational Corpus)
+
+العلم نور يضيء دروب الحياة، والمعرفة كنز لا يفنى على مر العصور. 
+في كل زمان ومكان، يسعى الإنسان إلى فهم العالم من حوله، واستكشاف أسرار الكون الواسع.
+
+اللغة هي وسيلة التواصل الأولى بين البشر، وأداة الفكر التي تبني الحضارات.
+باللغة نكتب القصص، وننقل العلوم، ونحفظ التراث من النسيان عبر الأجيال المتعاقبة.
+
+من حكم الحكماء وتجارب الأولين:
+العقل زينة الإنسان، والصبر مفتاح الفرج في كل أمر عسير.
+من سار على الدرب وصل، ومن طلب العلا سهر الليالي في طلب العلم والمعرفة.
+ليس الجمال بأثواب تزيننا، إن الجمال جمال العلم والأدب وحسن المعاملة.
+
+في وصف الطبيعة والرحلة:
+أشرقت شمس الصباح على الجبال العالية والوديان الخضراء، فانتشر الدفء في كل مكان.
+سارت القوافل في الصحراء الواسعة تحت ضوء النجوم اللامعة، تبحث عن الواحات ومنابع المياه العذبة.
+صوت الرياح الهادئة بين أوراق الأشجار يعزف لحناً طبيعياً جميلاً يبعث الطمأنينة في القلوب.
+
+عن التفكير والتأمل:
+التأمل في بديع صنع السماوات والأرض يفتح آفاق العقل ويقود إلى الإبداع.
+إن كل فكرة عظيمة بدأت بسؤال بسيط، وكل اختراع كبير نشأ من رغبة في حل مشكلة وتيسير الحياة.
+القراءة تمنح الإنسان حيوات متعددة، وتفتح أمامه أبواباً واسعة نحو عوالم جديدة لم يرها من قبل.
+
+عن علوم الفلك والنجوم في التاريخ:
+كان العرب قديماً ينظرون إلى السماء المظلمة ويهتدون بالنجوم في رحلاتهم عبر الصحاري والبحار.
+رصدوا حركة الكواكب ومنازل القمر بدقة فائقة، ووضعوا خرائط تفصيلية للسماء ما زالت أسماء نجومها مستعملة حتى اليوم.
+من أشهر النجوم التي سموها: الدبران، وسهيل، والنسر الواقع، وقلب العقرب، والشعرى اليمانية.
+كان هذا العلم يساعد المزارعين في معرفة مواسم الزرع ومواعيد هطول الأمطار، والتجار في توجيه قوافلهم ليلاً.
+
+عن الطب والصيدلة وتطور العلوم:
+قام الأطباء القدماء بدراسة خواص النباتات والأعشاب البرية، واكتشفوا فوائدها في مداواة الجروح وتسكين الآلام.
+أسسوا المشافي التي كانت تقدم العلاج لجميع الناس دون تفرقة، واهتموا بالنظافة والبيئة المحيطة بالمريض.
+كتب الأطباء موسوعات ضخمة في التشريح ووظائف الأعضاء، وأكدوا على أن الوقاية خير من العلاج، وأن الغذاء الصحي أساس العافية.
+
+قصة من وحي الحكمة:
+يُحكى أن تاجراً حكيماً سافر عبر بلدان كثيرة، وكان يجمع التجارب والمعارف في كل مدينة ينزل بها.
+سأله أهل قريته عند عودته: ما أثمن ما ربحته في أسفارك الطويلة؟
+فأجابهم مبتسماً: لم تكن البضائع والذهب أثمن ما وجدت، بل معرفة الناس وطباعهم، وتعلم لغات جديدة، واكتساب أصدقاء مخلصين.
+إن التجربة مدرسة كبرى لا تغلق أبوابها، ومن يسمع للآخرين يتعلم أكثر مما لو تحدث هو وحده.
+
+عن الكتابة والخط العربي:
+يعد الخط العربي فناً بصرياً عريقاً يجمع بين الدقة الهندسية والجمال الإنساني.
+تتنوع أشكاله بين الكوفي الرصين والنسخ الواضح والديواني الانسيابي والثلث المهيب.
+تزين به المساجد والقصور والمخطوطات، حيث تتحول الحروف إلى لوحات فنية تحكي عراقة الحضارة وأصالة الفكر.
+
+في التعاون وبناء المجتمعات:
+لا يستطيع الإنسان أن يعيش منفرداً بمعزل عن محيطه، فالإنسان مدني بطبعه واجتماعي بفطرته.
+بالتعاون تُبنى الجسور وتُشيد المدن، وبتبادل المعارف تتطور الأمم وتزدهر العلوم.
+حين تتضافر جهود المعلم والمهندس والطبيب والمزارع، يكتمل بناء المجتمع ويسود الرخاء والأمان.
+العطاء بلا مقابل يترك في النفوس أثراً طيباً لا تمحوه الأيام، والكلمة الطيبة صدقة تثمر محبة وتفاهماً بين الناس.
+# نصوص تعليمية عربية لتدريب النماذج اللغوية (Arabic Educational Corpus)
+
+العلم نور يضيء دروب الحياة، والمعرفة كنز لا يفنى على مر العصور. 
+في كل زمان ومكان، يسعى الإنسان إلى فهم العالم من حوله، واستكشاف أسرار الكون الواسع.
+
+اللغة هي وسيلة التواصل الأولى بين البشر، وأداة الفكر التي تبني الحضارات.
+باللغة نكتب القصص، وننقل العلوم، ونحفظ التراث من النسيان عبر الأجيال المتعاقبة.
+
+من حكم الحكماء وتجارب الأولين:
+العقل زينة الإنسان، والصبر مفتاح الفرج في كل أمر عسير.
+من سار على الدرب وصل، ومن طلب العلا سهر الليالي في طلب العلم والمعرفة.
+ليس الجمال بأثواب تزيننا، إن الجمال جمال العلم والأدب وحسن المعاملة.
+
+في وصف الطبيعة والرحلة:
+أشرقت شمس الصباح على الجبال العالية والوديان الخضراء، فانتشر الدفء في كل مكان.
+سارت القوافل في الصحراء الواسعة تحت ضوء النجوم اللامعة، تبحث عن الواحات ومنابع المياه العذبة.
+صوت الرياح الهادئة بين أوراق الأشجار يعزف لحناً طبيعياً جميلاً يبعث الطمأنينة في القلوب.
+
+عن التفكير والتأمل:
+التأمل في بديع صنع السماوات والأرض يفتح آفاق العقل ويقود إلى الإبداع.
+إن كل فكرة عظيمة بدأت بسؤال بسيط، وكل اختراع كبير نشأ من رغبة في حل مشكلة وتيسير الحياة.
+القراءة تمنح الإنسان حيوات متعددة، وتفتح أمامه أبواباً واسعة نحو عوالم جديدة لم يرها من قبل.
+
+عن علوم الفلك والنجوم في التاريخ:
+كان العرب قديماً ينظرون إلى السماء المظلمة ويهتدون بالنجوم في رحلاتهم عبر الصحاري والبحار.
+رصدوا حركة الكواكب ومنازل القمر بدقة فائقة، ووضعوا خرائط تفصيلية للسماء ما زالت أسماء نجومها مستعملة حتى اليوم.
+من أشهر النجوم التي سموها: الدبران، وسهيل، والنسر الواقع، وقلب العقرب، والشعرى اليمانية.
+كان هذا العلم يساعد المزارعين في معرفة مواسم الزرع ومواعيد هطول الأمطار، والتجار في توجيه قوافلهم ليلاً.
+
+عن الطب والصيدلة وتطور العلوم:
+قام الأطباء القدماء بدراسة خواص النباتات والأعشاب البرية، واكتشفوا فوائدها في مداواة الجروح وتسكين الآلام.
+أسسوا المشافي التي كانت تقدم العلاج لجميع الناس دون تفرقة، واهتموا بالنظافة والبيئة المحيطة بالمريض.
+كتب الأطباء موسوعات ضخمة في التشريح ووظائف الأعضاء، وأكدوا على أن الوقاية خير من العلاج، وأن الغذاء الصحي أساس العافية.
+
+قصة من وحي الحكمة:
+يُحكى أن تاجراً حكيماً سافر عبر بلدان كثيرة، وكان يجمع التجارب والمعارف في كل مدينة ينزل بها.
+سأله أهل قريته عند عودته: ما أثمن ما ربحته في أسفارك الطويلة؟
+فأجابهم مبتسماً: لم تكن البضائع والذهب أثمن ما وجدت، بل معرفة الناس وطباعهم، وتعلم لغات جديدة، واكتساب أصدقاء مخلصين.
+إن التجربة مدرسة كبرى لا تغلق أبوابها، ومن يسمع للآخرين يتعلم أكثر مما لو تحدث هو وحده.
+
+عن الكتابة والخط العربي:
+يعد الخط العربي فناً بصرياً عريقاً يجمع بين الدقة الهندسية والجمال الإنساني.
+تتنوع أشكاله بين الكوفي الرصين والنسخ الواضح والديواني الانسيابي والثلث المهيب.
+تزين به المساجد والقصور والمخطوطات، حيث تتحول الحروف إلى لوحات فنية تحكي عراقة الحضارة وأصالة الفكر.
+
+في التعاون وبناء المجتمعات:
+لا يستطيع الإنسان أن يعيش منفرداً بمعزل عن محيطه، فالإنسان مدني بطبعه واجتماعي بفطرته.
+بالتعاون تُبنى الجسور وتُشيد المدن، وبتبادل المعارف تتطور الأمم وتزدهر العلوم.
+حين تتضافر جهود المعلم والمهندس والطبيب والمزارع، يكتمل بناء المجتمع ويسود الرخاء والأمان.
+العطاء بلا مقابل يترك في النفوس أثراً طيباً لا تمحوه الأيام، والكلمة الطيبة صدقة تثمر محبة وتفاهماً بين الناس.
+# نصوص تعليمية عربية لتدريب النماذج اللغوية (Arabic Educational Corpus)
+
+العلم نور يضيء دروب الحياة، والمعرفة كنز لا يفنى على مر العصور. 
+في كل زمان ومكان، يسعى الإنسان إلى فهم العالم من حوله، واستكشاف أسرار الكون الواسع.
+
+اللغة هي وسيلة التواصل الأولى بين البشر، وأداة الفكر التي تبني الحضارات.
+باللغة نكتب القصص، وننقل العلوم، ونحفظ التراث من النسيان عبر الأجيال المتعاقبة.
+
+من حكم الحكماء وتجارب الأولين:
+العقل زينة الإنسان، والصبر مفتاح الفرج في كل أمر عسير.
+من سار على الدرب وصل، ومن طلب العلا سهر الليالي في طلب العلم والمعرفة.
+ليس الجمال بأثواب تزيننا، إن الجمال جمال العلم والأدب وحسن المعاملة.
+
+في وصف الطبيعة والرحلة:
+أشرقت شمس الصباح على الجبال العالية والوديان الخضراء، فانتشر الدفء في كل مكان.
+سارت القوافل في الصحراء الواسعة تحت ضوء النجوم اللامعة، تبحث عن الواحات ومنابع المياه العذبة.
+صوت الرياح الهادئة بين أوراق الأشجار يعزف لحناً طبيعياً جميلاً يبعث الطمأنينة في القلوب.
+
+عن التفكير والتأمل:
+التأمل في بديع صنع السماوات والأرض يفتح آفاق العقل ويقود إلى الإبداع.
+إن كل فكرة عظيمة بدأت بسؤال بسيط، وكل اختراع كبير نشأ من رغبة في حل مشكلة وتيسير الحياة.
+القراءة تمنح الإنسان حيوات متعددة، وتفتح أمامه أبواباً واسعة نحو عوالم جديدة لم يرها من قبل.
+
+عن علوم الفلك والنجوم في التاريخ:
+كان العرب قديماً ينظرون إلى السماء المظلمة ويهتدون بالنجوم في رحلاتهم عبر الصحاري والبحار.
+رصدوا حركة الكواكب ومنازل القمر بدقة فائقة، ووضعوا خرائط تفصيلية للسماء ما زالت أسماء نجومها مستعملة حتى اليوم.
+من أشهر النجوم التي سموها: الدبران، وسهيل، والنسر الواقع، وقلب العقرب، والشعرى اليمانية.
+كان هذا العلم يساعد المزارعين في معرفة مواسم الزرع ومواعيد هطول الأمطار، والتجار في توجيه قوافلهم ليلاً.
+
+عن الطب والصيدلة وتطور العلوم:
+قام الأطباء القدماء بدراسة خواص النباتات والأعشاب البرية، واكتشفوا فوائدها في مداواة الجروح وتسكين الآلام.
+أسسوا المشافي التي كانت تقدم العلاج لجميع الناس دون تفرقة، واهتموا بالنظافة والبيئة المحيطة بالمريض.
+كتب الأطباء موسوعات ضخمة في التشريح ووظائف الأعضاء، وأكدوا على أن الوقاية خير من العلاج، وأن الغذاء الصحي أساس العافية.
+
+قصة من وحي الحكمة:
+يُحكى أن تاجراً حكيماً سافر عبر بلدان كثيرة، وكان يجمع التجارب والمعارف في كل مدينة ينزل بها.
+سأله أهل قريته عند عودته: ما أثمن ما ربحته في أسفارك الطويلة؟
+فأجابهم مبتسماً: لم تكن البضائع والذهب أثمن ما وجدت، بل معرفة الناس وطباعهم، وتعلم لغات جديدة، واكتساب أصدقاء مخلصين.
+إن التجربة مدرسة كبرى لا تغلق أبوابها، ومن يسمع للآخرين يتعلم أكثر مما لو تحدث هو وحده.
+
+عن الكتابة والخط العربي:
+يعد الخط العربي فناً بصرياً عريقاً يجمع بين الدقة الهندسية والجمال الإنساني.
+تتنوع أشكاله بين الكوفي الرصين والنسخ الواضح والديواني الانسيابي والثلث المهيب.
+تزين به المساجد والقصور والمخطوطات، حيث تتحول الحروف إلى لوحات فنية تحكي عراقة الحضارة وأصالة الفكر.
+
+في التعاون وبناء المجتمعات:
+لا يستطيع الإنسان أن يعيش منفرداً بمعزل عن محيطه، فالإنسان مدني بطبعه واجتماعي بفطرته.
+بالتعاون تُبنى الجسور وتُشيد المدن، وبتبادل المعارف تتطور الأمم وتزدهر العلوم.
+حين تتضافر جهود المعلم والمهندس والطبيب والمزارع، يكتمل بناء المجتمع ويسود الرخاء والأمان.
+العطاء بلا مقابل يترك في النفوس أثراً طيباً لا تمحوه الأيام، والكلمة الطيبة صدقة تثمر محبة وتفاهماً بين الناس.
+# نصوص تعليمية عربية لتدريب النماذج اللغوية (Arabic Educational Corpus)
+
+العلم نور يضيء دروب الحياة، والمعرفة كنز لا يفنى على مر العصور. 
+في كل زمان ومكان، يسعى الإنسان إلى فهم العالم من حوله، واستكشاف أسرار الكون الواسع.
+
+اللغة هي وسيلة التواصل الأولى بين البشر، وأداة الفكر التي تبني الحضارات.
+باللغة نكتب القصص، وننقل العلوم، ونحفظ التراث من النسيان عبر الأجيال المتعاقبة.
+
+من حكم الحكماء وتجارب الأولين:
+العقل زينة الإنسان، والصبر مفتاح الفرج في كل أمر عسير.
+من سار على الدرب وصل، ومن طلب العلا سهر الليالي في طلب العلم والمعرفة.
+ليس الجمال بأثواب تزيننا، إن الجمال جمال العلم والأدب وحسن المعاملة.
+
+في وصف الطبيعة والرحلة:
+أشرقت شمس الصباح على الجبال العالية والوديان الخضراء، فانتشر الدفء في كل مكان.
+سارت القوافل في الصحراء الواسعة تحت ضوء النجوم اللامعة، تبحث عن الواحات ومنابع المياه العذبة.
+صوت الرياح الهادئة بين أوراق الأشجار يعزف لحناً طبيعياً جميلاً يبعث الطمأنينة في القلوب.
+
+عن التفكير والتأمل:
+التأمل في بديع صنع السماوات والأرض يفتح آفاق العقل ويقود إلى الإبداع.
+إن كل فكرة عظيمة بدأت بسؤال بسيط، وكل اختراع كبير نشأ من رغبة في حل مشكلة وتيسير الحياة.
+القراءة تمنح الإنسان حيوات متعددة، وتفتح أمامه أبواباً واسعة نحو عوالم جديدة لم يرها من قبل.
+
+عن علوم الفلك والنجوم في التاريخ:
+كان العرب قديماً ينظرون إلى السماء المظلمة ويهتدون بالنجوم في رحلاتهم عبر الصحاري والبحار.
+رصدوا حركة الكواكب ومنازل القمر بدقة فائقة، ووضعوا خرائط تفصيلية للسماء ما زالت أسماء نجومها مستعملة حتى اليوم.
+من أشهر النجوم التي سموها: الدبران، وسهيل، والنسر الواقع، وقلب العقرب، والشعرى اليمانية.
+كان هذا العلم يساعد المزارعين في معرفة مواسم الزرع ومواعيد هطول الأمطار، والتجار في توجيه قوافلهم ليلاً.
+
+عن الطب والصيدلة وتطور العلوم:
+قام الأطباء القدماء بدراسة خواص النباتات والأعشاب البرية، واكتشفوا فوائدها في مداواة الجروح وتسكين الآلام.
+أسسوا المشافي التي كانت تقدم العلاج لجميع الناس دون تفرقة، واهتموا بالنظافة والبيئة المحيطة بالمريض.
+كتب الأطباء موسوعات ضخمة في التشريح ووظائف الأعضاء، وأكدوا على أن الوقاية خير من العلاج، وأن الغذاء الصحي أساس العافية.
+
+قصة من وحي الحكمة:
+يُحكى أن تاجراً حكيماً سافر عبر بلدان كثيرة، وكان يجمع التجارب والمعارف في كل مدينة ينزل بها.
+سأله أهل قريته عند عودته: ما أثمن ما ربحته في أسفارك الطويلة؟
+فأجابهم مبتسماً: لم تكن البضائع والذهب أثمن ما وجدت، بل معرفة الناس وطباعهم، وتعلم لغات جديدة، واكتساب أصدقاء مخلصين.
+إن التجربة مدرسة كبرى لا تغلق أبوابها، ومن يسمع للآخرين يتعلم أكثر مما لو تحدث هو وحده.
+
+عن الكتابة والخط العربي:
+يعد الخط العربي فناً بصرياً عريقاً يجمع بين الدقة الهندسية والجمال الإنساني.
+تتنوع أشكاله بين الكوفي الرصين والنسخ الواضح والديواني الانسيابي والثلث المهيب.
+تزين به المساجد والقصور والمخطوطات، حيث تتحول الحروف إلى لوحات فنية تحكي عراقة الحضارة وأصالة الفكر.
+
+في التعاون وبناء المجتمعات:
+لا يستطيع الإنسان أن يعيش منفرداً بمعزل عن محيطه، فالإنسان مدني بطبعه واجتماعي بفطرته.
+بالتعاون تُبنى الجسور وتُشيد المدن، وبتبادل المعارف تتطور الأمم وتزدهر العلوم.
+حين تتضافر جهود المعلم والمهندس والطبيب والمزارع، يكتمل بناء المجتمع ويسود الرخاء والأمان.
+العطاء بلا مقابل يترك في النفوس أثراً طيباً لا تمحوه الأيام، والكلمة الطيبة صدقة تثمر محبة وتفاهماً بين الناس.
+# نصوص تعليمية عربية لتدريب النماذج اللغوية (Arabic Educational Corpus)
+
+العلم نور يضيء دروب الحياة، والمعرفة كنز لا يفنى على مر العصور. 
+في كل زمان ومكان، يسعى الإنسان إلى فهم العالم من حوله، واستكشاف أسرار الكون الواسع.
+
+اللغة هي وسيلة التواصل الأولى بين البشر، وأداة الفكر التي تبني الحضارات.
+باللغة نكتب القصص، وننقل العلوم، ونحفظ التراث من النسيان عبر الأجيال المتعاقبة.
+
+من حكم الحكماء وتجارب الأولين:
+العقل زينة الإنسان، والصبر مفتاح الفرج في كل أمر عسير.
+من سار على الدرب وصل، ومن طلب العلا سهر الليالي في طلب العلم والمعرفة.
+ليس الجمال بأثواب تزيننا، إن الجمال جمال العلم والأدب وحسن المعاملة.
+
+في وصف الطبيعة والرحلة:
+أشرقت شمس الصباح على الجبال العالية والوديان الخضراء، فانتشر الدفء في كل مكان.
+سارت القوافل في الصحراء الواسعة تحت ضوء النجوم اللامعة، تبحث عن الواحات ومنابع المياه العذبة.
+صوت الرياح الهادئة بين أوراق الأشجار يعزف لحناً طبيعياً جميلاً يبعث الطمأنينة في القلوب.
+
+عن التفكير والتأمل:
+التأمل في بديع صنع السماوات والأرض يفتح آفاق العقل ويقود إلى الإبداع.
+إن كل فكرة عظيمة بدأت بسؤال بسيط، وكل اختراع كبير نشأ من رغبة في حل مشكلة وتيسير الحياة.
+القراءة تمنح الإنسان حيوات متعددة، وتفتح أمامه أبواباً واسعة نحو عوالم جديدة لم يرها من قبل.
+
+عن علوم الفلك والنجوم في التاريخ:
+كان العرب قديماً ينظرون إلى السماء المظلمة ويهتدون بالنجوم في رحلاتهم عبر الصحاري والبحار.
+رصدوا حركة الكواكب ومنازل القمر بدقة فائقة، ووضعوا خرائط تفصيلية للسماء ما زالت أسماء نجومها مستعملة حتى اليوم.
+من أشهر النجوم التي سموها: الدبران، وسهيل، والنسر الواقع، وقلب العقرب، والشعرى اليمانية.
+كان هذا العلم يساعد المزارعين في معرفة مواسم الزرع ومواعيد هطول الأمطار، والتجار في توجيه قوافلهم ليلاً.
+
+عن الطب والصيدلة وتطور العلوم:
+قام الأطباء القدماء بدراسة خواص النباتات والأعشاب البرية، واكتشفوا فوائدها في مداواة الجروح وتسكين الآلام.
+أسسوا المشافي التي كانت تقدم العلاج لجميع الناس دون تفرقة، واهتموا بالنظافة والبيئة المحيطة بالمريض.
+كتب الأطباء موسوعات ضخمة في التشريح ووظائف الأعضاء، وأكدوا على أن الوقاية خير من العلاج، وأن الغذاء الصحي أساس العافية.
+
+قصة من وحي الحكمة:
+يُحكى أن تاجراً حكيماً سافر عبر بلدان كثيرة، وكان يجمع التجارب والمعارف في كل مدينة ينزل بها.
+سأله أهل قريته عند عودته: ما أثمن ما ربحته في أسفارك الطويلة؟
+فأجابهم مبتسماً: لم تكن البضائع والذهب أثمن ما وجدت، بل معرفة الناس وطباعهم، وتعلم لغات جديدة، واكتساب أصدقاء مخلصين.
+إن التجربة مدرسة كبرى لا تغلق أبوابها، ومن يسمع للآخرين يتعلم أكثر مما لو تحدث هو وحده.
+
+عن الكتابة والخط العربي:
+يعد الخط العربي فناً بصرياً عريقاً يجمع بين الدقة الهندسية والجمال الإنساني.
+تتنوع أشكاله بين الكوفي الرصين والنسخ الواضح والديواني الانسيابي والثلث المهيب.
+تزين به المساجد والقصور والمخطوطات، حيث تتحول الحروف إلى لوحات فنية تحكي عراقة الحضارة وأصالة الفكر.
+
+في التعاون وبناء المجتمعات:
+لا يستطيع الإنسان أن يعيش منفرداً بمعزل عن محيطه، فالإنسان مدني بطبعه واجتماعي بفطرته.
+بالتعاون تُبنى الجسور وتُشيد المدن، وبتبادل المعارف تتطور الأمم وتزدهر العلوم.
+حين تتضافر جهود المعلم والمهندس والطبيب والمزارع، يكتمل بناء المجتمع ويسود الرخاء والأمان.
+العطاء بلا مقابل يترك في النفوس أثراً طيباً لا تمحوه الأيام، والكلمة الطيبة صدقة تثمر محبة وتفاهماً بين الناس.
+# نصوص تعليمية عربية لتدريب النماذج اللغوية (Arabic Educational Corpus)
+
+العلم نور يضيء دروب الحياة، والمعرفة كنز لا يفنى على مر العصور. 
+في كل زمان ومكان، يسعى الإنسان إلى فهم العالم من حوله، واستكشاف أسرار الكون الواسع.
+
+اللغة هي وسيلة التواصل الأولى بين البشر، وأداة الفكر التي تبني الحضارات.
+باللغة نكتب القصص، وننقل العلوم، ونحفظ التراث من النسيان عبر الأجيال المتعاقبة.
+
+من حكم الحكماء وتجارب الأولين:
+العقل زينة الإنسان، والصبر مفتاح الفرج في كل أمر عسير.
+من سار على الدرب وصل، ومن طلب العلا سهر الليالي في طلب العلم والمعرفة.
+ليس الجمال بأثواب تزيننا، إن الجمال جمال العلم والأدب وحسن المعاملة.
+
+في وصف الطبيعة والرحلة:
+أشرقت شمس الصباح على الجبال العالية والوديان الخضراء، فانتشر الدفء في كل مكان.
+سارت القوافل في الصحراء الواسعة تحت ضوء النجوم اللامعة، تبحث عن الواحات ومنابع المياه العذبة.
+صوت الرياح الهادئة بين أوراق الأشجار يعزف لحناً طبيعياً جميلاً يبعث الطمأنينة في القلوب.
+
+عن التفكير والتأمل:
+التأمل في بديع صنع السماوات والأرض يفتح آفاق العقل ويقود إلى الإبداع.
+إن كل فكرة عظيمة بدأت بسؤال بسيط، وكل اختراع كبير نشأ من رغبة في حل مشكلة وتيسير الحياة.
+القراءة تمنح الإنسان حيوات متعددة، وتفتح أمامه أبواباً واسعة نحو عوالم جديدة لم يرها من قبل.
+
+عن علوم الفلك والنجوم في التاريخ:
+كان العرب قديماً ينظرون إلى السماء المظلمة ويهتدون بالنجوم في رحلاتهم عبر الصحاري والبحار.
+رصدوا حركة الكواكب ومنازل القمر بدقة فائقة، ووضعوا خرائط تفصيلية للسماء ما زالت أسماء نجومها مستعملة حتى اليوم.
+من أشهر النجوم التي سموها: الدبران، وسهيل، والنسر الواقع، وقلب العقرب، والشعرى اليمانية.
+كان هذا العلم يساعد المزارعين في معرفة مواسم الزرع ومواعيد هطول الأمطار، والتجار في توجيه قوافلهم ليلاً.
+
+عن الطب والصيدلة وتطور العلوم:
+قام الأطباء القدماء بدراسة خواص النباتات والأعشاب البرية، واكتشفوا فوائدها في مداواة الجروح وتسكين الآلام.
+أسسوا المشافي التي كانت تقدم العلاج لجميع الناس دون تفرقة، واهتموا بالنظافة والبيئة المحيطة بالمريض.
+كتب الأطباء موسوعات ضخمة في التشريح ووظائف الأعضاء، وأكدوا على أن الوقاية خير من العلاج، وأن الغذاء الصحي أساس العافية.
+
+قصة من وحي الحكمة:
+يُحكى أن تاجراً حكيماً سافر عبر بلدان كثيرة، وكان يجمع التجارب والمعارف في كل مدينة ينزل بها.
+سأله أهل قريته عند عودته: ما أثمن ما ربحته في أسفارك الطويلة؟
+فأجابهم مبتسماً: لم تكن البضائع والذهب أثمن ما وجدت، بل معرفة الناس وطباعهم، وتعلم لغات جديدة، واكتساب أصدقاء مخلصين.
+إن التجربة مدرسة كبرى لا تغلق أبوابها، ومن يسمع للآخرين يتعلم أكثر مما لو تحدث هو وحده.
+
+عن الكتابة والخط العربي:
+يعد الخط العربي فناً بصرياً عريقاً يجمع بين الدقة الهندسية والجمال الإنساني.
+تتنوع أشكاله بين الكوفي الرصين والنسخ الواضح والديواني الانسيابي والثلث المهيب.
+تزين به المساجد والقصور والمخطوطات، حيث تتحول الحروف إلى لوحات فنية تحكي عراقة الحضارة وأصالة الفكر.
+
+في التعاون وبناء المجتمعات:
+لا يستطيع الإنسان أن يعيش منفرداً بمعزل عن محيطه، فالإنسان مدني بطبعه واجتماعي بفطرته.
+بالتعاون تُبنى الجسور وتُشيد المدن، وبتبادل المعارف تتطور الأمم وتزدهر العلوم.
+حين تتضافر جهود المعلم والمهندس والطبيب والمزارع، يكتمل بناء المجتمع ويسود الرخاء والأمان.
+العطاء بلا مقابل يترك في النفوس أثراً طيباً لا تمحوه الأيام، والكلمة الطيبة صدقة تثمر محبة وتفاهماً بين الناس.
+# نصوص تعليمية عربية لتدريب النماذج اللغوية (Arabic Educational Corpus)
+
+العلم نور يضيء دروب الحياة، والمعرفة كنز لا يفنى على مر العصور. 
+في كل زمان ومكان، يسعى الإنسان إلى فهم العالم من حوله، واستكشاف أسرار الكون الواسع.
+
+اللغة هي وسيلة التواصل الأولى بين البشر، وأداة الفكر التي تبني الحضارات.
+باللغة نكتب القصص، وننقل العلوم، ونحفظ التراث من النسيان عبر الأجيال المتعاقبة.
+
+من حكم الحكماء وتجارب الأولين:
+العقل زينة الإنسان، والصبر مفتاح الفرج في كل أمر عسير.
+من سار على الدرب وصل، ومن طلب العلا سهر الليالي في طلب العلم والمعرفة.
+ليس الجمال بأثواب تزيننا، إن الجمال جمال العلم والأدب وحسن المعاملة.
+
+في وصف الطبيعة والرحلة:
+أشرقت شمس الصباح على الجبال العالية والوديان الخضراء، فانتشر الدفء في كل مكان.
+سارت القوافل في الصحراء الواسعة تحت ضوء النجوم اللامعة، تبحث عن الواحات ومنابع المياه العذبة.
+صوت الرياح الهادئة بين أوراق الأشجار يعزف لحناً طبيعياً جميلاً يبعث الطمأنينة في القلوب.
+
+عن التفكير والتأمل:
+التأمل في بديع صنع السماوات والأرض يفتح آفاق العقل ويقود إلى الإبداع.
+إن كل فكرة عظيمة بدأت بسؤال بسيط، وكل اختراع كبير نشأ من رغبة في حل مشكلة وتيسير الحياة.
+القراءة تمنح الإنسان حيوات متعددة، وتفتح أمامه أبواباً واسعة نحو عوالم جديدة لم يرها من قبل.
+
+عن علوم الفلك والنجوم في التاريخ:
+كان العرب قديماً ينظرون إلى السماء المظلمة ويهتدون بالنجوم في رحلاتهم عبر الصحاري والبحار.
+رصدوا حركة الكواكب ومنازل القمر بدقة فائقة، ووضعوا خرائط تفصيلية للسماء ما زالت أسماء نجومها مستعملة حتى اليوم.
+من أشهر النجوم التي سموها: الدبران، وسهيل، والنسر الواقع، وقلب العقرب، والشعرى اليمانية.
+كان هذا العلم يساعد المزارعين في معرفة مواسم الزرع ومواعيد هطول الأمطار، والتجار في توجيه قوافلهم ليلاً.
+
+عن الطب والصيدلة وتطور العلوم:
+قام الأطباء القدماء بدراسة خواص النباتات والأعشاب البرية، واكتشفوا فوائدها في مداواة الجروح وتسكين الآلام.
+أسسوا المشافي التي كانت تقدم العلاج لجميع الناس دون تفرقة، واهتموا بالنظافة والبيئة المحيطة بالمريض.
+كتب الأطباء موسوعات ضخمة في التشريح ووظائف الأعضاء، وأكدوا على أن الوقاية خير من العلاج، وأن الغذاء الصحي أساس العافية.
+
+قصة من وحي الحكمة:
+يُحكى أن تاجراً حكيماً سافر عبر بلدان كثيرة، وكان يجمع التجارب والمعارف في كل مدينة ينزل بها.
+سأله أهل قريته عند عودته: ما أثمن ما ربحته في أسفارك الطويلة؟
+فأجابهم مبتسماً: لم تكن البضائع والذهب أثمن ما وجدت، بل معرفة الناس وطباعهم، وتعلم لغات جديدة، واكتساب أصدقاء مخلصين.
+إن التجربة مدرسة كبرى لا تغلق أبوابها، ومن يسمع للآخرين يتعلم أكثر مما لو تحدث هو وحده.
+
+عن الكتابة والخط العربي:
+يعد الخط العربي فناً بصرياً عريقاً يجمع بين الدقة الهندسية والجمال الإنساني.
+تتنوع أشكاله بين الكوفي الرصين والنسخ الواضح والديواني الانسيابي والثلث المهيب.
+تزين به المساجد والقصور والمخطوطات، حيث تتحول الحروف إلى لوحات فنية تحكي عراقة الحضارة وأصالة الفكر.
+
+في التعاون وبناء المجتمعات:
+لا يستطيع الإنسان أن يعيش منفرداً بمعزل عن محيطه، فالإنسان مدني بطبعه واجتماعي بفطرته.
+بالتعاون تُبنى الجسور وتُشيد المدن، وبتبادل المعارف تتطور الأمم وتزدهر العلوم.
+حين تتضافر جهود المعلم والمهندس والطبيب والمزارع، يكتمل بناء المجتمع ويسود الرخاء والأمان.
+العطاء بلا مقابل يترك في النفوس أثراً طيباً لا تمحوه الأيام، والكلمة الطيبة صدقة تثمر محبة وتفاهماً بين الناس.
+# نصوص تعليمية عربية لتدريب النماذج اللغوية (Arabic Educational Corpus)
+
+العلم نور يضيء دروب الحياة، والمعرفة كنز لا يفنى على مر العصور. 
+في كل زمان ومكان، يسعى الإنسان إلى فهم العالم من حوله، واستكشاف أسرار الكون الواسع.
+
+اللغة هي وسيلة التواصل الأولى بين البشر، وأداة الفكر التي تبني الحضارات.
+باللغة نكتب القصص، وننقل العلوم، ونحفظ التراث من النسيان عبر الأجيال المتعاقبة.
+
+من حكم الحكماء وتجارب الأولين:
+العقل زينة الإنسان، والصبر مفتاح الفرج في كل أمر عسير.
+من سار على الدرب وصل، ومن طلب العلا سهر الليالي في طلب العلم والمعرفة.
+ليس الجمال بأثواب تزيننا، إن الجمال جمال العلم والأدب وحسن المعاملة.
+
+في وصف الطبيعة والرحلة:
+أشرقت شمس الصباح على الجبال العالية والوديان الخضراء، فانتشر الدفء في كل مكان.
+سارت القوافل في الصحراء الواسعة تحت ضوء النجوم اللامعة، تبحث عن الواحات ومنابع المياه العذبة.
+صوت الرياح الهادئة بين أوراق الأشجار يعزف لحناً طبيعياً جميلاً يبعث الطمأنينة في القلوب.
+
+عن التفكير والتأمل:
+التأمل في بديع صنع السماوات والأرض يفتح آفاق العقل ويقود إلى الإبداع.
+إن كل فكرة عظيمة بدأت بسؤال بسيط، وكل اختراع كبير نشأ من رغبة في حل مشكلة وتيسير الحياة.
+القراءة تمنح الإنسان حيوات متعددة، وتفتح أمامه أبواباً واسعة نحو عوالم جديدة لم يرها من قبل.
+
+عن علوم الفلك والنجوم في التاريخ:
+كان العرب قديماً ينظرون إلى السماء المظلمة ويهتدون بالنجوم في رحلاتهم عبر الصحاري والبحار.
+رصدوا حركة الكواكب ومنازل القمر بدقة فائقة، ووضعوا خرائط تفصيلية للسماء ما زالت أسماء نجومها مستعملة حتى اليوم.
+من أشهر النجوم التي سموها: الدبران، وسهيل، والنسر الواقع، وقلب العقرب، والشعرى اليمانية.
+كان هذا العلم يساعد المزارعين في معرفة مواسم الزرع ومواعيد هطول الأمطار، والتجار في توجيه قوافلهم ليلاً.
+
+عن الطب والصيدلة وتطور العلوم:
+قام الأطباء القدماء بدراسة خواص النباتات والأعشاب البرية، واكتشفوا فوائدها في مداواة الجروح وتسكين الآلام.
+أسسوا المشافي التي كانت تقدم العلاج لجميع الناس دون تفرقة، واهتموا بالنظافة والبيئة المحيطة بالمريض.
+كتب الأطباء موسوعات ضخمة في التشريح ووظائف الأعضاء، وأكدوا على أن الوقاية خير من العلاج، وأن الغذاء الصحي أساس العافية.
+
+قصة من وحي الحكمة:
+يُحكى أن تاجراً حكيماً سافر عبر بلدان كثيرة، وكان يجمع التجارب والمعارف في كل مدينة ينزل بها.
+سأله أهل قريته عند عودته: ما أثمن ما ربحته في أسفارك الطويلة؟
+فأجابهم مبتسماً: لم تكن البضائع والذهب أثمن ما وجدت، بل معرفة الناس وطباعهم، وتعلم لغات جديدة، واكتساب أصدقاء مخلصين.
+إن التجربة مدرسة كبرى لا تغلق أبوابها، ومن يسمع للآخرين يتعلم أكثر مما لو تحدث هو وحده.
+
+عن الكتابة والخط العربي:
+يعد الخط العربي فناً بصرياً عريقاً يجمع بين الدقة الهندسية والجمال الإنساني.
+تتنوع أشكاله بين الكوفي الرصين والنسخ الواضح والديواني الانسيابي والثلث المهيب.
+تزين به المساجد والقصور والمخطوطات، حيث تتحول الحروف إلى لوحات فنية تحكي عراقة الحضارة وأصالة الفكر.
+
+في التعاون وبناء المجتمعات:
+لا يستطيع الإنسان أن يعيش منفرداً بمعزل عن محيطه، فالإنسان مدني بطبعه واجتماعي بفطرته.
+بالتعاون تُبنى الجسور وتُشيد المدن، وبتبادل المعارف تتطور الأمم وتزدهر العلوم.
+حين تتضافر جهود المعلم والمهندس والطبيب والمزارع، يكتمل بناء المجتمع ويسود الرخاء والأمان.
+العطاء بلا مقابل يترك في النفوس أثراً طيباً لا تمحوه الأيام، والكلمة الطيبة صدقة تثمر محبة وتفاهماً بين الناس.
+# نصوص تعليمية عربية لتدريب النماذج اللغوية (Arabic Educational Corpus)
+
+العلم نور يضيء دروب الحياة، والمعرفة كنز لا يفنى على مر العصور. 
+في كل زمان ومكان، يسعى الإنسان إلى فهم العالم من حوله، واستكشاف أسرار الكون الواسع.
+
+اللغة هي وسيلة التواصل الأولى بين البشر، وأداة الفكر التي تبني الحضارات.
+باللغة نكتب القصص، وننقل العلوم، ونحفظ التراث من النسيان عبر الأجيال المتعاقبة.
+
+من حكم الحكماء وتجارب الأولين:
+العقل زينة الإنسان، والصبر مفتاح الفرج في كل أمر عسير.
+من سار على الدرب وصل، ومن طلب العلا سهر الليالي في طلب العلم والمعرفة.
+ليس الجمال بأثواب تزيننا، إن الجمال جمال العلم والأدب وحسن المعاملة.
+
+في وصف الطبيعة والرحلة:
+أشرقت شمس الصباح على الجبال العالية والوديان الخضراء، فانتشر الدفء في كل مكان.
+سارت القوافل في الصحراء الواسعة تحت ضوء النجوم اللامعة، تبحث عن الواحات ومنابع المياه العذبة.
+صوت الرياح الهادئة بين أوراق الأشجار يعزف لحناً طبيعياً جميلاً يبعث الطمأنينة في القلوب.
+
+عن التفكير والتأمل:
+التأمل في بديع صنع السماوات والأرض يفتح آفاق العقل ويقود إلى الإبداع.
+إن كل فكرة عظيمة بدأت بسؤال بسيط، وكل اختراع كبير نشأ من رغبة في حل مشكلة وتيسير الحياة.
+القراءة تمنح الإنسان حيوات متعددة، وتفتح أمامه أبواباً واسعة نحو عوالم جديدة لم يرها من قبل.
+
+عن علوم الفلك والنجوم في التاريخ:
+كان العرب قديماً ينظرون إلى السماء المظلمة ويهتدون بالنجوم في رحلاتهم عبر الصحاري والبحار.
+رصدوا حركة الكواكب ومنازل القمر بدقة فائقة، ووضعوا خرائط تفصيلية للسماء ما زالت أسماء نجومها مستعملة حتى اليوم.
+من أشهر النجوم التي سموها: الدبران، وسهيل، والنسر الواقع، وقلب العقرب، والشعرى اليمانية.
+كان هذا العلم يساعد المزارعين في معرفة مواسم الزرع ومواعيد هطول الأمطار، والتجار في توجيه قوافلهم ليلاً.
+
+عن الطب والصيدلة وتطور العلوم:
+قام الأطباء القدماء بدراسة خواص النباتات والأعشاب البرية، واكتشفوا فوائدها في مداواة الجروح وتسكين الآلام.
+أسسوا المشافي التي كانت تقدم العلاج لجميع الناس دون تفرقة، واهتموا بالنظافة والبيئة المحيطة بالمريض.
+كتب الأطباء موسوعات ضخمة في التشريح ووظائف الأعضاء، وأكدوا على أن الوقاية خير من العلاج، وأن الغذاء الصحي أساس العافية.
+
+قصة من وحي الحكمة:
+يُحكى أن تاجراً حكيماً سافر عبر بلدان كثيرة، وكان يجمع التجارب والمعارف في كل مدينة ينزل بها.
+سأله أهل قريته عند عودته: ما أثمن ما ربحته في أسفارك الطويلة؟
+فأجابهم مبتسماً: لم تكن البضائع والذهب أثمن ما وجدت، بل معرفة الناس وطباعهم، وتعلم لغات جديدة، واكتساب أصدقاء مخلصين.
+إن التجربة مدرسة كبرى لا تغلق أبوابها، ومن يسمع للآخرين يتعلم أكثر مما لو تحدث هو وحده.
+
+عن الكتابة والخط العربي:
+يعد الخط العربي فناً بصرياً عريقاً يجمع بين الدقة الهندسية والجمال الإنساني.
+تتنوع أشكاله بين الكوفي الرصين والنسخ الواضح والديواني الانسيابي والثلث المهيب.
+تزين به المساجد والقصور والمخطوطات، حيث تتحول الحروف إلى لوحات فنية تحكي عراقة الحضارة وأصالة الفكر.
+
+في التعاون وبناء المجتمعات:
+لا يستطيع الإنسان أن يعيش منفرداً بمعزل عن محيطه، فالإنسان مدني بطبعه واجتماعي بفطرته.
+بالتعاون تُبنى الجسور وتُشيد المدن، وبتبادل المعارف تتطور الأمم وتزدهر العلوم.
+حين تتضافر جهود المعلم والمهندس والطبيب والمزارع، يكتمل بناء المجتمع ويسود الرخاء والأمان.
+العطاء بلا مقابل يترك في النفوس أثراً طيباً لا تمحوه الأيام، والكلمة الطيبة صدقة تثمر محبة وتفاهماً بين الناس.
+# نصوص تعليمية عربية لتدريب النماذج اللغوية (Arabic Educational Corpus)
+
+العلم نور يضيء دروب الحياة، والمعرفة كنز لا يفنى على مر العصور. 
+في كل زمان ومكان، يسعى الإنسان إلى فهم العالم من حوله، واستكشاف أسرار الكون الواسع.
+
+اللغة هي وسيلة التواصل الأولى بين البشر، وأداة الفكر التي تبني الحضارات.
+باللغة نكتب القصص، وننقل العلوم، ونحفظ التراث من النسيان عبر الأجيال المتعاقبة.
+
+من حكم الحكماء وتجارب الأولين:
+العقل زينة الإنسان، والصبر مفتاح الفرج في كل أمر عسير.
+من سار على الدرب وصل، ومن طلب العلا سهر الليالي في طلب العلم والمعرفة.
+ليس الجمال بأثواب تزيننا، إن الجمال جمال العلم والأدب وحسن المعاملة.
+
+في وصف الطبيعة والرحلة:
+أشرقت شمس الصباح على الجبال العالية والوديان الخضراء، فانتشر الدفء في كل مكان.
+سارت القوافل في الصحراء الواسعة تحت ضوء النجوم اللامعة، تبحث عن الواحات ومنابع المياه العذبة.
+صوت الرياح الهادئة بين أوراق الأشجار يعزف لحناً طبيعياً جميلاً يبعث الطمأنينة في القلوب.
+
+عن التفكير والتأمل:
+التأمل في بديع صنع السماوات والأرض يفتح آفاق العقل ويقود إلى الإبداع.
+إن كل فكرة عظيمة بدأت بسؤال بسيط، وكل اختراع كبير نشأ من رغبة في حل مشكلة وتيسير الحياة.
+القراءة تمنح الإنسان حيوات متعددة، وتفتح أمامه أبواباً واسعة نحو عوالم جديدة لم يرها من قبل.
+
+عن علوم الفلك والنجوم في التاريخ:
+كان العرب قديماً ينظرون إلى السماء المظلمة ويهتدون بالنجوم في رحلاتهم عبر الصحاري والبحار.
+رصدوا حركة الكواكب ومنازل القمر بدقة فائقة، ووضعوا خرائط تفصيلية للسماء ما زالت أسماء نجومها مستعملة حتى اليوم.
+من أشهر النجوم التي سموها: الدبران، وسهيل، والنسر الواقع، وقلب العقرب، والشعرى اليمانية.
+كان هذا العلم يساعد المزارعين في معرفة مواسم الزرع ومواعيد هطول الأمطار، والتجار في توجيه قوافلهم ليلاً.
+
+عن الطب والصيدلة وتطور العلوم:
+قام الأطباء القدماء بدراسة خواص النباتات والأعشاب البرية، واكتشفوا فوائدها في مداواة الجروح وتسكين الآلام.
+أسسوا المشافي التي كانت تقدم العلاج لجميع الناس دون تفرقة، واهتموا بالنظافة والبيئة المحيطة بالمريض.
+كتب الأطباء موسوعات ضخمة في التشريح ووظائف الأعضاء، وأكدوا على أن الوقاية خير من العلاج، وأن الغذاء الصحي أساس العافية.
+
+قصة من وحي الحكمة:
+يُحكى أن تاجراً حكيماً سافر عبر بلدان كثيرة، وكان يجمع التجارب والمعارف في كل مدينة ينزل بها.
+سأله أهل قريته عند عودته: ما أثمن ما ربحته في أسفارك الطويلة؟
+فأجابهم مبتسماً: لم تكن البضائع والذهب أثمن ما وجدت، بل معرفة الناس وطباعهم، وتعلم لغات جديدة، واكتساب أصدقاء مخلصين.
+إن التجربة مدرسة كبرى لا تغلق أبوابها، ومن يسمع للآخرين يتعلم أكثر مما لو تحدث هو وحده.
+
+عن الكتابة والخط العربي:
+يعد الخط العربي فناً بصرياً عريقاً يجمع بين الدقة الهندسية والجمال الإنساني.
+تتنوع أشكاله بين الكوفي الرصين والنسخ الواضح والديواني الانسيابي والثلث المهيب.
+تزين به المساجد والقصور والمخطوطات، حيث تتحول الحروف إلى لوحات فنية تحكي عراقة الحضارة وأصالة الفكر.
+
+في التعاون وبناء المجتمعات:
+لا يستطيع الإنسان أن يعيش منفرداً بمعزل عن محيطه، فالإنسان مدني بطبعه واجتماعي بفطرته.
+بالتعاون تُبنى الجسور وتُشيد المدن، وبتبادل المعارف تتطور الأمم وتزدهر العلوم.
+حين تتضافر جهود المعلم والمهندس والطبيب والمزارع، يكتمل بناء المجتمع ويسود الرخاء والأمان.
+العطاء بلا مقابل يترك في النفوس أثراً طيباً لا تمحوه الأيام، والكلمة الطيبة صدقة تثمر محبة وتفاهماً بين الناس.
+# نصوص تعليمية عربية لتدريب النماذج اللغوية (Arabic Educational Corpus)
+
+العلم نور يضيء دروب الحياة، والمعرفة كنز لا يفنى على مر العصور. 
+في كل زمان ومكان، يسعى الإنسان إلى فهم العالم من حوله، واستكشاف أسرار الكون الواسع.
+
+اللغة هي وسيلة التواصل الأولى بين البشر، وأداة الفكر التي تبني الحضارات.
+باللغة نكتب القصص، وننقل العلوم، ونحفظ التراث من النسيان عبر الأجيال المتعاقبة.
+
+من حكم الحكماء وتجارب الأولين:
+العقل زينة الإنسان، والصبر مفتاح الفرج في كل أمر عسير.
+من سار على الدرب وصل، ومن طلب العلا سهر الليالي في طلب العلم والمعرفة.
+ليس الجمال بأثواب تزيننا، إن الجمال جمال العلم والأدب وحسن المعاملة.
+
+في وصف الطبيعة والرحلة:
+أشرقت شمس الصباح على الجبال العالية والوديان الخضراء، فانتشر الدفء في كل مكان.
+سارت القوافل في الصحراء الواسعة تحت ضوء النجوم اللامعة، تبحث عن الواحات ومنابع المياه العذبة.
+صوت الرياح الهادئة بين أوراق الأشجار يعزف لحناً طبيعياً جميلاً يبعث الطمأنينة في القلوب.
+
+عن التفكير والتأمل:
+التأمل في بديع صنع السماوات والأرض يفتح آفاق العقل ويقود إلى الإبداع.
+إن كل فكرة عظيمة بدأت بسؤال بسيط، وكل اختراع كبير نشأ من رغبة في حل مشكلة وتيسير الحياة.
+القراءة تمنح الإنسان حيوات متعددة، وتفتح أمامه أبواباً واسعة نحو عوالم جديدة لم يرها من قبل.
+
+عن علوم الفلك والنجوم في التاريخ:
+كان العرب قديماً ينظرون إلى السماء المظلمة ويهتدون بالنجوم في رحلاتهم عبر الصحاري والبحار.
+رصدوا حركة الكواكب ومنازل القمر بدقة فائقة، ووضعوا خرائط تفصيلية للسماء ما زالت أسماء نجومها مستعملة حتى اليوم.
+من أشهر النجوم التي سموها: الدبران، وسهيل، والنسر الواقع، وقلب العقرب، والشعرى اليمانية.
+كان هذا العلم يساعد المزارعين في معرفة مواسم الزرع ومواعيد هطول الأمطار، والتجار في توجيه قوافلهم ليلاً.
+
+عن الطب والصيدلة وتطور العلوم:
+قام الأطباء القدماء بدراسة خواص النباتات والأعشاب البرية، واكتشفوا فوائدها في مداواة الجروح وتسكين الآلام.
+أسسوا المشافي التي كانت تقدم العلاج لجميع الناس دون تفرقة، واهتموا بالنظافة والبيئة المحيطة بالمريض.
+كتب الأطباء موسوعات ضخمة في التشريح ووظائف الأعضاء، وأكدوا على أن الوقاية خير من العلاج، وأن الغذاء الصحي أساس العافية.
+
+قصة من وحي الحكمة:
+يُحكى أن تاجراً حكيماً سافر عبر بلدان كثيرة، وكان يجمع التجارب والمعارف في كل مدينة ينزل بها.
+سأله أهل قريته عند عودته: ما أثمن ما ربحته في أسفارك الطويلة؟
+فأجابهم مبتسماً: لم تكن البضائع والذهب أثمن ما وجدت، بل معرفة الناس وطباعهم، وتعلم لغات جديدة، واكتساب أصدقاء مخلصين.
+إن التجربة مدرسة كبرى لا تغلق أبوابها، ومن يسمع للآخرين يتعلم أكثر مما لو تحدث هو وحده.
+
+عن الكتابة والخط العربي:
+يعد الخط العربي فناً بصرياً عريقاً يجمع بين الدقة الهندسية والجمال الإنساني.
+تتنوع أشكاله بين الكوفي الرصين والنسخ الواضح والديواني الانسيابي والثلث المهيب.
+تزين به المساجد والقصور والمخطوطات، حيث تتحول الحروف إلى لوحات فنية تحكي عراقة الحضارة وأصالة الفكر.
+
+في التعاون وبناء المجتمعات:
+لا يستطيع الإنسان أن يعيش منفرداً بمعزل عن محيطه، فالإنسان مدني بطبعه واجتماعي بفطرته.
+بالتعاون تُبنى الجسور وتُشيد المدن، وبتبادل المعارف تتطور الأمم وتزدهر العلوم.
+حين تتضافر جهود المعلم والمهندس والطبيب والمزارع، يكتمل بناء المجتمع ويسود الرخاء والأمان.
+العطاء بلا مقابل يترك في النفوس أثراً طيباً لا تمحوه الأيام، والكلمة الطيبة صدقة تثمر محبة وتفاهماً بين الناس.
+# نصوص تعليمية عربية لتدريب النماذج اللغوية (Arabic Educational Corpus)
+
+العلم نور يضيء دروب الحياة، والمعرفة كنز لا يفنى على مر العصور. 
+في كل زمان ومكان، يسعى الإنسان إلى فهم العالم من حوله، واستكشاف أسرار الكون الواسع.
+
+اللغة هي وسيلة التواصل الأولى بين البشر، وأداة الفكر التي تبني الحضارات.
+باللغة نكتب القصص، وننقل العلوم، ونحفظ التراث من النسيان عبر الأجيال المتعاقبة.
+
+من حكم الحكماء وتجارب الأولين:
+العقل زينة الإنسان، والصبر مفتاح الفرج في كل أمر عسير.
+من سار على الدرب وصل، ومن طلب العلا سهر الليالي في طلب العلم والمعرفة.
+ليس الجمال بأثواب تزيننا، إن الجمال جمال العلم والأدب وحسن المعاملة.
+
+في وصف الطبيعة والرحلة:
+أشرقت شمس الصباح على الجبال العالية والوديان الخضراء، فانتشر الدفء في كل مكان.
+سارت القوافل في الصحراء الواسعة تحت ضوء النجوم اللامعة، تبحث عن الواحات ومنابع المياه العذبة.
+صوت الرياح الهادئة بين أوراق الأشجار يعزف لحناً طبيعياً جميلاً يبعث الطمأنينة في القلوب.
+
+عن التفكير والتأمل:
+التأمل في بديع صنع السماوات والأرض يفتح آفاق العقل ويقود إلى الإبداع.
+إن كل فكرة عظيمة بدأت بسؤال بسيط، وكل اختراع كبير نشأ من رغبة في حل مشكلة وتيسير الحياة.
+القراءة تمنح الإنسان حيوات متعددة، وتفتح أمامه أبواباً واسعة نحو عوالم جديدة لم يرها من قبل.
+
+عن علوم الفلك والنجوم في التاريخ:
+كان العرب قديماً ينظرون إلى السماء المظلمة ويهتدون بالنجوم في رحلاتهم عبر الصحاري والبحار.
+رصدوا حركة الكواكب ومنازل القمر بدقة فائقة، ووضعوا خرائط تفصيلية للسماء ما زالت أسماء نجومها مستعملة حتى اليوم.
+من أشهر النجوم التي سموها: الدبران، وسهيل، والنسر الواقع، وقلب العقرب، والشعرى اليمانية.
+كان هذا العلم يساعد المزارعين في معرفة مواسم الزرع ومواعيد هطول الأمطار، والتجار في توجيه قوافلهم ليلاً.
+
+عن الطب والصيدلة وتطور العلوم:
+قام الأطباء القدماء بدراسة خواص النباتات والأعشاب البرية، واكتشفوا فوائدها في مداواة الجروح وتسكين الآلام.
+أسسوا المشافي التي كانت تقدم العلاج لجميع الناس دون تفرقة، واهتموا بالنظافة والبيئة المحيطة بالمريض.
+كتب الأطباء موسوعات ضخمة في التشريح ووظائف الأعضاء، وأكدوا على أن الوقاية خير من العلاج، وأن الغذاء الصحي أساس العافية.
+
+قصة من وحي الحكمة:
+يُحكى أن تاجراً حكيماً سافر عبر بلدان كثيرة، وكان يجمع التجارب والمعارف في كل مدينة ينزل بها.
+سأله أهل قريته عند عودته: ما أثمن ما ربحته في أسفارك الطويلة؟
+فأجابهم مبتسماً: لم تكن البضائع والذهب أثمن ما وجدت، بل معرفة الناس وطباعهم، وتعلم لغات جديدة، واكتساب أصدقاء مخلصين.
+إن التجربة مدرسة كبرى لا تغلق أبوابها، ومن يسمع للآخرين يتعلم أكثر مما لو تحدث هو وحده.
+
+عن الكتابة والخط العربي:
+يعد الخط العربي فناً بصرياً عريقاً يجمع بين الدقة الهندسية والجمال الإنساني.
+تتنوع أشكاله بين الكوفي الرصين والنسخ الواضح والديواني الانسيابي والثلث المهيب.
+تزين به المساجد والقصور والمخطوطات، حيث تتحول الحروف إلى لوحات فنية تحكي عراقة الحضارة وأصالة الفكر.
+
+في التعاون وبناء المجتمعات:
+لا يستطيع الإنسان أن يعيش منفرداً بمعزل عن محيطه، فالإنسان مدني بطبعه واجتماعي بفطرته.
+بالتعاون تُبنى الجسور وتُشيد المدن، وبتبادل المعارف تتطور الأمم وتزدهر العلوم.
+حين تتضافر جهود المعلم والمهندس والطبيب والمزارع، يكتمل بناء المجتمع ويسود الرخاء والأمان.
+العطاء بلا مقابل يترك في النفوس أثراً طيباً لا تمحوه الأيام، والكلمة الطيبة صدقة تثمر محبة وتفاهماً بين الناس.
