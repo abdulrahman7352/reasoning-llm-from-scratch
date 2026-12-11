@@ -78,18 +78,21 @@ pip install -r requirements.txt
   * `single_head.py`: Single-head causal self-attention in PyTorch with parameter shapes and attention dropout.
   * `multi_head.py`: Full `MultiHeadSelfAttention` implementing parallel head splitting, shape transposition `(B, T, C) -> (B, nh, T, hs)`, scaled dot-product attention, multi-head concatenation, and linear output projection.
   * `ffn.py`: Two-layer Feed-Forward Network (MLP) featuring $`4\times`$ hidden width expansion ($`d_{\text{model}} \to 4d_{\text{model}} \to d_{\text{model}}`$), GELU non-linear activation, and dropout.
-  * `block.py`: Complete `TransformerBlock` utilizing **Pre-LayerNorm** architecture:
-
-    ```math
-    x = x + \text{MHA}(\text{LN}_1(x))
-    ```
-
-    ```math
-    x = x + \text{FFN}(\text{LN}_2(x))
-    ```
+  * `block.py`: Complete `TransformerBlock` utilizing **Pre-LayerNorm** architecture (residual attention + residual FFN).
   * `vis_utils.py`: Matplotlib heatmap and multi-head attention grid plotting helpers saving figures to `part_1/out/`.
   * `demo_mha_shapes.py` & `demo_visualize_multi_head.py`: Tensor dimension shape walkthrough and multi-head attention heatmap visualization.
   * `orchestrator.py`: Automated sanity check, unit test, and visualization runner.
+
+**Pre-LayerNorm Block Equations (`block.py`):**
+
+$$
+x = x + \text{MHA}(\text{LN}_1(x))
+$$
+
+$$
+x = x + \text{FFN}(\text{LN}_2(x))
+$$
+
 * **Verification Command:**
   ```bash
   cd part_1 && python3 -m pytest -v tests
@@ -123,12 +126,7 @@ pip install -r requirements.txt
 
 * **Objective:** Upgrade the classic GPT-2 architecture to modern frontier standards (LLaMA 3, Mistral, Gemma).
 * **Implemented Modules (`part_3/`):**
-  * `rmsnorm.py`: **Root Mean Square Normalization (RMSNorm)** — eliminates mean-centering computations for faster throughput and superior gradient stability:
-
-    ```math
-    \text{RMSNorm}(x) = \frac{x}{\sqrt{\frac{1}{d}\sum_{i=1}^d x_i^2 + \epsilon}} \odot \gamma
-    ```
-
+  * `rmsnorm.py`: **Root Mean Square Normalization (RMSNorm)** — eliminates mean-centering computations for faster throughput and superior gradient stability.
   * `rope_custom.py`: **Rotary Position Embeddings (RoPE)** implementing complex 2D rotation matrices applied directly to Query and Key projections, providing relative distance awareness without learned position tables.
   * `swiglu.py`: **SwiGLU** activation function ($`(x W_1) \odot \text{SiLU}(x W_2) W_3`$), replacing standard GELU for improved sample efficiency.
   * `kv_cache.py`: `KVCache` and `RollingKV` storing past Keys and Values to achieve $`\mathcal{O}(1)`$ computation per generated token instead of recomputing the full sequence $`\mathcal{O}(T^2)`$.
@@ -141,6 +139,13 @@ pip install -r requirements.txt
     * **INT4 Quantization:** Block-wise symmetric quantization with **true 4-bit nibble bit-packing** (`packed = (high << 4) | (low & 0x0F)`), achieving an **84.6% memory reduction** (shrinking weights from 16.5 MB to 2.5 MB).
     * `demo_quant.py`: Live benchmarking comparing FP32 vs INT8 vs INT4 memory, speed, and text generation.
   * `orchestrator.py`: Unit test and generation demo runner.
+
+**RMSNorm Equation (`rmsnorm.py`):**
+
+$$
+\text{RMSNorm}(x) = \frac{x}{\sqrt{\frac{1}{d}\sum_{i=1}^d x_i^2 + \epsilon}} \odot \gamma
+$$
+
 * **Verification Command:**
   ```bash
   cd part_3 && python3 -m pytest -v tests
@@ -175,16 +180,18 @@ pip install -r requirements.txt
 * **Objective:** Implement sparse conditional computation to scale parameter capacity without increasing FLOPs per token (Mixtral / DeepSeek-V2 style).
 * **Implemented Modules (`part_5/`):**
   * `experts.py`: Bank of parallel independent MLP expert networks.
-  * `gating.py`: Top-K gating router computing softmax routing probabilities over experts, with **Switch Transformer Load Balancing Auxiliary Loss** (prevents routing collapse where only 1 or 2 experts receive all tokens):
-
-    ```math
-    \mathcal{L}_{\text{aux}} = E \sum_{e=1}^E \text{importance}_e \times \text{load}_e
-    ```
-
+  * `gating.py`: Top-K gating router computing softmax routing probabilities over experts, with **Switch Transformer Load Balancing Auxiliary Loss** (prevents routing collapse where only 1 or 2 experts receive all tokens).
   * `moe.py`: Sparse MoE layer performing dynamic token dispatch, parallel expert execution, and weighted output combination.
   * `block_hybrid.py`: `HybridFFN` module blending standard dense FFNs with sparse MoE outputs ($`y = \alpha \cdot \text{Dense}(x) + (1 - \alpha) \cdot \text{MoE}(x)`$).
   * `demo_moe.py`: Visual demonstration of expert routing decisions and token dispatch frequency.
   * `orchestrator.py`: Runs unit tests and optional `--demo` routing pass.
+
+**Switch Load-Balancing Loss (`gating.py`):**
+
+$$
+\mathcal{L}_{\text{aux}} = E \sum_{e=1}^E \text{importance}_e \times \text{load}_e
+$$
+
 * **Verification Command:**
   ```bash
   cd part_5 && python3 -m pytest -v tests
@@ -198,11 +205,7 @@ pip install -r requirements.txt
 * **Objective:** Align the raw pretrained base model into a conversational instruction-following assistant using full-weight fine-tuning, parameter-efficient adapters, and teacher-student knowledge distillation.
 * **Implemented Modules (`part_6/`):**
   * `formatters.py`: Instruction-response templating (`<s>\n### Instruction:\n...\n\n### Response:\n...</s>`) enforcing clear delimiter boundaries.
-  * `collator_sft.py`: **Loss Masking Collator**: Sets prompt token labels to `-100` so that cross-entropy loss is computed **strictly on assistant response tokens**:
-
-    ```math
-    \mathcal{L}_{\text{SFT}} = -\frac{1}{|Y|} \sum_{t \in Y} \log P(y_t \mid x, y_{<t})
-    ```
+  * `collator_sft.py`: **Loss Masking Collator**: Sets prompt token labels to `-100` so that cross-entropy loss is computed **strictly on assistant response tokens**.
   * `dataset_sft.py`: Instruction dataset loader (HuggingFace `tatsu-lab/alpaca` slice with built-in fallback examples).
   * `curriculum.py`: `LengthCurriculum` ordering samples from shorter to longer prompt+response pairs.
   * `lora.py`: **Parameter-Efficient Fine-Tuning (LoRA & QLoRA)**:
@@ -212,18 +215,24 @@ pip install -r requirements.txt
     * Lossless weight merging (`merge()`) folds adapters back into base weights for **zero-latency production inference**.
     * `demo_lora.py`: Interactive demonstration of parameter reduction and weight merging.
   * `distillation.py`: **Teacher-Student Knowledge Distillation**:
-    * **Soft Target Loss:** Kullback-Leibler (KL) Divergence comparing softened Teacher probabilities to softened Student probabilities at temperature $`\tau`$:
-
-      ```math
-      \mathcal{L}_{\text{soft}} = \tau^2 \cdot D_{\text{KL}}\left(P_{\text{teacher}}^{\tau} \parallel P_{\text{student}}^{\tau}\right)
-      ```
-
+    * **Soft Target Loss:** Kullback-Leibler (KL) Divergence comparing softened Teacher probabilities to softened Student probabilities at temperature $`\tau`$.
     * **Combined Loss:** $`\mathcal{L}_{\text{total}} = (1 - \alpha) \mathcal{L}_{\text{hard}} + \alpha \mathcal{L}_{\text{soft}}`$.
     * `DistillationTrainer`: Freezes Teacher weights (0 gradients) and optimizes Student (6.8x smaller) to absorb Teacher's dark knowledge.
     * Supports Sequence-Level Reasoning Distillation (DeepSeek-R1 style).
     * `demo_distill.py`: Standalone demo training a compact 2-layer student from a 4-layer teacher.
   * `train_sft.py`, `sample_sft.py`, & `evaluate.py`: SFT training loop supporting `--lora` and `--qlora` flags, instruction generation CLI, and `exact_match` / `token_f1` evaluation metrics.
   * `orchestrator.py`: Unit test and SFT smoke demo runner (the `--demo` run assumes Part 4's `runs/part4-demo/model_last.pt` checkpoint exists).
+
+**SFT & Knowledge Distillation Equations (`collator_sft.py`, `distillation.py`):**
+
+$$
+\mathcal{L}_{\text{SFT}} = -\frac{1}{|Y|} \sum_{t \in Y} \log P(y_t \mid x, y_{<t})
+$$
+
+$$
+\mathcal{L}_{\text{soft}} = \tau^2 \cdot D_{\text{KL}}\left(P_{\text{teacher}}^{\tau} \parallel P_{\text{student}}^{\tau}\right)
+$$
+
 * **Verification Command:**
   ```bash
   cd part_6 && python3 -m pytest -v tests
@@ -241,14 +250,16 @@ pip install -r requirements.txt
   * `data_prefs.py`: Pairwise preference dataset loader processing pairs of $`(x, y_{\text{chosen}}, y_{\text{rejected}})`$.
   * `collator_rm.py`: `PairCollator` tokenizing chosen and rejected completions into padded `(pos, neg)` tensor pairs.
   * `model_reward.py`: Transformer encoder backbone with masked mean pooling and a linear reward head projecting to a single scalar reward $`r(x, y) \in \mathbb{R}`$.
-  * `loss_reward.py`: **Bradley–Terry Preference Loss** with margin ranking:
-
-    ```math
-    \mathcal{L}_{\text{RM}} = -\mathbb{E} \left[ \log \sigma \left( r(x, y_{\text{chosen}}) - r(x, y_{\text{rejected}}) \right) \right]
-    ```
-
+  * `loss_reward.py`: **Bradley–Terry Preference Loss** with margin ranking.
   * `train_rm.py` & `eval_rm.py`: Reward model training pipeline and pairwise accuracy evaluator (% where $`r_{\text{chosen}} > r_{\text{rejected}}`$).
   * `orchestrator.py`: Runs unit tests and optional `--demo` training/eval (assumes Part 4's BPE tokenizer exists).
+
+**Bradley–Terry Preference Loss (`loss_reward.py`):**
+
+$$
+\mathcal{L}_{\text{RM}} = -\mathbb{E} \left[ \log \sigma \left( r(x, y_{\text{chosen}}) - r(x, y_{\text{rejected}}) \right) \right]
+$$
+
 * **Verification Command:**
   ```bash
   cd part_7 && python3 -m pytest -v tests
@@ -263,13 +274,16 @@ pip install -r requirements.txt
 * **Implemented Modules (`part_8/`):**
   * `policy.py`: Actor-Critic network housing the generative policy $`\pi_\theta`$ and an integrated Value Head $`V_\phi(s)`$ estimating expected return.
   * `rollout.py`: Trajectory collector executing policy generations, scoring completions with the trained Reward Model (Part 7), and computing Generalized Advantage Estimation (GAE).
-  * `ppo_loss.py`: PPO clipped surrogate objective with Value Function loss and token-level KL divergence penalty against the frozen reference model $`\pi_{\text{ref}}`$:
-
-    ```math
-    \mathcal{L}_{\text{PPO}}(\theta) = -\mathbb{E} \left[ \min(\rho_t A_t, \text{clip}(\rho_t, 1-\epsilon, 1+\epsilon) A_t) \right] + c_1 \mathcal{L}_{VF} + \beta D_{\text{KL}}(\pi_\theta \parallel \pi_{\text{ref}})
-    ```
+  * `ppo_loss.py`: PPO clipped surrogate objective with Value Function loss and token-level KL divergence penalty against the frozen reference model $`\pi_{\text{ref}}`$.
   * `train_ppo.py` & `eval_ppo.py`: Full RLHF training loop with running reward normalization, gradient clipping, and reference-vs-policy reward evaluation.
   * `orchestrator.py`: Runs unit tests and optional `--demo` PPO run (requires Part 6 SFT and Part 7 RM checkpoints).
+
+**PPO Clipped Objective (`ppo_loss.py`):**
+
+$$
+\mathcal{L}_{\text{PPO}}(\theta) = -\mathbb{E} \left[ \min(\rho_t A_t, \text{clip}(\rho_t, 1-\epsilon, 1+\epsilon) A_t) \right] + c_1 \mathcal{L}_{VF} + \beta D_{\text{KL}}(\pi_\theta \parallel \pi_{\text{ref}})
+$$
+
 * **Verification Command:**
   ```bash
   cd part_8 && python3 -m pytest -v tests
@@ -284,15 +298,16 @@ pip install -r requirements.txt
 * **Implemented Modules (`part_9/`):**
   * `policy.py`: Reuses `PolicyWithValue` architecture while `train_grpo.py` ignores the value head (critic-free optimization, reducing active training memory overhead).
   * `rollout.py`: Group completion sampler generating $G$ candidate trajectories $`\{o_1, o_2, \dots, o_G\}`$ for each prompt.
-  * `grpo_loss.py`: **Group Relative Advantage Computation**:
-
-    ```math
-    A_i = \frac{r_i - \text{mean}(\{r_1, \dots, r_G\})}{\text{std}(\{r_1, \dots, r_G\}) + \epsilon}
-    ```
-
-    Applies clipped surrogate policy loss (`ppo_policy_only_losses`) with an explicit token-level KL penalty against the reference model.
+  * `grpo_loss.py`: **Group Relative Advantage Computation** applying clipped surrogate policy loss (`ppo_policy_only_losses`) with an explicit token-level KL penalty against the reference model.
   * `train_grpo.py` & `eval_ppo.py`: Full GRPO training loop and policy evaluation against the reference checkpoint.
   * `orchestrator.py`: Runs unit tests and optional `--demo` GRPO run (requires Part 6 SFT and Part 7 RM checkpoints).
+
+**Group Relative Advantage (`grpo_loss.py`):**
+
+$$
+A_i = \frac{r_i - \text{mean}(\{r_1, \dots, r_G\})}{\text{std}(\{r_1, \dots, r_G\}) + \epsilon}
+$$
+
 * **Verification Command:**
   ```bash
   cd part_9 && python3 -m pytest -v tests
@@ -311,26 +326,28 @@ pip install -r requirements.txt
   * `verifiers.py`: **Deterministic Rule-Based Verifiers**:
     * **Format Reward ($`r_{\text{format}}`$):** Enforces strict XML compliance, correct tag sequencing, and presence of both reasoning traces and answers.
     * **Accuracy Reward ($`r_{\text{acc}}`$):** Evaluates mathematical answers against verifiable ground truth using exact matching, symbolic algebra equivalence, and numeric normalization.
-
-    ```math
-    \text{Reward}(y) = r_{\text{format}}(y) + r_{\text{acc}}(y)
-    ```
   * `dataset_reasoning.py`: Procedural math and logic problem generator synthesizing multi-step arithmetic, algebraic equations, and verifiable ground truth.
   * `grpo_r1.py`: Value-head-free GRPO objective computing normalized group advantages, importance ratio clipping, and reference model KL regularization.
   * `train_r1.py`: End-to-end RLVR training engine logging format adherence, mathematical accuracy, and emergent thinking trace length.
   * `demo_r1.py`: Interactive CLI demonstrating real-time reasoning generation, tag parsing, and live reward verification.
   * `es_r1.py`: **Evolution Strategies at Scale Engine**:
     * **Antithetic (Mirrored) Sampling:** Evaluates paired perturbations $`\theta \pm \sigma \epsilon_i`$ to eliminate odd-order variance.
-    * **Zeroth-Order Pseudo-Gradient Estimator:**
-
-      ```math
-      \hat{g}_{\text{ES}} = \frac{1}{2 P \sigma} \sum_{i=1}^P (R_i^+ - R_i^-) \epsilon_i
-      ```
-
+    * **Zeroth-Order Pseudo-Gradient Estimator:** Computes unbiased updates via mirrored rollouts ($`\hat{g}_{\text{ES}}`$).
     * **The Memory "Seed Trick":** In-place weight mutation using deterministic random seeds, maintaining strictly $`O(1)`$ base models in memory regardless of population size $P$.
     * **Zero Backprop Optimization:** Forward rollouts execute under `torch.no_grad()`, updating base weights via Adam without backpropagation graphs.
   * `demo_es.py`: Standalone CLI demo showcasing zero-backprop evolution on reasoning tasks.
   * `orchestrator.py`: Automated 15-test validation suite and demo runner for both GRPO and ES.
+
+**RLVR Reward & ES Pseudo-Gradient Equations (`verifiers.py`, `es_r1.py`):**
+
+$$
+\text{Reward}(y) = r_{\text{format}}(y) + r_{\text{acc}}(y)
+$$
+
+$$
+\hat{g}_{\text{ES}} = \frac{1}{2 P \sigma} \sum_{i=1}^P (R_i^+ - R_i^-) \epsilon_i
+$$
+
 * **Verification Command:**
   ```bash
   cd part_10 && python3 -m pytest -v tests
